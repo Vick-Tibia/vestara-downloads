@@ -4,6 +4,47 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.32.0 -->
+<!-- source-archive-sha256:9694b4deccfcc1cb5f6865f11a1642c806198cfe342c20bd42397669c46b6285 -->
+<!-- source-content-sha256-v1:d044d66cf6d5734f6735b236821d2b64eabe15f21e92b38182b1814df32c594f -->
+## 0.32.0 — 2026-11-28
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.32.0)
+
+### Added
+
+- Dave, a friendly hill giant by Camelot's gate, has a problem: Evil Dave. He looks exactly like Dave, took Dave's lunch and his favourite rock, and now lurks on the plains west of Albion. Sort him out (from level 100) and earn the title The Real Dave.
+- Meet Billson and his corgi Reg in Camelot's hall, south of the tournament ring. Reg is starving (he says), so bring him something to eat. Billson himself is happiest with a beer in his hand: buy him one and he might tell you what he has heard around town.
+- New quest from level 300, The Green Knight: Sir Gawain never paid his debt in the Green Knight's beheading game, so you go in his place. Strike the blow at the Green Chapel south of Albion, then spend three days hunting with Lord Bertilak and his lady in the green wood. Keep your word in every exchange: the return blow shows how honest you were, and a guest who lies every day may not keep their head. Earn the title Faithful Knight, Knight of the Green Girdle, or worse.
+- Sir Gawain in Camelot now gives 14 hunts for Albion's creatures, from level 100 up to the radiant knights at level 500, shown in the task window. Run up to three at once. The first time you finish a hunt it pays experience, gold and task points. Finish more to rise from Squire to Knight of Camelot (a title, and 5% more damage to Albion's creatures) and Champion of Camelot (a title and the Radiant Templar outfit).
+- New quests on Albion's isles: free Tintagel from the Lantern Mother (level 150, Sir Bors), give Tam the Drowned peace on Lyonesse (200, Old Meg), close the Morning Star's log in Stormkeep (250, Harbour Master Elwyn) and free Sir Agravaine on Gorre (450, Sir Galahad). Free all four to become Warden of the Isles: a title, and Albion's creatures deal you 5% less damage.
+- King Arthur's Beyond the Chasm continues, now from level 600: learn what the light made of his knights, give them rest in the Fallen Table raid, and hear from Merlin what really answered Excalibur. Finish it to become a Lightbreaker: a title, 3% more damage for good, and the hall of portals beyond the chasm opens for you.
+- Small jobs in Albion from level 100: chase off the wolves for Hob, bring Old Meg her fish, and take Sir Bors' supplies to the boatmen on the isles. Sir Dinadan holds duels in the tournament ring: beat all three of his fighters to become Champion of the Lists.
+- Albion is open! From level 100, King Tibianus in Thais sends you across the sea as his envoy, to find his son, Royal Ambassador Royrin Elver, and greet King Arthur of Camelot. The royal ship in Thais harbour sails there for envoys only. Albion is built for heroes of about level 400, so expect to die if you go early: go to explore, and stay close to Camelot.
+- Albion is a real town: 83 houses to rent, including farmsteads with their own yards, cheap flats and the Pendragon Hall guildhall. Finish The King's Envoy and Royal Ambassador Royrin Elver can make you a citizen.
+- Meet the legends of Camelot in Albion: Merlin (potions and runes), Sir Bedivere (weapons and armour), Sir Percival (archery), Sir Gareth and Sir Ector (food), Sir Lucan (bank), Sir Galahad (healing), Sir Bors (tools and general goods), Queen Guinevere, Sir Gawain, Sir Dinadan at the tournament ring and Lady Lynette, along with guards and townsfolk.
+- New quest, Camelot's Needs: help King Arthur's people and Sir Kay, Camelot's seneschal, will buy nearly all your loot in one place.
+- The town crier in Thais now calls for royal envoys.
+- New hunting grounds around Albion: a walled island castle, an island keep and hamlet, a storm-battered sea keep, a cliff island with caves, a great walled fortress, a fortified coast town, an orc warren, Merlin's library under Camelot, purple rock caverns, a lava cave and a ruined cave complex. Five of them can be reached through the portals in the heavenly hall beyond the chasm.
+- Ferryman Cadoc in Albion harbour rows you to the isles of Gorre, Lyonesse, Stormkeep and Tintagel for 200 gold, and a boatman on each isle rows you back.
+- New raid: The Hollow Grove, for four players of level 150 and up, resets daily. Hollowbark, a rotted grove guardian, binds players together with roots, spreads growing spore patches and sprouts seedpods. Burn the pods next to him to weaken him, or they grow into treelings that heal him. Gives gear for your level, gold, tokens and experience up to level 260.
+- New raid: Ghazbaran's Proving Ground, for five players of level 250 and up, resets weekly. The demon general switches between a brute stance with a cleave the tank must turn away and a caster stance raining hellfire, dooms a challenger the group must stand with, and calls two lieutenants who must die together. Gives gear for your level, gold, tokens and experience.
+- New raid: The Knights of the Fallen Table, for six players of level 600 and up, resets weekly. Three of King Arthur's knights, hollowed out by the silver light, fight at once and take angel forms when wounded. Each knight that falls heals and strengthens the others, so bring them down evenly, and interrupt Sir Lamorak's false grail. Gives level 400 to 600 gear, gold, tokens and experience.
+- The skills window has a new Quest Bonuses section that lists the permanent boosts you have earned from quests. Hover over a bonus to see which quest it came from.
+- New quest: Rectrix Marmalade at the Edron Academy has an examination for players of level 400 or higher. Defeat Ferumbras in his raid with the hard trials set to Hard or harder, then report back to her for 5% more damage with spells and runes for good, 100,000 gold, a Ferumbras doll, the achievement Top of the Class and its title.
+
+### Changed
+
+- The Radiant Templar outfit is no longer sold in the store. It is now the reward for becoming Champion of Camelot. If you already bought it, you keep it.
+- Ferumbras hits much harder: faster, stronger bolts, a heavier melee and stronger mechanics, plus Arcane Attrition, a steady drain on the whole party for the entire fight. Bring a healer unless your group is very well geared.
+- The False Ascension is harder too: the Envoy and Lucifer drain everyone's health throughout the fight, and their marked attacks, Counterfeit Halo and Hollow Benediction hit harder. Bring a healer and stack four on the blessed player to be safe.
+- The game's art, sounds and data files are now protected in the client. Because of this, this update downloads them once more, so it is larger than usual.
+- Cyclopedia houses: selecting a house now shows a picture of it as it looks in the game, floor by floor, like in Tibia; click the picture for a larger view. The floor plan is still one click away with the Plan button. Houses in Albion and Camelot show their floor plan for now.
+
+<!-- /vestara-client:0.32.0 -->
+
 <!-- vestara-client:0.31.0 -->
 <!-- source-archive-sha256:02ca10016839a85efcbc3454afdd326480fe4942ae8177f4e2a5bb2419c5df92 -->
 <!-- source-content-sha256-v1:dad01f2c827241b7e04208b4f46e2e2d1486fe8a760af4fd9cd7688e58c13270 -->
