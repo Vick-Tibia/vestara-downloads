@@ -4,6 +4,26 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.33.0 -->
+<!-- source-archive-sha256:4ba12f547c356f6a2e5f1c6c9e2da886ee3092e8cb5f8af3c825fc86248a2dbd -->
+<!-- source-content-sha256-v1:acee53b56618722eb63e392d9e2aef795c1498ddcc31031231a304a2d995d76e -->
+## 0.33.0 — 2026-11-29
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.33.0)
+
+### Added
+
+- Two of Albion's sunken hunting grounds can now be reached: a cave mouth on Albion's south beach leads down to the orc warren, and Ferryman Cadoc now rows to Gull Rock, a little islet with a way down into the ruined caves (Boatman Ifor rows you back).
+- Albion's far-flung hunting grounds are now whole: the great walled fortress has its upper floors and the dungeon beneath it, and the purple caverns, the lava cave, the ruined caves and the sea keep have all their floors, with monsters to match.
+
+### Fixed
+
+- The minimap that comes with the game is up to date again: it shows Albion, its isles and caves, and the other map changes of the last month.
+
+<!-- /vestara-client:0.33.0 -->
+
 <!-- vestara-client:0.32.0 -->
 <!-- source-archive-sha256:9694b4deccfcc1cb5f6865f11a1642c806198cfe342c20bd42397669c46b6285 -->
 <!-- source-content-sha256-v1:d044d66cf6d5734f6735b236821d2b64eabe15f21e92b38182b1814df32c594f -->
