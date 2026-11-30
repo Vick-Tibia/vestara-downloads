@@ -4,6 +4,31 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.33.1 -->
+<!-- source-archive-sha256:9d7289a8a1eb7987129bcd7ddc5b1daa3737dd9d2a1e5bccbde29bf136ac69e3 -->
+<!-- source-content-sha256-v1:90c05f4d98e2ad8e77bc2318ef789798371ce3b3dd4ead370adff02d2f24272d -->
+## 0.33.1 — 2026-11-30
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.33.1)
+
+### Changed
+
+- Logging in is now encrypted: your account name and password travel over a secure connection (login.vestara-ot.com) instead of plain text. Your saved login carries over, so you don't need to type it again.
+- Your game connection now uses Vestara's own encryption key instead of the one every server shares, so nobody can read your session off a shared network. Update through the Launcher as usual; an older client can no longer connect.
+- The built-in bot is heal-only: it casts healing spells and uses potions. Edited bot scripts are now put back the next time the bot loads. Other automation (hunting, targeting, looting, or scripts that gather, skin, fish or garden for you) is not allowed and can get your account banned.
+- A long run of Perfect skill checks while mining, gathering herbs or skinning no longer gives extra materials after 30 Perfects in a row. High-quality items, experience and streak milestones are unchanged.
+- Tintagel, the fortified coast town in Albion, has fallen to the light: radiant zealots, inquisitors and templars now hold its streets. Sir Bors' Tintagel quest is now for level 400 and ends with a new champion, Lucerne the Lamplighter, with bigger rewards.
+- The Hollow Grove's clearing has been redecorated.
+
+### Fixed
+
+- Wings and auras now play their animations in the Store previews and in Customise Character, instead of standing still.
+- Albion's sea isles and caves no longer show stray walls, statues, helmets and black squares: the Lyonesse keep and its village now look as intended, with red roofs and stone walls, and the caves, castles and fortress have their proper rock and borders.
+
+<!-- /vestara-client:0.33.1 -->
+
 <!-- vestara-client:0.33.0 -->
 <!-- source-archive-sha256:4ba12f547c356f6a2e5f1c6c9e2da886ee3092e8cb5f8af3c825fc86248a2dbd -->
 <!-- source-content-sha256-v1:acee53b56618722eb63e392d9e2aef795c1498ddcc31031231a304a2d995d76e -->
