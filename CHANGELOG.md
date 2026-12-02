@@ -4,6 +4,61 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.34.0 -->
+<!-- source-archive-sha256:68d50b19dfe6c53ebc85b84152820979ecc16690760f67e7c180afe9d2383561 -->
+<!-- source-content-sha256-v1:12415f59d9d5cd169cef7dbe6b590b8a70ca3cdb4d83da1843c8d93a40e9cd1f -->
+## 0.34.0 — 2026-12-02
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.34.0)
+
+### Added
+
+- Munster's Cellar, Rookgaard's own dungeon raid: from level 3, alone, once a day, in the Dungeons & Raids window, for characters who have not chosen a vocation yet. Face Munster, King of the Cellar, in a small stone cellar: step out of the red squares his cheese lands on, kill the rats he hides behind, and stand on the cheese when the whole floor turns red. Six minutes, no difficulty prompt, and the warnings leave a new character time to walk.
+- Beating Munster pays a katana or a mace, whichever you fight with, rolled with the raid's rarity odds (never common), plus a little experience (never enough to reach level 10), 100 gold, five small health potions and the achievement Cellar King.
+- Rookgaard teaches Vestara's own systems now: The Ways of Vestara, five short lessons in the quest log, each from a villager, with small rewards, an achievement for the raid, and the Adventure Guide leading you from one teacher to the next.
+- The lessons: Seymour at the academy shows you the Bestiary (kill ten rats and the rat's page opens), Obi hands you a rare wooden shield and explains rarity, bonus lines and stars, Norma at the bar sends you to your first Task Hunt bounty, Dallheim on the east bridge calls a rat raid, and Paulie the banker reminds you of the daily reward in the Calendar.
+- Rats at the Gate: Rookgaard's own raid. A warning on your screen, then three waves of rats in the village square, the last led by Munster. It happens a few times a day by itself, and Dallheim can call one for you. Only players on Rookgaard see its announcements. The old rat invasion that dropped thirty rats on the village with no warning is gone.
+- The rarity, stars and daily-tasks tips of the tutorial now also show on Rookgaard, at the moment a lesson makes them matter.
+- Your beta account carries over to launch, with your beta titles: log in on vestara-ot.com with your usual account name and password, add an email address, and create your launch characters there. Beta characters, coins and premium stay in the beta. New players can sign up on the site and make their characters right away; everyone starts at level 1 when the Gate opens on 18 December.
+- Solo Self Found: a new character mode next to Normal and Hardcore. A Solo Self Found character never trades, uses the market, sends or receives parcels or bank transfers, and only loots its own kills and items nobody else left behind; the store sells it cosmetics and services only. Unlike Hardcore it keeps its mode after dying, can be blessed and plays by the normal PvP rules. Pick it when you create a character in the game or on vestara-ot.com.
+- Solo Self Found characters wear their own plate in the top left of the game view, and Hardcore and Solo Self Found characters gain experience together in a party.
+
+### Changed
+
+- Task Hunt daily bounties on Rookgaard ask for 25 kills and pay 25 hunting points (they used the mainland's 50), so a level 3 can finish the first one in a quarter of an hour.
+- Sorcerer and Druid masteries look stronger: Meteor Storm now drops flaming comets that burst in cinders, Restless Dead sends out skull spirits that drift after you as wisps, Ice Lance throws a real ice spear and Barkskin wraps the healed player in bark.
+- Every new character starts with all combat skills at 10 and magic level 0 (they used to start at 12 and 2). Characters already made on vestara-ot.com for launch start with the same values.
+- More Druid and Sorcerer masteries got new art: Blizzard gathers in rime pillars and collapses in a frost nova that throws ice shards, Shatter bursts in shards and throws real frost shards, Overgrowth erupts in thorns and roots, Thornfield's brambles look like brambles, and Scorched Earth and Firewalker's embers leave burning ground and glowing coals.
+- You can now see Druid holds on monsters: a Frozen monster stands in a block of ice, which shows it can be Shattered, and a Rooted one has roots around its feet, both for exactly as long as the effect lasts. A Sorcerer with Eye of the Storm crackles with lightning while charged (10 Charge or more, when the storm also makes them faster).
+- Tempest and Chain Lightning throw real storm bolts: each Tempest strike bursts in white-hot lightning on the monster it hits, and Chain Lightning's arcs leap from enemy to enemy as crackling bolts.
+- Strangling Vines now visibly wraps every monster it seizes in vines, and its lashes leave when the strike lands and take hold when they reach their target.
+- Knight and Paladin big moments look stronger: the Eye of the Gale is a ring of steel around you, Rupture bursts in blood geysers, Unbreakable shows a shield and circling plates for as long as it lasts, Sanctified Ground glows with holy light from the moment you cast it, and Deadeye's target carries a reticle while crits are left.
+- A Monk in Tiger's Fury now burns with an orange outline for as long as the Fury lasts.
+- The Monk's Dragon Ascendant now summons its own spirit dragon, gold with crimson trails, instead of the blue water dragon.
+- The Chronomancer's Clock Hand (14 squares, was 10) and the Warlock dragon's Umbral Breath (22 squares, was 13) now hit everything their art shows.
+
+### Fixed
+
+- Meteor Storm's meteors now burst and hit when they land, not a moment before. Restless Dead's spirits no longer flicker double while they run, chase an enemy that walks away, and their blast now shows the full area it hits. Ice Lance now flies on from its target once the strike gets there, lighting each tile as it passes.
+- Druid beast forms: your spell bar now shows the real cooldowns. After you change shape, Beast Strike, Beast Cry, Beast Fury and Beast Instinct show the cooldown of the move they do in your new form, the other form spells show the 4 seconds before you can shift again, and Pounce's reset clears its icon. A beast move also keeps its cooldown when you change shape and come back, instead of being ready early.
+- Spell cooldowns on the action bar now always follow the server: a cooldown that a mastery, gem or Monk harmony shortens or resets updates at once instead of counting down the old time, and shared cooldowns (Strong Strikes, Ultimate Strikes, Great Beams, Bursts of Nature, Focus spells) now show on every spell that shares them.
+- The spell list and tooltips show the right cooldowns: Intense Recovery 60 seconds, the druid forms' shared 1 second and no shared cooldown for Restrain Power. The cooldown bar lights the right icon for Great Beams and Bursts of Nature.
+- Magic Patch and Mud Attack no longer share a cooldown, and conjuring a Wand of Darkness no longer locks Enchant Staff for 30 minutes. Find Fiend and Lesser Front Sweep now show their cooldowns on the action bar.
+- The spell list no longer shows Mentor Other, which was removed from the game, and the buff icon you get from a monk with Virtue of Justice now explains that buff.
+- Blizzard's strikes and its collapse, and Shatter's shards, now hit when their missile lands instead of the moment it is thrown. Enemies frozen by a Blizzard stay held until the collapse's shard reaches them.
+- Tempest's strikes and Chain Lightning's arcs now hit when their bolt reaches the monster, not before it gets there. Arcs to enemies farther away take a moment longer to land.
+- Arrow Volley's waves and Split Arrow's second arrow now hit when the arrows land, not while they are still in the air, and Arrow Volley's arrows point the way they fall. Unholy Flash's jump shows when the curse arrives.
+- The Chronomancer's Epoch and Last Moment leaps and the Warlock dragon's Blight Orb now strike when their missile lands. Blight Orb marks the whole 5x5 it hits and no longer leaves a toxic pool that did nothing.
+- Area spells of the Reaver, Nightblade, Chronomancer and Warlock now show every square they hit. Many looked much smaller than they were, such as Red Tide, Paradox, the wide Blade Fan, Crimson Wave, Heartpiercer, Detonate and the dragon's Grave Roar. Apart from Clock Hand and Umbral Breath, what they hit has not changed.
+- Blood Boil no longer draws a long cone it does not hit, Red Tide no longer leaves a pool, and Plague and Crimson Plague no longer leave ground that looks dangerous but does nothing.
+- The Hallowed Earth gem now really makes Sanctified Ground last longer; the ground used to vanish after its normal 4 seconds.
+- The Paladin's Ricochet and the Knight's Shield Bounce now hit each enemy when the arrow or shield reaches it, not while it is still in the air. Damage and number of bounces are unchanged; a full chain takes a little longer.
+- A Shield Bounce repeated by Spell Echo now deals the echo's reduced damage on every bounce (later bounces could hit at full strength), and it no longer cuts short the first shield while that is still bouncing.
+
+<!-- /vestara-client:0.34.0 -->
+
 <!-- vestara-client:0.33.1 -->
 <!-- source-archive-sha256:9d7289a8a1eb7987129bcd7ddc5b1daa3737dd9d2a1e5bccbde29bf136ac69e3 -->
 <!-- source-content-sha256-v1:90c05f4d98e2ad8e77bc2318ef789798371ce3b3dd4ead370adff02d2f24272d -->
