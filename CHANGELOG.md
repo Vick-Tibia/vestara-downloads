@@ -4,6 +4,78 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.35.0 -->
+<!-- source-archive-sha256:7be7c720b40b2499d4dcca5507af0e04cf09f75adc5879cba35daf02f164fd65 -->
+<!-- source-content-sha256-v1:54e15f3188191ae9bfdcb44efa38e9f21641baf707d74269ad1f8491070492e6 -->
+## 0.35.0 — 2026-12-04
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.35.0)
+
+### Added
+
+- Merlin gives Sir Gawain's knights a discount on runes and potions in Camelot: a Knight of Camelot gets 5% of the price back, a Champion of Camelot 10%. The shop shows the normal price and the discount is paid to your bank right after each purchase.
+- The Five Statues: a new questline for Lightbreakers (level 600). Merlin's Echo in the hall of portals has a task behind each of the five statues: find what is hidden deep inside, thin out its creatures and recover what they carry. Each pays experience, gold, task points and an achievement, and all five together reveal what the statues watch.
+
+### Changed
+
+- Ironjaw no longer gives experience for the kill itself, like every other raid boss. The raid's own reward is unchanged.
+- Homestead: putting a working hireling back in its lamp no longer restarts its working hours.
+- Website: wrong passwords are now counted per account and per network. Someone guessing your password from elsewhere no longer locks you out of the website.
+- Website: when the email address of your account changes, the old address gets a message about it.
+- Nightblade and Reaver: Ambush, Phantom Rush and Shadow Step no longer carry you across a quest barrier or another square that reacts to being stepped on. A rooted Reaver can't use Shadow Step to leave the root.
+- Chronomancer: the second wave of Temporal Cascade now counts as the spell itself. It feeds your Delayed Time pools and gets the bonuses your talents and items give Temporal Cascade.
+- Reaver: Cold Embrace heals from the damage you actually take, after shield and armour. A blocked hit no longer heals.
+- Chronomancer: a Spell Echo of Slow Time or Dilation Field slows again but no longer counts as one more slow toward a freeze, and Time Lock holds only once per cast.
+- Nightblade: the Storm Stars art adds its Static stacks once per cast, not again on a Spell Echo.
+- Warlock: a weaker curse no longer replaces a stronger one on the same monster. A Mage minion's Hex Bolt or a Hex leaves your Plague running while the Plague still has more damage left.
+- Warlock: an army above its limit (after taking off the Legion gem or a minion-slot item) loses its weakest minions until it fits.
+- Warlock: blood spells always cost health, also under a magic shield.
+- Nightblade: any attack ends the vanish, including runes and thrown weapons. A rooted Nightblade can't dash out with Ambush or Phantom Rush.
+- Chronomancer: a Spell Echo of Time Fracture repeats its strikes only, not the collapse and its rewards.
+- Market: listing, buying, cancelling and bidding take at most one action every half second, and exact-item listings count towards a limit of 100 per character, like normal offers and auctions.
+- Appraiser (Intelligence 400): the 5% bonus never raises a sale above the cheapest price an NPC sells the same item for. Loot that no NPC sells still gets the full bonus.
+- The bank commands !deposit, !withdraw and !transfer only take whole amounts of at least 1 gold.
+- House auctions: a bid must be covered by your bank balance even when it only raises the price for the current leader.
+- Hardcore and Solo Self Found characters can't give away or receive a house.
+- Accounts are now created on the website (vestara-ot.com/register), where your email address is confirmed. The login window's "Create an account" link opens it. Creating characters for your account still works in the client.
+- Logging in: after 10 wrong passwords from one connection within ten minutes, further tries are refused for ten minutes.
+- Store name change: the new name follows the rules of a new character (3 to 18 letters and single spaces).
+- Character names: a staff word such as "God" or "Admin" is refused in any capitalisation, and so are names with a space at the start or end or two spaces in a row.
+- An account can hold at most 10 characters, in the game client as on the website.
+- The five places behind the portals of the heaven hall are now Albion's final hunting grounds: seraphs, cantors, archons and virtues in the walled fortress, moonsilver demons in the lava cave, judicators and false angels in the purple caverns, moonsilver dragons on the cliff island and ophanim in the library.
+- Sir Gawain's Moonsilver Demon hunt now needs Lightbreaker, since the demons live behind the heaven portals.
+
+### Fixed
+
+- The Oracle's starting kit for the mainland now always arrives whole, also when you carry a lot. If there is no room for its backpack, it waits in your depot inbox.
+- Raid wins count for quests that wait for them (Beyond the Chasm, Rectrix's examination) also when you helped after claiming the week's reward.
+- A party leader can no longer start a new raid while the party is still fighting a raid they started.
+- Homestead: a housemate who takes over the house keeps their hirelings and stations.
+- Homestead storage and guild storage only take whole amounts, and your backpack is saved together with the storage.
+- The game client starts again. Client 0.34.0 stopped at launch with "Unable to load 'gamelib' module".
+- House auctions in the Cyclopedia: the confirmation windows for bidding, moving out and house transfers open again.
+- Hardcore and Solo Self Found: items and coins that fall to the floor because another player's backpack was full now count as left by that player, and so do items another player puts into the corpse of your kill, also after the corpse decays. Self-found characters can't take either.
+- Sorcerer: Aura of Exposed Weakness now adds its 8% elemental damage against exposed monsters. Aura of Sapped Strength no longer stacks with Wither and Dazed (the strongest applies).
+- Reaver: the Soulreaper form comes back after its rest while you stay at 10 Souls.
+- Chronomancer: Rewind works right after logging in or respawning, and costs nothing when there is no moment to return to.
+- Trading with another player: if one of the two items can't be handed over, the whole trade is cancelled and both players keep what they had. A full backpack's own bags now count as room.
+- Market: buying the same amount from one offer twice now reduces the offer both times.
+- Market: creating two identical offers in a row now creates both.
+- Houses lost for unpaid rent or inactivity can be bid on again.
+- House rent warnings now come once a day; several server restarts on one day no longer count as several warnings.
+- The house kick spell only works on players in the house you are standing in.
+- The Store no longer charges again for something you already own (for example the charm expansion) when the Store window was out of date.
+- A character can no longer be disconnected by someone else trying to log in to it without the password.
+- Website sign-up: if the confirmation email could not be sent or never arrived, you can sign up again with the same name and address right away instead of waiting 48 hours.
+- Website: changing or resetting your password now also cancels any email-change link that was still open for your account.
+- Adventure Guide: the route arrow now leads to the stairs into the cave instead of straight at the monsters below at six more hunts (Ab'Dendriel's trolls, Venore's swamp trolls, Mintwallin, the Port Hope water elementals, Roshamuul's prison and Meriana's gargoyles).
+- Adventure Guide: routes to the Oramond minotaurs, the guzzlemaws, the Hive, Nargor, Okolnir and Yalahar's Alchemist Quarter no longer end at the stairs next to the temple or harbour: they lead on to the hunting ground.
+- The Envoy of the Heavens (the first boss of the Moonsilver raid) and the Sunfire Dominion no longer look like they are walking on the spot while standing still.
+
+<!-- /vestara-client:0.35.0 -->
+
 <!-- vestara-client:0.34.0 -->
 <!-- source-archive-sha256:68d50b19dfe6c53ebc85b84152820979ecc16690760f67e7c180afe9d2383561 -->
 <!-- source-content-sha256-v1:12415f59d9d5cd169cef7dbe6b590b8a70ca3cdb4d83da1843c8d93a40e9cd1f -->
