@@ -4,6 +4,32 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.35.2 -->
+<!-- source-archive-sha256:12a26e5eeef15ab228216a43d31d82a3f6b57eefc43aebd87b27a29b926bedd8 -->
+<!-- source-content-sha256-v1:52d96552f8b2d7d8a69dc446e659e61b457fcd86ecf1aad75be4c495240615e2 -->
+## 0.35.2 — 2026-12-05
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.35.2)
+
+### Changed
+
+- Gems from the daily reward calendar can't be rerolled or combined at a gem shrine. They can still be set into sockets, and come back as calendar gems when taken out, salvaged or transferred.
+- New characters start with level 1 health, mana and carrying capacity (150, 55 and 400). Characters waiting for deletion count toward the 10 per account on the website too, as in the game.
+- Mentoring: a Hardcore or Solo Self Found character no longer claims the mentor's rewards from recruits; they stay for another character of the account.
+- The bot's online config sharing is switched off.
+
+### Fixed
+
+- Homestead: when a housemate's notice to leave runs out while they are away, their hirelings' work is counted up to the end of the notice, not for the days after.
+- Launcher: if an update of the launcher itself gets damaged (for example by antivirus software), the launcher opens anyway and updates again, and running Setup repairs it. A launcher update that fails no longer restarts over and over: you can play and press Try again.
+- A party member who died in a raid and then presses Leave now really leaves: no reward for that run, and they can queue for another raid at once.
+- A nemesis can no longer rise inside a raid arena, where nobody could reach it.
+- A damaged hotkey file no longer stops the game client from starting.
+
+<!-- /vestara-client:0.35.2 -->
+
 <!-- vestara-client:0.35.1 -->
 <!-- source-archive-sha256:32640d160d6c08ee29cdb7adb2037ec8147aa047b3ce9ca2e92b217efc2e8440 -->
 <!-- source-content-sha256-v1:5dea7e3ce4b22ba8c624de4de4c1bba4fe07ce699c172ff279b5053302e5f5ba -->
