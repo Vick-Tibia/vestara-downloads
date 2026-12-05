@@ -4,6 +4,31 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.35.1 -->
+<!-- source-archive-sha256:32640d160d6c08ee29cdb7adb2037ec8147aa047b3ce9ca2e92b217efc2e8440 -->
+<!-- source-content-sha256-v1:5dea7e3ce4b22ba8c624de4de4c1bba4fe07ce699c172ff279b5053302e5f5ba -->
+## 0.35.1 — 2026-12-05
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.35.1)
+
+### Changed
+
+- A remembered account name and password are now locked with Windows' own protection for your Windows account: no other account, PC or copied settings folder can read them. Saved logins from before carry over the next time you log in.
+- The server saves every 2 hours instead of every 15 minutes, and warns 10 seconds before: the game, monsters included, pauses for a moment while every character is saved.
+- Daily rewards: the monthly reward track now belongs to your account. All your characters share it, with one claim a day per account.
+- The game client download is smaller: it no longer carries files that only the developers use.
+- A Vestaran cache only opens while you carry it, not from the floor or from a corpse.
+
+### Fixed
+
+- Daily rewards: a supply day now lists only the potions you can use at your level, strongest first, then the runes, under a clear "Choose your reward" label. Before, it started on the plain health potion, so claiming without opening the list gave 10 of those.
+- The Dungeons & Raids window shows the raids again instead of staying on "Loading...". Other windows with a lot to show (task board, forge, homestead and more) no longer go blank when their information grows large.
+- Trading with another player: the trade is refused if an offered item's gems, forge tier or forged choices changed after it was offered, as it already was for its affixes.
+
+<!-- /vestara-client:0.35.1 -->
+
 <!-- vestara-client:0.35.0 -->
 <!-- source-archive-sha256:7be7c720b40b2499d4dcca5507af0e04cf09f75adc5879cba35daf02f164fd65 -->
 <!-- source-content-sha256-v1:54e15f3188191ae9bfdcb44efa38e9f21641baf707d74269ad1f8491070492e6 -->
