@@ -4,6 +4,23 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.38.0 -->
+<!-- source-archive-sha256:b740eca42cefb4cc2d1766386f0a199f7162f250ad6632eda76b3ffc1e9a7a3d -->
+<!-- source-content-sha256-v1:93d81f029360b96f998eebd7114798a081bbd8a4b89b4377b34b53d5808f91ac -->
+## 0.38.0 — 2026-12-06
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.38.0)
+
+### Added
+
+- Guilds can now have a coat of arms. The guild leader or a vice leader designs it in the Guild window (Overview, Coat of arms): pick a shield, how it is divided and two colours. It shows in the Guild window and on the guild's website page.
+- The Heraldry node of the Guild Charter now adds an emblem to the coat of arms (a lion, eagle, wolf, dragon, sword, tower, crown and more) in a colour of your choice, and a border. Guild crest colours set earlier become a coat of arms in the nearest colours.
+- Looking at another player (shift-click, Look or the battle list) now also shows a card next to the mouse with their level, vocation, titles, Hardcore or Solo Self Found mark, Legacy rank, and their guild with its rank, nickname, guild title and coat of arms.
+
+<!-- /vestara-client:0.38.0 -->
+
 <!-- vestara-client:0.37.0 -->
 <!-- source-archive-sha256:23316bf25f96092f071badf54bfd9ac7c31fb0cb559a01cd5eb3075eec3f7d5f -->
 <!-- source-content-sha256-v1:ca82e019967f04b9500dca9db233a9d50e65207ac9806c3abbbf572f9f64bf61 -->
