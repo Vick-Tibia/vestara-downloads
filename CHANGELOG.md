@@ -4,6 +4,35 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.36.0 -->
+<!-- source-archive-sha256:06516acbd82a46c12de9e042cdbdbcff3042de4cc31150fd68cd34500963dfc8 -->
+<!-- source-content-sha256-v1:c05c90b565971df3c405a81be2924988d1b7d9eca6ebd0b0eb2ec4e3f4831dab -->
+## 0.36.0 — 2026-12-06
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.36.0)
+
+### Added
+
+- Guilds: you can now found your own guild in game. It costs 100,000 gold and needs level 50. Open the new Guild window with its button or by saying !guild. Guild names, nicknames and guild titles cannot use rude or staff words.
+- Guild leaders and vice leaders can invite players (online or offline), remove members, set nicknames and write a message of the day. A player whose invite was taken back or declined can be invited again after a day. The leader can promote, demote, pass on the leadership or disband the guild. Every change appears in the guild log.
+- The website now has guild pages: browse every guild, search by name, and see each guild's level, leader, members, ranks and who is online. Guilds can be sorted by level.
+- Guild Renown and guild levels: members earn Renown for their guild by gaining levels from level 50, killing bosses together with guildmates, completing quests, winning raids with a guildmate and finishing Task Board tasks. A guild that wins a war gains 500 Renown.
+- Each character can earn up to 1,000 Renown a week. Renown is never lost, and it raises the guild's level up to level 30. The Guild window shows your guild's level, the progress to the next level and everyone's Renown this week. Solo Self-Found and Hardcore characters earn no Renown.
+- Guild Charter: guilds get one charter point per guild level to spend on bonuses for every member, in four branches: Warband, Prosperity, Wayfarer and Fellowship. The leader and vice leaders unlock them in the new Charter tab of the Guild window, paying with gold from the guild bank; the biggest ones also need gold tokens that members hand in. Only the leader picks the guild's one keystone.
+- Charter bonuses include more experience in a party with a guildmate, more magic damage, more damage to bosses, less experience lost at death, faster attacks, more gold and loot, lower market fees and boat and carpet fares, longer-lasting food, extra speed, faster stamina while logged out, more guild hall hireling yield, faster skill training in the guild hall and a higher member limit (up to 60).
+- New members get charter bonuses 48 hours after joining (12 hours with the Kinship keystone). Each spent point costs 5,000 gold a week from the guild bank; if the bank cannot pay, the bonuses pause until it can. The leader can reset the charter for half the gold back, after which nothing can be unlocked for 7 days. Solo Self-Found and Hardcore characters get no charter bonuses.
+- More Charter bonuses: 3% elemental resistance with three sworn guildmates nearby (Iron Oath), free boat and carpet travel (Wanderers), +2% experience for every member (Kinship), and a guild hall goods storage that holds twice as much with five times the daily take (Guild Vault).
+- War Banner (Guild Charter): the leader or a vice leader raises it from the Charter tab, and guildmates within 7 squares get +4% damage and healing for 10 minutes. The guild can raise it once every 2 hours; with the Ironbound keystone every hour, and it also gives +5% maximum health.
+- Guild Recall (Guild Charter): teleport to your guild hall's door or your home temple once every 6 hours, outside a fight, from the Charter tab. It does not work in raids, boss rooms, arenas or other places you cannot log out from. Waystones add the temple of every city you have found, and the Wanderers keystone makes it every 2 hours.
+- Heraldry (Guild Charter): the leader and vice leaders choose a guild title and two crest colours. The title shows when someone looks at a member, and the title and crest show in the Guild window and on the guild's website page.
+- Shared Hunt (Guild Charter): guildmates in your party within 10 squares also get the bestiary kill and the Task Board kill when you kill a creature they did not get credit for.
+- Guild pages on the website now show each guild's Guild Charter: every node, its rank and what it does.
+- Run your guild from the website: on the new My guild page of your account you can accept or decline invites, invite and remove members, promote, demote, set nicknames, write the message of the day, leave, unlock charter nodes and set the heraldry. The game applies each change within a few seconds, with the same rules as in game, and the page shows its answer.
+
+<!-- /vestara-client:0.36.0 -->
+
 <!-- vestara-client:0.35.2 -->
 <!-- source-archive-sha256:12a26e5eeef15ab228216a43d31d82a3f6b57eefc43aebd87b27a29b926bedd8 -->
 <!-- source-content-sha256-v1:52d96552f8b2d7d8a69dc446e659e61b457fcd86ecf1aad75be4c495240615e2 -->
