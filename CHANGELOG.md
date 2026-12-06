@@ -4,6 +4,29 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.39.0 -->
+<!-- source-archive-sha256:620334deb9d1786511a5eb3aa5a9d10949e781af4d15804d3bbea3330cd1bd76 -->
+<!-- source-content-sha256-v1:a847456c4909a1b4fa852437b8e329a20e270bbad05e648a7caa0d1d6138cec2 -->
+## 0.39.0 — 2026-12-06
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.39.0)
+
+### Added
+
+- The website has a Shop: log in, pick a package of Vestara coins and pay with PayPal, and the coins are added to your account for the in-game store, even while you are playing. Your account page now shows your total coin balance and your purchase history, and the terms on the website now explain the purchase and refund rules.
+- The four launch packs (Wanderer, Pathfinder, Vanguard and Founder, from 20 to 100 EUR) are sold in the website Shop, once per account. Their wings and auras unlock on every character of your account, also ones you make later, and their premium days and coins come with them. They arrive within a few seconds if you are playing, or the next time you log in, and your account page lists each pack with its coins, premium days, wings and auras and whether they have arrived.
+- Guild wars: a guild leader can challenge another guild from the new Wars tab of the Guild window, with a kill limit, a number of days and gold from the guild bank at stake. The other guild's leader accepts or declines; an unanswered challenge runs out after three days and the gold goes back.
+- A war ends when one guild reaches the kill limit, when its time runs out (most kills wins) or when a leader surrenders. The winner's guild bank gets both stakes; a draw gives each guild its gold back. Members see each other as enemies as soon as a war starts, without logging out.
+- The website has a Wars page: the wars being fought with their kill counts, challenges waiting for an answer, finished wars and their winners, and every kill of each war. A guild's page lists its wars too.
+
+### Changed
+
+- Looking at another player no longer puts green text in the middle of the screen: the look card next to the mouse shows it all instead. Their guild now sits on top with its coat of arms in the corner, its title, level, members and how many are online, when it was founded and who leads it, and the card also shows their party size.
+
+<!-- /vestara-client:0.39.0 -->
+
 <!-- vestara-client:0.38.0 -->
 <!-- source-archive-sha256:b740eca42cefb4cc2d1766386f0a199f7162f250ad6632eda76b3ffc1e9a7a3d -->
 <!-- source-content-sha256-v1:93d81f029360b96f998eebd7114798a081bbd8a4b89b4377b34b53d5808f91ac -->
