@@ -4,6 +4,25 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.37.0 -->
+<!-- source-archive-sha256:23316bf25f96092f071badf54bfd9ac7c31fb0cb559a01cd5eb3075eec3f7d5f -->
+<!-- source-content-sha256-v1:ca82e019967f04b9500dca9db233a9d50e65207ac9806c3abbbf572f9f64bf61 -->
+## 0.37.0 — 2026-12-06
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.37.0)
+
+### Added
+
+- Guild Masters now stand in the temple of every major city. Talk to one to found a guild (say "found") or to open the Guild window.
+
+### Changed
+
+- Guilds are now founded only with a Guild Master; elsewhere the Guild window tells you where to go. The !guild command is gone: open the Guild window with its button, or at a Guild Master.
+
+<!-- /vestara-client:0.37.0 -->
+
 <!-- vestara-client:0.36.0 -->
 <!-- source-archive-sha256:06516acbd82a46c12de9e042cdbdbcff3042de4cc31150fd68cd34500963dfc8 -->
 <!-- source-content-sha256-v1:c05c90b565971df3c405a81be2924988d1b7d9eca6ebd0b0eb2ec4e3f4831dab -->
