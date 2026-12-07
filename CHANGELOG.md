@@ -4,6 +4,37 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.39.2 -->
+<!-- source-archive-sha256:5af4f4d8b817e795c690755a0c7e091b244500a0ea8d634cdaaf3b8bdead38d0 -->
+<!-- source-content-sha256-v1:0989edcccea71f886eaf3a012d29719a3f1b2cfacdb3ebf52c9f67da8cac7911 -->
+## 0.39.2 — 2026-12-07
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.39.2)
+
+### Added
+
+- Bonus coins in the website Shop: buying 50 EUR or more of Vestara coins at once gives 10% extra, and 100 EUR gives 20% extra.
+- The website Shop shows a picture of every wing and aura in the launch packs, worn by a character as it looks in the game, so you can see what you are buying.
+
+### Changed
+
+- The Shop's packages and prices are final. Launch packs now hold more coins than buying coins directly: Wanderer 1,250, Pathfinder 2,500, Vanguard 4,800 and Founder 7,500. Packs bought before this change get the extra coins too.
+- Reaver: while you fight, your Stitched Abomination now blasts every monster beside it every 8 seconds, in your stance's element (death, ice or earth). To make room for it, its normal hits are a little weaker: it now deals about the same to a single monster and clearly more to packs. The Harrowed Moonsilver set's extra abomination damage applies to the blast too.
+- Reaver: Bone Ward is stronger. It now absorbs 8% of your maximum health plus 1% per Soul (was 6% plus 1% per Soul), so it still helps when you have few Souls left.
+- Warlock: every minion now learns its first ability as soon as it can rise, instead of many levels later. Warriors Cleave from level 12 (was 40), Guards Shield Bash from 30 (was 80), Archers Volley from 50 (was 90) and Mages cast Hex Bolt from 60 (was 100).
+- Warlock: Dark Communion now drives your minions berserk. They deal 10% more damage, attack 30% faster and use their abilities more often, and a red aura shows on them while it is on. It no longer raises your own damage.
+- Warlock: Bone Shroud now reduces damage taken by 10% (was 8%) and your damage by 8% (was 5%). With the Blood Oath, Bloodlust now gives 10% more damage (was 8%); Clotting is unchanged.
+
+### Fixed
+
+- Warlock: your minions now deal damage to anything within 7 squares of you. Before, a minion that stood more than 4 squares from you dealt nothing at all, so Mages, Archers and the minions of a Warlock fighting from range often hit for zero.
+- Warlock: Warriors', Guards' and Archers' hits are no longer cut by a monster's shield and armor, which could take away up to half of each hit. Minions also haste themselves now and then, so they keep up when you are hasted.
+- Reaver: the Stitched Abomination is much faster and hastes itself now and then, so it keeps up with you instead of trailing behind and missing most of its hits. Its hits are no longer cut by a monster's shield, and in a stance they deal that stance's element like your spells, so it deals the damage it was always meant to.
+
+<!-- /vestara-client:0.39.2 -->
+
 <!-- vestara-client:0.39.0 -->
 <!-- source-archive-sha256:620334deb9d1786511a5eb3aa5a9d10949e781af4d15804d3bbea3330cd1bd76 -->
 <!-- source-content-sha256-v1:a847456c4909a1b4fa852437b8e329a20e270bbad05e648a7caa0d1d6138cec2 -->
