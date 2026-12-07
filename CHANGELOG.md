@@ -4,6 +4,38 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.40.0 -->
+<!-- source-archive-sha256:e45c95aa8b715599a9390450f0871e26bcd3b29f0b71d042598a306ae2b8325d -->
+<!-- source-content-sha256-v1:c373c415e5dbc660838097939d81d3a33664703ca1b80d00db69c6b7787fd3e4 -->
+## 0.40.0 — 2026-12-07
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.40.0)
+
+### Added
+
+- Chronomancers can conjure five time runes: Time Bomb (holy damage in a Great Fireball circle, with a clockwork explosion), Second Hand (a light holy strike), Final Hour (holy damage like Sudden Death), Stopped Clock (a little less damage, but it slows the target for 4 seconds), and Hourglass Field and Hourglass Wall runes, which leave holy fields.
+- Warlocks can conjure five blood runes: Blood Bomb (death damage in a Great Fireball circle that heals you for part of the damage), Hemorrhage (heavy death damage that makes the target bleed), Soul Rend (a light death strike), and Blight Field and Blight Wall runes, which leave cursed fields.
+- Druids can conjure two new Sudden Death-strength runes: Frost Lance (ice) and Thornspike (earth).
+- Only their own vocation can make these runes, but anyone with the magic level can use them. Merlin in Albion sells all of them.
+- Chronomancers and Warlocks can now conjure the shared runes as well: Blank Rune, the fire, energy and poison fields and walls, Fire Bomb, Explosion, Magic Wall, Destroy Field, Disintegrate, Animate Dead, Convince Creature, Chameleon, Soulfire, Stalagmite, Light Stone Shower and the magic missile runes.
+
+### Changed
+
+- Solo Self Found and Hardcore characters can no longer be in a guild: they cannot found one or join one. Those already in a guild leave it with the next server start; a self-found leader hands the guild to its highest ranked member.
+- Hardcore characters can no longer be attacked by other players at all. Before, a guild war let players kill them.
+- The Guild Masters have moved out of the temples, which were getting crowded. You now find one by the depot of every major city.
+- Solo Self Found and Hardcore characters can now buy everything in the store, the homestead offers included. Nothing there gives an edge any more. Hardcore characters still cannot buy blessings.
+- Reavers can now cast Grave Nova, Hoarfrost Ring and Plague Burst before their promotion. Without a stance they deal physical damage; once promoted, each still needs its own stance.
+
+### Fixed
+
+- The body of a Solo Self Found or Hardcore character can now only be looted by that character, also after logging back in. Other players could take its items, which let self-found characters hand items over.
+- The spell list shows spell descriptions again. One broken description stopped all of them from loading.
+
+<!-- /vestara-client:0.40.0 -->
+
 <!-- vestara-client:0.39.2 -->
 <!-- source-archive-sha256:5af4f4d8b817e795c690755a0c7e091b244500a0ea8d634cdaaf3b8bdead38d0 -->
 <!-- source-content-sha256-v1:0989edcccea71f886eaf3a012d29719a3f1b2cfacdb3ebf52c9f67da8cac7911 -->
