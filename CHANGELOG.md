@@ -4,6 +4,59 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.41.0 -->
+<!-- source-archive-sha256:a5685449f55fa5f2c1ac08c159ebfbc51c0fb011cbe3d6251b23042d7bba22f1 -->
+<!-- source-content-sha256-v1:6988cb0a1573089bb3fd160b3aba69c519edb4a998a11464480ba473bcbb6e4f -->
+## 0.41.0 — 2026-12-10
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.41.0)
+
+### Added
+
+- Capstones now carry an influence: plain stats that fit the capstone, on top of what it already does. A Crusader gains holy damage and maximum health, a Firewalker fire damage and fire protection, a Windfury Knight attack and movement speed. The bonus grows with the capstone's rank and is listed on each rank in the Masteries window.
+- The Hemomancer's influence is special: part of your maximum mana (20%, 35% or 50% by rank) is given up, and every 2 mana come back as 1 maximum health.
+- Three new offhand daggers for Nightblades fill the long gap between level 130 and 400: the cobra parrier (level 220), the lionheart parrier (270) and the inferniarch parrier (300). They come the same way as the daggers of their tier: when a Nightblade gets a cobra, lion or inferniarch blade drop, half of the time it is the offhand. Both raids can also reward them.
+- Cyclopedia, Items: opening an item now shows more of where it comes from. Bosses are listed and marked, and an item that comes out of a reward bag (bag you desire, bag you covet, primal bag, moonsilver bag) names the bag and what drops that bag. An item with no listed source says "Source: unknown": some things are left for you to find.
+- King Arthur in Camelot can promote you (20,000 gold, level 20), like the kings and queens of the old world. Say "promotion" to him.
+- Fishing now shows a bobber: when you cast, a red-and-white bobber floats on the water where your line is, and it stays there until the cast ends. When a fish bites, an exclamation mark and a splashing fish appear over it. Everyone nearby sees it, so you can tell at a glance who is fishing and where.
+- Reavers can now fight with axes and clubs as well as swords. Every Reaver spell works with any of the three and scales with the fighting skill of the weapon you hold, so an axe Reaver with axe fighting 100 hits like a sword Reaver with sword fighting 100.
+- Twenty new Reaver weapons: harrowed versions of the Knight's endgame axes and clubs. The soulbiter, souleater, soulcrusher and soulmaimer; the sanguine cudgel, hatchet, bludgeon and battleaxe with their grand forms; and the moonsilver axe, chopper, crusher and mace with their stellar forms. They have the Knight versions' stats with Reaver spell bonuses, count for the Reaver sets, and a Reaver who loots one of these weapons gets the harrowed version.
+- The Infinity Chalice: a new endless arena in the Dungeons & Raids window, for any character from level 8, alone or in a party of up to five. Waves of creatures of your own strength come one after another, each wave stronger than the last, with more elites and mythics, until you fall or clear wave 100. Falling there is no death: you wake in your temple and lose nothing. It is fought in the tournament ring of Camelot, one party at a time: while a run is on, the next party waits.
+- Infinity Chalice checkpoints: every tenth wave has a guardian, and clearing it lets your later runs start on the wave after it (the Start button in the window). Checkpoints reached alone also count in a party. A party starts where all its members have been, and meets more and tougher creatures for every extra member.
+- Infinity Chalice rewards: your first run each week pays gold and experience every fifth wave, tokens and gems for every guardian, and more the deeper you go. Creatures leave no loot in the hall: coins go to your bank and useful items to your depot mail (up to 60 a run). All experience of the run, from creatures and waves alike, is saved and paid in one sum when you leave it. Further runs that week are practice: no rewards, but checkpoints and achievements still count.
+- Ten Infinity Chalice achievements, for waves 10, 25, 50, 75 and 100, guardians defeated and waves cleared. Clearing wave 100 is announced to the whole server and gives a mythic title: Chalicebearer in a party, The Unquenchable alone.
+- The Lord of the Legion's capstone influence is maximum mana and minion damage: your minions hit 4%, 7% or 10% harder by rank, on top of what the capstone already gives them.
+
+### Changed
+
+- The Nightblade's early offhand daggers are easier to find. The parrying dagger, main-gauche, nightglass parry and umbral main-gauche each dropped from two creatures; they now drop from four to six, at a somewhat higher chance. New sources include stalkers, vampires, banshees, renegade knights, vile grandmasters, nightmares and grim reapers.
+- Cyclopedia, Items: the search narrows the list while you type and matches any part of a name, so "dra" already finds the dragon shield. Names that start with what you typed come first.
+- Store cosmetics that were exact copies of another one are gone: the outfits Northland Raider, Snowmane Champion, Lizard Masquerader, Orbweaver and Wandering Squire, and the mounts Bloomfang Wolf and Blossom Raven. If you owned one, you own its original from your next login: Veteran Paladin, Lion of War, Dragon Slayer, Void Master, Forest Warden, Hyacinth or Mystic Raven.
+- The Bloodaxe Warrior outfit is now called Bloodblade Warrior: it carries a claymore, not an axe.
+- Nightblades now start on the mainland with a poison dagger (attack 16) instead of the plain dagger (attack 8), in line with the other vocations' starting weapons.
+- The !bless command is gone. Henricus in Thais now sells all five regular blessings at once to everyone, without The Inquisition; the temple NPCs sell them one by one as before.
+- Torches, lamps, candelabra, candlesticks, rainbow torches and the magic light wand no longer burn out. Lighting one and putting it out keeps its affixes, so a light source worn in the extra slot is a trinket you can keep.
+- Gem descriptions now mark what a gem gives with + and what it costs with -, everywhere a gem's effect is shown. For example the Legion gem reads "+ One more minion slot; - all your summons deal 15% less damage". No gem's effect changed.
+- A Solo Self Found character that dies with a red or black skull can now be looted by anyone, like any other player killer. Its equipment stays its own: other characters can take, sell or destroy it, but cannot wear it.
+- Reavers now advance sword, axe and club fighting at the Knight's speed. Sword fighting was many times slower at high skill before, and axe and club fighting hardly advanced at all.
+- Reavers can use the Knight's other axes and clubs (those without a harrowed version), raid rewards for Reavers now include axes and clubs, and exercise weapons train whichever of sword, axe and club fighting a Reaver is best at.
+- The Reaver's abomination now stays with you like a Warlock's minions: it follows you up and down stairs, through teleports and onto boats, and is no longer lost when you travel far. It still waits outside protection zones.
+
+### Fixed
+
+- Store outfits that stood off their square now stand on it: Bloodblade Warrior (the former Bloodaxe Warrior), Ironclad Guard, the Frost, Flame, Verdant, Storm and Stone Arcanists, Sunforged Champion, Lunar Lancer, Wildling Scout and Moonstone Excavator.
+- The Trophy Hunter outfit in the Store gave you the Lupine Warden look. It now gives the Trophy Hunter look.
+- Rain no longer looks like it rises when you walk north: the streaks are drawn falling head first, and rain falls twice as fast.
+- Rotem Valos now sells the promotion (20,000 gold, level 20); he only greeted before. Ishebad now confirms a promotion instead of staying silent.
+- Warlock: Blood Lance (exevo nekro lux under Blood Oath) now sprays its needles the way you face; it always played the same spray before.
+- Spell looks that ignored direction now point the right way: the Nightblade's plain slash, the cleave of a Warlock's warrior minions and the Chronomancer's Avatar of Time.
+- Solo Self Found and Hardcore characters can no longer pick up equipment (weapons, shields, armor, jewellery, trinkets) that lies on the floor or in a bag on the floor, unless they put it there themselves. Loot from their own kills, chests, depots, reward chests and their own house work as before.
+- Equipment a Solo Self Found or Hardcore character puts on the floor can only be picked up again by that character.
+
+<!-- /vestara-client:0.41.0 -->
+
 <!-- vestara-client:0.40.0 -->
 <!-- source-archive-sha256:e45c95aa8b715599a9390450f0871e26bcd3b29f0b71d042598a306ae2b8325d -->
 <!-- source-content-sha256-v1:c373c415e5dbc660838097939d81d3a33664703ca1b80d00db69c6b7787fd3e4 -->
