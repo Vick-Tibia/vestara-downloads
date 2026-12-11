@@ -4,6 +4,50 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.42.0 -->
+<!-- source-archive-sha256:2ac3d7df545c126bba3b85f62fb087bb28d8e5f7b7cc6b7af2bcb8f29444fcb5 -->
+<!-- source-content-sha256-v1:84d5f88d0ebe0490614940938a01e57619c7f77a1b7a6a0b4a7999e5ac33ca97 -->
+## 0.42.0 — 2026-12-11
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.42.0)
+
+### Added
+
+- Cyclopedia, Items: an item that a raid can reward now says so ("Found: reward of the raid ..."), for every raid that is open, including the gear each raid holds for your vocation and the others. Before, raid-only gear read "Source: unknown".
+- Website: every page now shows how many players are online and how long the server has been up. The home page shows them too once the server is live.
+- Website: a new "Need to touch grass" page, a leaderboard of the players who gained the most experience today, this week and this month. Staff characters are not on it.
+
+### Changed
+
+- The Discord buttons in the Launcher and in the game (top menu and the store's Get Coins) now lead to the new Vestara Discord, and the website's Terms link it for purchase help.
+- Cyclopedia, Items: the page now opens on "All items", the whole list by name, and the search box narrows it while you type. Categories are grouped: Weapons (Swords, Axes, Clubs, Distance, Wands and rods, Ammunition), Armor, Jewellery, Supplies and Other; clicking a group shows everything in it. Swords, Axes, Clubs and Distance open "One-handed" and "Two-handed" rows under them.
+- Reaver: spell damage is back to its value from before 25 November (15% lower). That increase came from a calculation that undercounted the Reaver, which in fact stood well above the Knight. The abomination's hits no longer grow as steeply with your level.
+- Reaver: Eldritch Sweep costs 150 mana (was 110), Withering Wave 190 (was 150) and Soul Harvest 230 (was 180).
+- Warlock: Wraith's Call and Death Grasp hit much harder (about 30% and 45% more), so they are worth casting. Blood Pact now gives three mana for every point of health you pay.
+- Hemorrhage rune: its hit is now as strong as a Sudden Death, on top of the bleed.
+- Chronomancer: Borrowed Time now cancels 40% of the damage it holds back (was 20%). Overclock makes you take 5% more damage instead of 10%.
+- Nightblade: Lightning Reflexes makes you take 5% more damage instead of 10%.
+- Launcher 0.4.23: the game client now stays in one fixed folder ("client") instead of a new folder for every version. Programs you point at the game, such as key-mapping tools, overlays or firewall rules, keep working after an update. The folder moves there once, the first time the new Launcher starts while the game is closed.
+- Capstones: every capstone's influence is now a rule of its own that changes how it plays, in place of the plain stats it gave since 0.41.0. The Hemomancer keeps "mana becomes health". Each rank in the Masteries window shows the new influence with its numbers; the lines below name them per vocation. Rank 1 to 3 is written as a/b/c.
+- Knight influences. Blood Frenzy: healing over your maximum health fills Bloodlust. Windfury: every square you walk gives your next swing +3/4/5% chance to start a chain (up to 5 squares). Unbreakable: you move 5/8/10% slower and gain 6/10/15% maximum health, and Resolve builds 50% faster once you have stood still for 2 seconds.
+- Monk influences. Tiger Spirit: +1.5/2/3% basic attack damage for every Harmony you hold, lost when you spend it. Spirit of Water: 30/45/60% of your healing over a target's maximum health becomes a ward on them. Dragon Ascendant: 10/20/30% of the mana your spenders cost comes back as health.
+- Sorcerer influences. Firewalker: standing on your own embers restores 1/1.5/2% of your mana every second. Eye of the Storm: damage you take is paid from Charge first, each Charge absorbing 0.5/0.75/1% of your maximum health, up to 30% of a hit. Restless Dead: +2/2.5/3% death damage for every spirit that follows you.
+- Paladin influences. Huntmaster: +1/1.25/1.5% damage for every square between you and your target (up to 7), 5% less against a target next to you. Crusader: your healing spells strike everything next to you for 20/30/40% of the health restored. Oathbreaker: healing from potions and spells is 30/40/50% weaker on you, and what your death damage drains is doubled.
+- Druid influences. Winter's Heart: you move 10% slower and monsters within 2 squares gain Chill every 2/1.5/1 seconds. Wrath of the Grove: after 2 seconds without moving, +5/8/12% earth damage and mana every second until you step. Primal Avatar: in a beast form, mana potions restore health instead (50/75/100%). Heart of the Grove: 5/8/10% of the damage party members within 4 squares take is paid from your mana.
+- Reaver influences. Soulreaper: Souls no longer fade, each gives +0.5/0.75/1% death damage, and under 30% health they are all spent to heal 3% each (every 30 seconds). Frostwarden: basic attacks deal 6/10/15% less, you take 6/10/15% less damage, and monsters that hit you are slowed. Blightbringer: every monster you poisoned within 3 squares (up to 5) restores 0.3/0.4/0.5% of your health every second.
+- Nightblade influences. Shadowdancer: when a marked target dies its Marks move to the next monster you hit, and every Mark you have out gives +2/3/4% movement speed. Stormblade: every 3 squares you walk store a Static stack (up to 3/4/5) for your next hit. Duelist: +5/8/12% damage with exactly one monster next to you, 5% less with three or more.
+- Chronomancer influences. Epoch: when a monster dies with Delayed Time left, 50/75/100% of it moves to the nearest monster. Stillness: 20/30/40% of every hit you take lands 4 seconds later, and freezing a monster cancels a quarter of what is waiting. Quickening: Collapse and Paradox can be cast during their cooldown for 10/8/6% of your maximum health.
+- Warlock influences. Lord of the Legion: each minion you have out (up to 5) restores 0.15/0.2/0.3% of your mana every second, and your minions keep hitting 4/7/10% harder; the extra maximum mana is gone. Plaguelord: 2/3/4% of the damage your curses and bleeds deal returns as mana. Sanguine Ascendant is unchanged.
+- Masteries window: a capstone's influence now has its own block under "Next rank", in full sentences with the numbers of your rank. Before, it was added to the end of the rank line and cut off at the edge of the panel. The tooltip shows it on its own lines too.
+
+### Fixed
+
+- Cyclopedia, Items: the item list showed no rows at all, whatever category or search you used. It is back, and a little taller.
+
+<!-- /vestara-client:0.42.0 -->
+
 <!-- vestara-client:0.41.0 -->
 <!-- source-archive-sha256:a5685449f55fa5f2c1ac08c159ebfbc51c0fb011cbe3d6251b23042d7bba22f1 -->
 <!-- source-content-sha256-v1:6988cb0a1573089bb3fd160b3aba69c519edb4a998a11464480ba473bcbb6e4f -->
