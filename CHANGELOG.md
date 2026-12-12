@@ -4,6 +4,41 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.43.0 -->
+<!-- source-archive-sha256:29250559dc69f7bc4c65f5804fac04c6055cf55792023de204274f4ac01f2c13 -->
+<!-- source-content-sha256-v1:7f601755c509e3c785b4e6093d88742ce3eb9a2cd77fb301985050300815ea14 -->
+## 0.43.0 — 2026-12-12
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.43.0)
+
+### Added
+
+- Nightblade: a third stance for Phantoms, Storm Edge (utori tempo sica, level 20). While it is on, every basic attack that connects sends lightning to up to 2 other enemies within 2 squares of your target, for a quarter of the hit as energy damage. You take 5% more damage in it. Lightning Reflexes stays the stance for one target; Storm Edge is the one for packs.
+- Nightblade: every offhand dagger now has armour penetration for your basic attacks and spells. Each one rolls its own value, and higher quality and rarer offhands roll higher, from a few percent on a starter offhand up to about 30% on a top mythic one. Look at an offhand to see its roll and range.
+
+### Changed
+
+- The Raids window now closes by itself when your raid, dungeon or Infinity Chalice run starts, so it no longer covers the screen while monsters attack you. You can open it again any time.
+- Nightblade: area spells come back much faster so you can keep cycling them on a pack: Blade Fan every 4 seconds (was 8), Dagger Storm 6 (was 8), Star Volley 8 (was 14) and Thousand Cuts 10 (was 16). Each hit deals about 15% less to keep overall area damage about the same.
+- Nightblade: single-target spells follow the same faster rhythm, so early levels no longer stand around between casts: Cutthroat every 4 seconds (was 6), Throwing Stars 6 (was 8), Feint 8 (was 10), Ambush 10 (was 12) and Assassinate 12 (was 18). Eviscerate stays at 6. Each hit deals about 15% less (Assassinate about 25% less) so overall damage on one target stays about the same.
+- Nightblade: Smoke Bomb's vanish no longer ends when you auto attack. You stay hidden while your basic attacks (and offhand strikes) land, and only an attack spell ends the vanish. That first spell hit is still a backstab.
+- Nightblade: Thousand Cuts is now your big area spender instead of a builder. Every enemy in the 5x5 around you takes 25% more for each of your Marks on it (up to 3), and those Marks are used up, just like Dagger Storm but around you. Build Marks on a pack with Blade Fan, Star Volley and backstabs, then cash them all in with Thousand Cuts.
+- Adventure Guide rewards now give potions that match your level and vocation: strong potions from level 50, great from 80, ultimate from 130 and supreme health for knights from 200, instead of always the weakest kind. The level 75 and 100 milestones and every milestone after that now also give potions.
+
+### Fixed
+
+- The Ironjaw Feast: the roast boars now walk to Ironjaw's table step by step, around pillars, instead of jerking and blinking forward a tile at a time. They still move at the same pace, so you have just as long to stop them.
+- Critical hit numbers are easy to read again. They used a font with a blurry dark shadow that looked like a second, black number behind a white one; they now use a clean bold font with a black outline in the colour of the damage type, a bit larger than normal hits.
+- Raids window: scrolling down the Expeditions list (for example to the Infinity Chalice at the bottom) no longer jumps back to the top every few seconds.
+- Rain now falls at the same speed past the ground whichever way you walk. It no longer seems to freeze when you walk north or rush when you walk south. It also comes down faster, and falls right up to the walls of buildings instead of stopping short of them.
+- Nightblade: the offhand dagger's extra strike now actually lands. Monster armour used to swallow most of it, so you often saw no second hit at all. It now shows as its own number shortly after each basic attack that connects.
+- Town raids (the monster invasions near cities) now start at random as intended. Before, the same raids always ran in the same order after each server restart, one after the other.
+- Karith, the ship captain in Yalahar, now opens the travel window like the other captains, listing the towns you have opened with him and their prices. Asking him about a town you have not opened yet still starts his trade-route mission.
+
+<!-- /vestara-client:0.43.0 -->
+
 <!-- vestara-client:0.42.0 -->
 <!-- source-archive-sha256:2ac3d7df545c126bba3b85f62fb087bb28d8e5f7b7cc6b7af2bcb8f29444fcb5 -->
 <!-- source-content-sha256-v1:84d5f88d0ebe0490614940938a01e57619c7f77a1b7a6a0b4a7999e5ac33ca97 -->
