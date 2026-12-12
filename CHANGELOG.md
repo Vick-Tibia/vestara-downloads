@@ -4,6 +4,58 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.44.0 -->
+<!-- source-archive-sha256:4f26fb0bca3781dc11335fd18de997720c543be78d0673cde6a7c8c3e95e8184 -->
+<!-- source-content-sha256-v1:d32be756f0d219c6a8159f49b588afa2fe1d86e940bf64157578c5d4b681d799 -->
+## 0.44.0 — 2026-12-12
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.44.0)
+
+### Added
+
+- New quest in Thais: The Kids These Days. Old Man Calp, once the champion of the Halo Arena, can't keep up with the young folk any more. Make friends with Nebvlx, Jory and Wren on the streets of Thais (beat Nebvlx, a pink-haired Halo Arena star, at his hand game, pass Jory's slang test and bring Wren some cookies) to find out what young people enjoy nowadays.
+- New quest in the Ghostlands south-west of Carlin: Fika for the Dead. Oscar the Gravekeeper, a nervous and very polite ghoul, has had his tube of caviar stolen by the other ghouls and has forgotten the names of the colonists he buried. Help him, then give the dead their fika after dark.
+- Finishing Fika for the Dead makes you a Friend of Oscar: 5% more damage to ghouls, skeletons, ghosts, mummies and banshees for good, plus experience, gold and hunting task points. Afterwards Oscar would love an egg and a bread for breakfast once a day, and there are two new achievements to find.
+
+### Changed
+
+- Mastery trees: the Techniques row of the Knight, Monk, Reaver, Nightblade, Chronomancer and Warlock is no longer a pick-one. Like the Paladin, Sorcerer and Druid, you can now take every node in it, so your first real choice is the row below. Mastery points in those six trees are refunded for a free respec.
+- Each of those six trees keeps one full technique: Cleave (Knight), Raking Combo (Monk), Death's Echo (Reaver), Opportunist (Nightblade), Compound Interest (Chronomancer) and Sanguine Thirst (Warlock). The other techniques now cost 1 point per rank instead of 2 and are about half as strong: Blood Burst, Kinetic Armor, Ripple, Chi Burst, Cold Embrace, Contagion, High Voltage, Whirling Steel, Time Sink, Recycled Time, Bone Harvest and Withering Curse.
+- Reaver: Contagion's extra jumps now add to Blight Stance's own spread instead of replacing it, so every rank counts in Blight Stance: the poison jumps to 1/2/3 more monsters, or 3/4/5 in Blight Stance.
+- Reaver: Ossuary is replaced by Grave Rites, the Reaver's answer to the Paladin's Zealotry: your Reaver spells hit 3/6/9% harder and your attack spells cost 5/10/15% less mana. Your Reaver mastery points are refunded for a free respec.
+- The Paladin, Sorcerer and Druid mastery trees now show their paths above the columns, like the other vocations: Hunt, Light, Oathbreaker and Skirmish for the Paladin, Fire, Storm, Death and Arcane for the Sorcerer, and Ice, Earth, Wilds and Grove for the Druid.
+- Reaver spells come back faster: Reaving Strike every 2 seconds (was 6), Shadow Step 10 (was 12), Eldritch Sweep 4 (was 6), Withering Wave 6 (was 8), Soul Harvest 8 (was 12) and Requiem 30 (was 40). The area spells and Requiem hit a little softer each so your damage stays about the same, and each cast costs less mana.
+- Reavers now fight with two-handed weapons only: they can no longer use shields or one-handed swords, axes and clubs. Every harrowed Reaver weapon is two-handed now, with the same stats. If you log in holding a shield or a one-handed weapon, it is moved to your backpack (or your inbox), and a harrowed soulbastion turns back into a soulbastion.
+- To make up for the shield, Reavers block better with their weapon and take less physical damage while holding a two-handed weapon: 2.5% at level 100, 5% at 200, up to 10% from level 400. Reaver healing spells now grow with the fighting skill of your weapon instead of shielding.
+- Reaver: your Souleater Thrall now joins in when you spend Souls. Soul Rend makes it cast its single-target stance spell at the same enemy, and Soul Harvest makes it cast its area spell, free and however many Souls it holds.
+- Reaver: Grave Nova, Hoarfrost Ring and Plague Burst are now one spell, Requiem (exevo mas nox), that takes the shape of your stance: skeletal hands in Grave Stance, a slowing whiteout in Rime Stance, a poisoning plague pool in Blight Stance. Its action bar icon follows your stance, so one button is enough. If you bought any of the three, you get Requiem for free when you log in, and buttons with the old spells keep working.
+- Reaver spells cost less mana: Raise Souleater 30 (was 120), Reaving Strike 25 (was 30), Soul Rend 50 (was 60), Shadow Step 50 (was 60), Eldritch Sweep 90 (was 150), Withering Wave 120 (was 190), Soul Harvest 130 (was 230) and Requiem 250 (was 300). Feeding your thrall no longer drains your mana.
+- Reaver: Raise Abomination is now Raise Souleater. The stitched abomination is replaced by a Souleater Thrall, a ranged undead that takes your stance's colour and element. It stores the Souls you feed it, up to 10 (Souls that don't fit stay with you), and casts more the more it holds: a bolt every 2 seconds, its stance spell from 4 Souls, an area spell that spends 2 Souls from 7, and at 10 a Soul Nova that spends them all.
+- Reaver: the thrall's stance spells are Soul Leech in Grave Stance (heals you), Frost Bloom in Rime Stance (slows the target and the monsters beside it) and Plague Bolt in Blight Stance (leaves Virulence's poison). Every cast hits 3% harder for each Soul it holds.
+- Reaver masteries: Rotting Aura and Flesh Cleaver are replaced by Soul Siphon (every Soul your thrall spends heals you) and Overflow (Soul Nova hits harder and keeps some Souls for the next one). Your Reaver mastery points are refunded for a free respec.
+- Harrowed Moonsilver: the set bonus now powers the thrall, and kills near it feed it a Soul instead of making it grow.
+- Avatar of Souls (Reaver wheel): while it lasts, your Souleater Thrall casts one tier higher: its stance spell even with few Souls, its area spell from 4 Souls and Soul Nova from 7.
+- Reaver: outside Blight Stance, the damage over time from Virulence (and Blightbringer and Plague Wave) now deals the stance's own element: frost in Rime Stance and death in Grave Stance. Blight Stance keeps its stronger earth poison. Festering still boosts your damage against monsters carrying it, whatever its element.
+- Wheel spell cooldowns now always land on whole steps of the 2-second global cooldown, so every cooldown bonus really lets you cast sooner. Eldritch Sweep and Collapse augments now take 2 seconds off their cooldown (was 1).
+- Hour Wave, Bone Wave and Soul Lash have a 4-second cooldown, so their 1-second cooldown augments did nothing. Those augments now give +10% base damage instead, and the Hour Wave and Bone Wave supreme gems now take 2 seconds off (was 1), bringing the spell down to 2 seconds.
+- The Energy Wave supreme gem now takes 2 seconds off its cooldown (was 1), and the Nature's Embrace supreme gem now takes off the 10 seconds it always said it did (it took 5).
+
+### Fixed
+
+- Sorcerer wheel: the first Special Spells augment now really lets you cast Lightning, Strong Energy Strike and Strong Flame Strike every 4 seconds. It took 4 seconds off their cooldown, but the 8-second cooldown the three share still held them, so it did nothing. It now takes 4 seconds off that shared cooldown too.
+- Warlock wheel: the first Plague and Death Grasp augments now really let you cast sooner. They took 2 seconds off the spell's cooldown, but the spell's own group cooldown (12 seconds for Plague, 8 for Death Grasp) still held it, so they did nothing. They now take 2 seconds off both: Plague 10 seconds with the first augment and 8 with the second (the same 8 the second gave before), Death Grasp 6 seconds.
+- The elemental and replica versions of two-handed weapons, such as the fiery dragon slayer and the icy orcish maul, are two-handed again like the originals.
+- Reaver: if you had bought Raise Abomination, you now get Raise Souleater for free when you log in.
+- Every stackable item now stacks up to 1000 instead of 100: great spirit and ultimate mana potions, boost potions, empty flasks, spears, throwing stars and knives, all food including feasts, gems and other valuables, soul cores, creature products, fertilisers and the rest. Tibia coins are unchanged.
+- Second Wind and Clear Mind (the Vitality and Intelligence perks at 100 ranks) now really restore health and mana while you are fed and out of combat.
+- Fleet-footed and the Fleetfoot forge unique no longer keep their extra speed during fights, and Long Stride now brings that speed back 5 seconds after your last fight, as described.
+- Thick Skin and Hardy Blood (the Vitality and Nature Magic perks at 250 ranks) now really work: damage over time hurts you less, and poison or burning can wear off early.
+- Finders Keepers and Lucky Find (the Luck perks) now always see the gold a monster dropped, so the extra coins arrive every time they should.
+
+<!-- /vestara-client:0.44.0 -->
+
 <!-- vestara-client:0.43.0 -->
 <!-- source-archive-sha256:29250559dc69f7bc4c65f5804fac04c6055cf55792023de204274f4ac01f2c13 -->
 <!-- source-content-sha256-v1:7f601755c509e3c785b4e6093d88742ce3eb9a2cd77fb301985050300815ea14 -->
