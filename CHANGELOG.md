@@ -4,6 +4,28 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.46.0 -->
+<!-- source-archive-sha256:b480057639b86d9f0344e73841e690cfcbe8901167cc9fd5bc05cafdcf88257b -->
+<!-- source-content-sha256-v1:ea0acb03d4b026441c2ba8e11a947e9a135ad3114708ffedd80538d113d300d0 -->
+## 0.46.0 — 2026-12-13
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.46.0)
+
+### Added
+
+- Cyclopedia items: a piece that comes in a version for several vocations (a Knight's sword with its Reaver and Nightblade versions, a Sorcerer's piece with its Warlock and Chronomancer versions) is now listed once. Open it and use the vocation buttons above its details to switch between the versions. Searching for any version's name finds it, and the vocation filter shows your own version.
+- Every other piece of equipment in the game now has a playstyle line too, like the new equipment from the last update, from a leather helmet to moonsilver: maximum health, attack speed, spell echo, minion damage, Carnage, backstab damage and more, suited to the vocations that can wear it and stronger on stronger pieces. It is written in the item's description, so you see it when you look at an item, in its tooltip and in the Cyclopedia, and it counts while you wear the piece.
+
+### Fixed
+
+- Cyclopedia items: long item descriptions are now left-aligned and given as much room as they need, so they no longer overlap the lines around them or get cut off at the top, and the details box scrolls all the way up.
+- Cyclopedia items: the item list's scrollbar no longer jumps back up while you drag it. It has the size of the whole list from the start, and dragging it straight to the end (or anywhere in between) shows those items at once.
+- Cyclopedia character: opening General Stats no longer pushes Character Titles out of the menu. The menu scrolls when it does not fit, and closing a group no longer shifts the buttons below it. The Battle Results pages now say "Date and Time".
+
+<!-- /vestara-client:0.46.0 -->
+
 <!-- vestara-client:0.45.0 -->
 <!-- source-archive-sha256:88ecf774d44c3a989d5758fd1b3201393b76660b14663b6f25c4a55d7c2d6121 -->
 <!-- source-content-sha256-v1:ae0833af3c9b8d34a2da9a0a0b8c64bcc057d4723928667a22cb8fa79e1ae26d -->
