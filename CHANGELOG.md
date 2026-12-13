@@ -4,6 +4,70 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.45.0 -->
+<!-- source-archive-sha256:88ecf774d44c3a989d5758fd1b3201393b76660b14663b6f25c4a55d7c2d6121 -->
+<!-- source-content-sha256-v1:ae0833af3c9b8d34a2da9a0a0b8c64bcc057d4723928667a22cb8fa79e1ae26d -->
+## 0.45.0 — 2026-12-13
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.45.0)
+
+### Added
+
+- Celebrations you can see: every level up now plays a golden level-up animation over your character, a raid, dungeon or Infinity Chalice run that you win (or, in the Chalice, any run in which you cleared a wave) ends with a golden victory animation, and finishing a quest shows a "Quest Complete" animation. Everyone nearby sees them too.
+- Infinity Chalice: wave 100 is a duel. The Chalice Unbound stands alone in the ring, with no other creatures, and it does not scale with your level: a fixed, hard fight that a strong, well-geared character can win solo, with 10 minutes on the clock. It rages when it is nearly beaten.
+- Infinity Chalice: every tenth wave is now guarded by one of ten new bosses made for the Chalice, from the Spillwight on wave 10, a gentle first test, up to the Chalice Unbound on wave 100. Each boss has its own attacks, and the first nine grow with your level. Boss waves get more time.
+- Over 800 new pieces of equipment, all animated: weapons, shields, spellbooks, armour, legs, helmets, hats, boots, rings, amulets and backpacks for every vocation, from level 5 up to level 1000. They drop from monsters across the world at the level they are made for, low-level pieces from up to five kinds of monster, and a stronger monster drops a piece more often than a weaker one. The Cyclopedia lists where each one drops.
+- Every vocation has gear of its own among the new pieces. Reavers get harrowed versions of the Knight's armour and two-handed weapons, Nightblades shadowed versions of the Paladin's armour using sword fighting, Warlocks accursed versions of the Sorcerer's gear and Chronomancers aeonic versions of the Druid's, recoloured (shadowed pieces keep their colours, only darker), with their vocation's element and a signature effect. A drop, raid or quest reward always comes as your version.
+- The bloodstone sword and void blade are now daggers for Nightblades, the marrowbone sword is a two-handed sword for Reavers, and the clock hand sword is now the clock hand dagger, for Knights and Nightblades.
+- Each set among the new equipment has a version for the vocation twins, such as the Shadowed Russet Ranger, with bonuses that suit them (sword fighting in place of distance fighting for Nightblades).
+- Twinning stone: buy it from Yasir or Sir Bedivere for 2,000 gold and use it on a piece of gear in your backpack to turn it into the next vocation's version, such as a Knight's armour into the Reaver's or a Sorcerer's wand into the Warlock's. You keep the version you chose, so you can hold a piece for a friend or another character; whoever you give it to still gets their own version.
+- Signature effects: most of the new equipment has an effect of its own, written in its description. Weapons can strike again, burst around the target, arc lightning-like to nearby enemies, wound over time, heal you or restore mana as you hit; armour can soften a hit or strike back at melee attackers; some pieces speed you up or heal you when you land a killing blow. Each has its own chance and cooldown.
+- Every piece of the new equipment now has a playstyle line that shapes a build for its vocation, shown in its tooltip with its signature effect. Warlocks can build around minion damage, blood magic and maximum health, cheaper blood spells or stronger curses and bleeds; Reavers around spell damage, Carnage, Blight poison or Bone Ward; Nightblades around backstabs, the offhand strike, longer Exposed or energy damage.
+- Chronomancers can build around Delayed Time, Collapse, Rewind or holy damage, and Knights, Paladins, Monks, Sorcerers and Druids around maximum health, reflection, leech, attack speed, dodge, holy or physical damage, their element, spell echo, penetration or healing power. The skills window now also shows holy and physical damage bonuses.
+- Three endgame signature effects, only on level 1000 and Dragon King pieces: Execute strikes an enemy you leave below 30% health a second time, Detonate makes a slain monster's corpse burst and hurt the enemies around it, and Last Stand heals a large part of your health when a hit leaves you below 30%. Every new weapon, shield, spellbook, piece of armour, ring and amulet from level 100 up now has a signature effect.
+- Signature effects play their own animations in their element's colours: slashes, fireballs, ice lances, lightning bolts, venom, soul skulls and holy orbs fly between enemies, novas erupt around the target, and a Detonate corpse explodes. Healing, mana and blocking effects have their own animations on you too.
+- The trinket slot's dragon trinkets are no longer listed as quivers in the market and can't be held in the hand.
+- The raids from Ironjaw to The Fallen Table can now reward the new equipment of their level, for every vocation, beside their usual gear. Vestaran Caches from Elite and Mythic monsters can hold it too.
+- The new equipment can be traded on the market and is listed in the Cyclopedia, with where it comes from and who buys it. Yasir buys every piece. The rarer pieces (level 150 and up, and the Dragonlord treasures) are also bought by Rashid and the djinns: Alesar and Nah'Bob take weapons, shields and armour, Yaman and Haroun jewellery and the rest. In Albion, Sir Bedivere buys all of it at the best price.
+- The new weapons grow through weapon proficiency like other weapons of their kind and level, so a level 1000 weapon has the full seven-level perk tree. The Nightblade's new daggers power its spells and off-hand strike. The high-level rings and amulets and the dragonskin quiver can roll seven or eight affix stars. The Adventure Guide counts the new equipment among each hunt's loot and gear.
+- The rarer drops among the new equipment have slots in the collection log's Rare drops section, so there are many new slots to fill and your completion percentage starts lower.
+- New level 1000 endgame gear beside moonsilver: armour, legs, rings and amulets for every vocation, plus weapons, shields, a spellbook, boots and hats, so far more of an endgame outfit can be put together. It drops rarely, and only in the hardest hunts, such as Soul War and Rotten Blood.
+- Dragonlord Treasures: four dragon sets with glowing, animated art. The Dragon Cultist (level 650, sorcerers), the Red Dragonlord (level 750, knights), the Dragonslayer (level 750, paladins) and the Dragon King's hoard (level 1000, every vocation). The first three drop from Dragolisks, Wardragons and Mega Dragons; the Dragon King's pieces only from The First Dragon and Vemiath. The sets give fire resistance, health or mana and more with 2, 4 and 6 pieces.
+- Seven smaller sets with bonuses for wearing 2 to 4 pieces: Russet Ranger, Apothecary, Arena Champion, Desert Nomad, Verdigris Adept, Candlekeeper and the level 1000 Ivory Regalia.
+- Four new dragon trinkets for the trinket slot, from level 650 to 1000, dropped by Dragolisks, Wardragons and Mega Dragons, each with an active effect: Dragon's Watch, Hatchling's Warmth, Draught of Kings and Dragon's Blood.
+- Albion quests now give equipment for your vocation as well: Sir Gawain's ranks (a ring, an amulet, a backpack and a level 500 ring), freeing each of the four isles (legs, a helmet or hat, armour, and a weapon or amulet for Gorre) and Beyond the Chasm (a level 1000 amulet). It rolls a random rarity, at least uncommon, where the piece can have one.
+- 51 new monsters roam existing hunting grounds: Greater Demons and Hungermaws at Ferumbras' Seals, Chubbymaws and Fatblows in Roshamuul Prison, a full Skeleton Elite barracks, Strigoi in the Edron vampire crypt, Fel Orcs at the Orc Fortress, Dwarf Electromancers and Warriors in the Kazordoon mines, Gargantuan Minotaurs in Mintwallin, Cyclops Warlords below Cyclopolis and many more, each with its own corpse and creature products.
+- Ogres have joined the troll caves of Ab'Dendriel, Venore and the northern isles, and even Rookgaard: watch out for Crimson Ogre Warriors there.
+- The Krampus Thaw: during December, frozen Krampuses may thaw out of the ice south-west of Svargrond and break free.
+- Deep in Roshamuul Prison lurks a rare Undead Annihilator Demon that shields itself in a bone cocoon when wounded.
+- Warlock: a new Archer minion, the Deadeye Revenant, rises instead of the Hollow Marksman from level 100. It takes the same two slots and hits a little harder, like the later minions of the other roles.
+- Warlock: seven more minions to raise as you level: the Cinderbone (25), Bone Vanguard (70), Hellbound Stalker (130) and Soulreaper (180) join the Warriors, and the Nightwing Harbinger (120), Keening Banshee (170) and Pale Spectre (200) join the Mages. Each hits a little harder than the one before it. Short on free slots, you still raise the best minion that fits.
+- Warlock: your minions now spread out around you and around their target instead of piling onto one square or standing under you, so you can see your whole army at a glance.
+
+### Changed
+
+- Diabolic Imps, Juggernauts, Banshees, Ghouls, Grim Reapers, Skeletons, Skeleton Warriors, Spectres, Cyclopes, Dwarfs, Dwarf Soldiers, Elves, Elf Arcanists, Elf Scouts and Goblins have new animated looks and, all but the Spectre, new corpses that decay from fresh to bare bones. Dwarfs come in four different looks.
+- Those monsters also drop new creature products, such as a juggernaut head, a banshee dress or a dwarf crossbow, which you can sell on the market.
+- Infinity Chalice: waves start bigger and faster-paced, with 6 creatures on wave 1 (was 3), up to 16 alone (was 12) and up to 36 for a full party. You can now keep up to 100 loot items a run (was 60).
+- Infinity Chalice: all the experience a run earns now grows by 10% for every 10 waves you clear, paid when you leave. Clear wave 100 and it is doubled.
+- Infinity Chalice: waves 25, 50, 75 and 100 now also give a Vestaran cache of your level on your weekly rewarded run (an Elite cache at 25, Mythic caches after that).
+- Warlock: your minions are now an army of skeletons and other undead with brand-new looks. Warriors rise as skeletons, skeleton soldiers and skeleton slayers, Guards as shielded skeleton warriors and elite skeleton guards, Archers as hooded skeleton rangers and Mages as skeleton adepts and elite skeleton mages. The Grave Wyrm and the Pactbound Wraith keep their looks.
+- Warlock: two minions were renamed to fit their new looks: the Gravewretch is now the Bone Legionary and the Marrowhulk the Bonewarden. Archer minions now shoot arrows instead of spears.
+- Warlock: bigger armies. You have 4 minion slots (was 3), 7 once promoted (was 5), and up to 12 with talents and gear (was 9). Each slot now holds back 5% of your maximum mana instead of 7%, so a full promoted army costs the same 35% as before. The army planner in your spellbook goes up to 12.
+- Gear made for your vocation's twin now changes into your own version the moment it reaches you: picked up, taken out of your depot or market inbox, or received in a trade. Before, it only changed when you logged in.
+
+### Fixed
+
+- Affix stones now work on trinkets, like on every other piece of equipment that rolls affixes.
+- Items no longer show empty imbuement slots in their description, the market or the Cyclopedia: gems in sockets replaced imbuing. The Adventure Guide's level 30 step now mentions gem sockets instead of imbuements.
+- A Reaver's, Nightblade's, Warlock's or Chronomancer's own version of a rare drop now fills that item's collection log slot, and the log's bad-luck drop now gives you your vocation's version instead of an item you cannot wear.
+- Exalted Monks can now equip the moonsilver katar, the moonsilver strike helm and the stellar moonsilver katar (only unpromoted Monks could).
+- The trinket slot now holds a single trinket. A stack of milk teeth, rainbow opals or cerulean abysses can no longer be put in it (a stack only looked stronger; it never gave more).
+
+<!-- /vestara-client:0.45.0 -->
+
 <!-- vestara-client:0.44.0 -->
 <!-- source-archive-sha256:4f26fb0bca3781dc11335fd18de997720c543be78d0673cde6a7c8c3e95e8184 -->
 <!-- source-content-sha256-v1:d32be756f0d219c6a8159f49b588afa2fe1d86e940bf64157578c5d4b681d799 -->
