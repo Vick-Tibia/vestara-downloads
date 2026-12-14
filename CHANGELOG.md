@@ -4,6 +4,57 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.47.0 -->
+<!-- source-archive-sha256:55570cd520619ca15fe70721ae8d7501d2cb9f8adb5a869fb769500d2f782b40 -->
+<!-- source-content-sha256-v1:7795fbbac63353e43c0d8f9323b54ec3990fdbb0ff0b2b5babe7517f9b354673 -->
+## 0.47.0 — 2026-12-14
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.47.0)
+
+### Added
+
+- The website has a smaller header with the most used pages and a Menu button that opens every page, sorted under Game, Community, Downloads and Account.
+- "Today in Vestara" on the website: today's boosted creature and boss, walking in their real game look, and the event running right now (for example "+50% experience weekend is active!"). You find it in the menu on every page and on the home page.
+- From launch the website's front page shows the live world instead of the countdown: players online, how many days Vestara has been live, the creature of the day and the event that's running, with a Play now button. A page left open on the countdown switches over by itself.
+- The login screen of the client now shows today's boosted creature and boss with their names before you log in, plus a banner when an event is running.
+- Giveaway codes: when you win a launch pack in a giveaway, log in on the website and type the code under Redeem a code on your account page. The whole pack goes to your account, exactly as if you bought it, and each code works only once.
+- Reavers now see their Souls on the health circle around their character: up to 10 marks fill along the arc as you gain Souls, drain as they fade, and light up brighter when you reach all 10.
+- Reavers now see their Carnage as up to 5 red marks inside the mana circle, glowing brighter at 5. At full Carnage a Reaver is wrapped in a blood aura that everyone around can see, until the stacks are spent or run out. It takes the place of any cosmetic aura you wear, which comes back afterwards.
+- Big spells now announce themselves: when you cast one of your class's big spells (Hell's Core, Eternal Winter, Annihilation, Requiem, Grave Tide and the like), a glowing aura in the spell's colour rises around you for a moment so everyone nearby sees it coming. Meteor Storm, Tempest and Blizzard keep their own larger aura for as long as they rage, and Temporal Cascade shows a clock face. Your own cosmetic aura stays on underneath.
+- The new monsters from the latest update (Greater Demons, Strigoi, Fel Orcs, Ogres and the rest) now have their own Bestiary entries, so they count towards charms, prey and tasks, and they have their own things to say while you fight them.
+
+### Changed
+
+- The XP gain rate in the Skills window and the Cyclopedia now counts every general bonus: premium, rested and campfire, Homestead meals, achievements, the Guild Charter, catch-up and low level bonuses, XP events, the global XP boost and party sharing. Hover it to see each one. Bonuses for a single monster, such as the boosted creature and prey, still come on top.
+- From launch, green stamina is gone: the 50% extra experience it gave is now part of the normal rate for everyone, so you earn the old green-stamina experience at every stamina level above 14 hours. Dipping below 39 hours no longer costs you anything; at 14 hours or less you still earn half.
+- From launch, premium no longer locks anything: every area, spell, boat and promotion is open to every player, with or without premium time.
+- From launch, premium time is a pure boost: +15% experience from hunting (up from +10%) and +15% experience in every homestead profession. Players without premium no longer get the beta's free +10%.
+- A Reaver's Death's Echo (the extra strike every 3rd basic attack) now has its own bold effect in your stance's colour: a red rend without a stance, a dark burst in Grave, a frost cross slash in Rime and a green rend in Blight, so you can see it land.
+- A Nightblade's offhand strike (the second hit an offhand dagger adds after a basic attack) now flashes a red cross slash on the target, so you can clearly see when it lands instead of losing it in the normal hit.
+- New monster balance: the Weakened Undead Demon now fights back properly instead of being free experience, Swamp Ogre Crushers and Frost Ogre Shamans are easier on low levels (the shaman now casts ice and calls winter wolves), Gargantuan Minotaurs are tougher than ordinary Minotaurs, and Dwarf Stonecarriers show their own look.
+- The new mid and high level monsters fight with their own abilities now: Greater Demons breathe hellfire and call Imp Minions, the Undead Annihilator Demon has a full set of death beams, ground slams, bleeds and skeleton summons, Krampus chains you in place, Cyclops Warlords stomp and hurl boulders, Skeleton Elites whirl and make you bleed, Fel Orc Warlords call in their warband, and many more.
+- Reaver Carnage can now be spent for burst: Soul Rend (+12% damage per stack), Soul Harvest (+8%) and Requiem (+15%) use up all your stacks for a bigger hit. Bosses and very large monsters now give a Carnage stack for every 5% of their health you deal, so it works where nothing dies; in a party your whole party's damage counts, as long as you are fighting that monster too. The tutorial card and spell descriptions explain it.
+- Reaver masteries reworked from player feedback. Your Reaver mastery points are refunded once at login so you can rebuild.
+- Reaver: the third mastery row is now one choice per stance. Soul Bond (Grave) sends the Souls you spend on Soul Rend and Soul Harvest to your thrall instead of it echoing those spells. Frozen Hide (Rime) coats you in ice that shatters after a few hits, damaging and slowing the monsters next to you. Contagion (Blight) is now a stronger choice node. Relentless, Butchery and Iron Hide are gone.
+- Reaver: Soul Hunger now gives a chance for an extra Soul on hit. Cold Steel (critical hits) replaces Cold Embrace, Septic Edge (a chance for an extra poison stack) takes Contagion's old place, Thrall Hunger (your thrall's bolts can store Souls) replaces Soul Siphon, and Thrall Fury (more thrall damage) replaces Deathless.
+- Reaver: Overflow now leaves 1, 2 or 3 Souls in your thrall per rank, and Soul Feast heals for Souls spent by Soul Harvest too. Soul Harvest no longer heals you on its own. Frostwarden no longer slows monsters with your hits outside Rime Stance; Lingering Chill and Frozen Hide provide those slows.
+- Esrik in Farmine now buys Zaoan and draken loot from everyone; you no longer need to finish the Farmine quests to sell it to him.
+- Locked items can now be moved around your backpacks, equipped and unequipped, and stored in your depot. They still can't be dropped, traded, put in your Supply Stash or sold to NPCs or on the Market until you unlock them; stowing a whole backpack skips them.
+
+### Fixed
+
+- From launch, in a party with shared experience, low stamina halved your experience twice and left you a quarter. It now halves it once, the same as hunting alone.
+- From launch, your account status shows real premium time: the Cyclopedia says Premium only when your account has premium time, and the character list no longer shows "Gratis Premium Account". Spells no longer carry a Premium label, and the blessings, daily reward and calendar texts no longer credit premium for things every player gets.
+- About 25 pieces of equipment, such as the Soulcutter, Spiritthorn Armor, Falcon Circlet, Ring of Ending, Phantasmal Axe and Helmet of the Deep, now have their own affix rating, so their affixes roll in the range that fits them instead of an estimated one. Fourteen of them, such as the Ring of Ending and the Phantasmal Axe, were also missing their playstyle line and now have one.
+- The Nightblade's daggers and offhand daggers (from the shadow dirk and parrying dagger up to the umbral main-gauche), the harrowed soulcutter and the soulshiv now have proper affix ratings and playstyle lines. Offhand daggers now rate by their level, so their affixes can roll as high as a main dagger's of the same level. The blue quiver's affixes can roll a little higher.
+- The blessings button next to your inventory now shows the blessings you actually have, instead of saying you are not protected while you are blessed.
+- The Weekly Progress bar in the Hunting Tasks window now fills up as you complete weekly kill and delivery tasks instead of staying empty.
+- Sandstorms no longer flicker when you move fast: blowing sand, dust and fog now slide smoothly past like the rain does, even with haste.
+
+<!-- /vestara-client:0.47.0 -->
+
 <!-- vestara-client:0.46.0 -->
 <!-- source-archive-sha256:b480057639b86d9f0344e73841e690cfcbe8901167cc9fd5bc05cafdcf88257b -->
 <!-- source-content-sha256-v1:ea0acb03d4b026441c2ba8e11a947e9a135ad3114708ffedd80538d113d300d0 -->
