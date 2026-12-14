@@ -4,6 +4,21 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.47.1 -->
+<!-- source-archive-sha256:1fd1eb52da35f7660fbabb2c7fc6842c6b6ce2eb842eb517df8db9392cb8084c -->
+<!-- source-content-sha256-v1:596c511be76d4f67980a171ecb38811b40c3bdbc2c910d6005b5392f444ef064 -->
+## 0.47.1 — 2026-12-14
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.47.1)
+
+### Fixed
+
+- The Launcher can install the latest client update again: version 0.47.0 showed "Missing or oversized remote client manifest" and could not be downloaded.
+
+<!-- /vestara-client:0.47.1 -->
+
 <!-- vestara-client:0.47.0 -->
 <!-- source-archive-sha256:55570cd520619ca15fe70721ae8d7501d2cb9f8adb5a869fb769500d2f782b40 -->
 <!-- source-content-sha256-v1:7795fbbac63353e43c0d8f9323b54ec3990fdbb0ff0b2b5babe7517f9b354673 -->
