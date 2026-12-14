@@ -4,6 +4,52 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.48.0 -->
+<!-- source-archive-sha256:a39a494b882c25baf590dffbea79f7c9467092573ab449f642f53cb1bc52f9d0 -->
+<!-- source-content-sha256-v1:014d060a52067cd127d17ae12f0936cb63dc38bb178c08a5e783ccb25a47e4cf -->
+## 0.48.0 — 2026-12-14
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.48.0)
+
+### Added
+
+- Nightblades get their own shadowed versions of 18 more Paladin armour pieces, with sword fighting instead of distance fighting: wood cape, master archer's armor, enchanted werewolf helmet, the four soul tabards, dark whispers, embrace of nature, winged boots, ghost chestplate, bast legs, eldritch breeches, feverbloom boots, stoic iks casque and boots, and norcferatu skullguard and thornwraps.
+- A Nightblade who gets one of these pieces receives the shadowed version, and pieces you already own change to your vocation's version when you log in. The Paladin originals are for Paladins only again.
+
+### Changed
+
+- The Annihilator can now be done by one to four players. It's always the same six demons, so going in alone is a real risk. The lever also works again as soon as the demon room is empty, instead of only once a day for the whole server.
+- Nightblades can now wield most one-handed swords that were for knights only, such as the umbral blades, summerblade, winterblade, naga sword and the new swords from squire sword to dragonwing bejewelled blade. Swords that already have a Nightblade dagger version (the sanguine and moonsilver blades, cobra sword, lion longsword, soulcutter and plain inferniarch blade) stay with knights. As before, a sword works in place of a dagger, but your spells hit softer and there is no offhand strike.
+- Looking at an item (Shift+click) no longer puts green text in the middle of the screen: the item card shows everything. The text still goes to the Server Log, and doors, signs and creatures keep their text.
+- The Warlock's Grave Wyrm is now as fast as your other minions, so it runs up to your target and bites in melee instead of trailing behind.
+- The Grave Wyrm now turns to face where it breathes before it unleashes its breath, instead of breathing sideways or backwards.
+- Nightblade: Storm Edge's lightning arcs from basic attacks now show only a small bolt, so fights are easier to read. The big chain lightning burst now marks a Static discharge of 5 stacks instead.
+- Reaver: Soul Harvest no longer uses up your Carnage stacks, so casting it on cooldown keeps them ready for Soul Rend or Requiem. It still gets the normal Carnage damage bonus while you hold stacks.
+- Big square spell areas are now round, like Great Fireball and Divine Caldera: they reach just as far, but the far corners are no longer hit. This covers Death Echo, Paradox, Plague and Crimson Plague, Wyrm's Fall, Hemorrhage during Crimson Ascension, Blade Fan's wider spin, Thousand Cuts, Smoke Bomb's bigger cloud, Requiem in Grave Stance, Time Fracture, Death Blossom, Death Toll, and the Warlock dragon's Blight Orb and Grave Roar and the Nova of its mage minions.
+- Raid bosses have much less health, so a party at the level a raid is made for can finish well within the time limit: Hollowbark 420,000 (was 1 million), Ghazbaran 1.4 million (was 2.5 million) and his two lieutenants 60,000 each (were 150,000), Ferumbras 2.6 million (was 7.5 million), each Knight of the Fallen Table 1.8 million (was 4 million), the Envoy of the Heavens 3 million (was 8 million) and Lucifer 8 million (was 24 million). Ironjaw is unchanged.
+- Infinity Chalice: the loot and wave rewards a run sends to your depot mail now arrive packed in a backpack (with more backpacks inside it when it fills up), so each run is one item in your mail instead of a long list of loose pieces.
+
+### Fixed
+
+- The Dungeons & Raids window shows all its text again: boss descriptions, field notes, rewards, the party list and the time limit are no longer cut off, and the right column scrolls when a raid has a lot to say.
+- Dropping a bag that holds a locked item now says which item inside is locked, instead of asking you to unlock the bag you had already unlocked.
+- The new smaller creatures (Imp Minions, skeletons, elves, dwarves, goblins, ghouls, strigoi, vampires and others) and their corpses now stand on their own square instead of floating a square up and to the left.
+- Selling to merchants who buy a lot of items, such as Yasir and Sir Kay, no longer makes the game freeze for a moment after every sale.
+- The stoic iks casque now checks its level and vocation when you put it on.
+- The new equipment no longer drops from monsters far too weak for it: snakes, bats, orcs and the like stop dropping gear meant for level 50 to 200. Each piece now drops from monsters worth hunting at roughly its level.
+- Spectres and the Warlock's Pale Spectre minions look like classic Spectres again, so they float the right way when moving east or west instead of flipping between front and back.
+- Warlock texts no longer say your minions can be hit: Grave Ward, Bone Wave, Detonate and the Soul Anchor gem now describe how they work today (Guards make you take less damage instead of blocking, and Soul Anchor lowers the mana your army reserves).
+- Your wings, aura and effect now stay on after you die or log out. Before, they came back switched off and you had to put them on again in the outfit window.
+- Capes, cloaks, mantles and the other large back pieces now hang from your shoulders instead of sitting too low on your character, in every direction and in the store pictures.
+- Raid rewards now only give gear your class can use. Reavers no longer get shields or one-handed weapons from raids: they get two-handed swords, axes and clubs instead. Pieces that have a version for your class, such as the harrowed Reaver pieces, come as that version.
+- The moonsilver bag from The False Ascension now holds a piece for the class of whoever opens it, so a Knight no longer opens it into a bow and a Reaver no longer into a shield or a one-handed weapon.
+- Vestaran caches now open into equipment for the class of whoever opens them, wherever they came from (Elite and Mythic monsters, the Infinity Chalice): no more bows for Knights, wands for Paladins, or shields and one-handed weapons for Reavers.
+- The game no longer closes when you or a player near you takes off wings that have a front piece, for example when wings switch off or change during a hunt. It could crash everyone who could see that player.
+
+<!-- /vestara-client:0.48.0 -->
+
 <!-- vestara-client:0.47.1 -->
 <!-- source-archive-sha256:1fd1eb52da35f7660fbabb2c7fc6842c6b6ce2eb842eb517df8db9392cb8084c -->
 <!-- source-content-sha256-v1:596c511be76d4f67980a171ecb38811b40c3bdbc2c910d6005b5392f444ef064 -->
