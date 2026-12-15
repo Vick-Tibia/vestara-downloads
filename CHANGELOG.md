@@ -4,6 +4,66 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.49.0 -->
+<!-- source-archive-sha256:41b23381ca1eeb90e54e5f0a5d26eee26b39c98721f9218c5fc24f9f61615696 -->
+<!-- source-content-sha256-v1:2bfe060a2cdc8b62e2759b8a4dcfb168172b2365992800cfd9e95dc9598c930e -->
+## 0.49.0 — 2026-12-15
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.49.0)
+
+### Added
+
+- Every vocation can now walk the Merudri pilgrimage of The Way of the Monk: ask Enpa-Deia Pema in the Blue Valley about the pilgrimage to begin. Completing it awards the Hope of the Merudri achievement and 10 Wheel of Destiny promotion points to every vocation; players who already finished get the achievement when they log in.
+- Monks now take 2% less damage from melee auto-attacks for every Merudri shrine they have honoured, up to 20% after all ten.
+- Knight masteries, Battle Drill: your Knight attack spells deal 3/6/9% more damage and your attack spells cost 5/10/15% less mana.
+- Knight masteries, Bloodletting: your Knight attack spells make enemies bleed for 6/10% of the hit, and each enemy can hold up to 5 of your bleeds instead of 3.
+- Knight masteries, Flowing Blade: after a Knight attack spell hits, your next swing within 2 seconds deals 20/35% more damage.
+- Monk spells have their own animations instead of the white whirl they shared with Knights: palm strikes, rising kicks, tiger claws, jade winds that sweep the area you hit, and a jade dragon that coils around you for Spiritual Outburst.
+- Monk masteries, Hundred Fists: every Harmony you spend makes one of your next basic attacks hit 20/35% harder, up to 10 attacks.
+- Monk masteries, Mending Fist: your spenders heal you and your most wounded party member for 5/8% of the damage they deal.
+- Monk masteries, Flowing Forms: every different builder you hit with since your last spender makes the next spender 3/5% stronger, up to 5 builders.
+- Warlock masteries, Command the Dead: your area spells order every minion to strike a monster they hit at once for 40/60% of a hit, at most every 4 seconds.
+- Warlock masteries, Blood Bargain: your attack spells also cost 1% of your maximum health and deal 8/12% more damage. With the Blood Oath, that blood builds Bloodlust too.
+- Warlock masteries, Malediction: a spell that hits a monster under your curse or bleed sets off 60/100% of one of its ticks at once.
+- Nightblade masteries, Fixation: every hit in a row on the same target makes your next ones on it 1/2% stronger, up to 5/10%. Hits on the monsters around it don't break the row.
+- The Cyclopedia's Items tab has a new Fist weapons category under Weapons, listing the Monk's nunchakus, bos and other fist weapons, with the class and one-/two-handed filters.
+
+### Changed
+
+- The enlightenment items you receive at the Merudri shrines now roll a rarity, like other quest rewards.
+- The Knight mastery tree was reworked so your spells matter in every path, not only your swings. All Knight mastery points are refunded once: open the Masteries window to spend them.
+- Knight, fighting styles: you now choose one of Bloodletting, Flowing Blade or Retaliation. Retaliation has 2 ranks: every 5/4 hits you take, your next swing strikes a second time for 65/80%. Relentless and Steadfast are gone, Precise moved to row 5 and Second Wind to row 2.
+- Knight: Battle Rhythm's Momentum now also builds when an attack spell hits. Gathering Storm's bonus and Precise now count for Knight attack spells too. Precise gives 4/7% critical chance and 10/15% critical damage.
+- Knight: Gathering Storm and Gale Slash are now useful without Windfury. Gale Slash's next swing, and a full Storm every 10 seconds, bring one extra swing at 60% strength.
+- Knight: Kinetic Armor works with any stance as long as you wear a shield, and its waves hit harder: up to 15/20/25% of your shield's power.
+- Knight: Bastion with a shield now takes 6/10% off the damage you take and makes Kinetic Armor's waves 25/50% stronger. At rank 2 you also take 10% of the damage monsters deal to party members next to you, but never below 30% of your own health.
+- Knight: spells that taunt now fill Unbreakable too (5 Resolve per cast), and while you are Unbreakable, Kinetic Armor's waves come every 2 seconds.
+- Knight spells have new animations. Spinning Assault comes in two waves: a ring of steel that hits, then a red one that starts the bleeds. Gale Slash cuts in one wide arc, and Shield Bounce throws a real steel shield (a ring of blue light without a shield), and Seismic Wave's Aftershock, Kinetic Armor and Retaliation have new looks.
+- The Monk mastery tree was reworked: row 3 is now about what spending Harmony gives you. Way of the Wind and Way of the Flame are gone, Way of the Stone moved to row 5 and Inner Peace to row 2. All Monk mastery points are refunded once: open the Masteries window to spend them.
+- Monk: Serene Mind now makes you Serene for 3/4/5 seconds whenever you spend 5 Harmony, even in a party or surrounded. Dragon Fist deals 20% more damage to bosses, which can't be rooted. Ripple heals you when no party member is near.
+- Monk: Spiritual Outburst now hits up to 8 enemies, jumps up to 3 tiles between them and uses the Harmony you cast it with, so it hits much harder.
+- Monk: Chained Penance now hits 5 enemies, with each jump 5% weaker than the one before.
+- Monk Wheel of Destiny: Augmented Mystic Repulse II now gives +40% damage, Augmented Chained Penance I an extra target and II +18% damage, and Augmented Flurry of Blows II +15% damage.
+- Monk Wheel of Destiny: the gem mod for Focus Serenity now takes 150 seconds off its cooldown, as its description says, instead of 300.
+- The Warlock mastery tree was reworked: row 3 is now one way of fighting per path. Unholy Precision and Desperation are gone, Grave Patience moved to row 2 and Grave Ward to row 5. All Warlock mastery points are refunded once: open the Masteries window to spend them.
+- Warlock: the minion masteries now also help you with the Blood Oath. Grave Discipline makes blood spells 3/6/9% stronger, Bound Souls keeps Bloodlust 1/2/3 seconds longer, Bone Harvest gives 0.5/0.75/1% health per kill, Dark Offering heals 2/3% when Hemorrhage hits, and Grave Patience makes Hemorrhage 10/20/30% stronger.
+- The Nightblade mastery tree was rearranged: Opportunist is now on the Edge path and costs 3 points instead of 6, Whirling Steel is on the Shadow path, Bloodthirst moved to row 2 and Shadow Hide to row 5. All Nightblade mastery points are refunded once: open the Masteries window to spend them.
+- Nightblade: Evasive now also takes 2/4/6 seconds off Evasion's cooldown.
+- The Shattered Isles: every character now starts with the island storyline done (Eleonore's ring and errand, the mermaid's poem, the djinn's date and Chondur's counterspell), so Goroma, Meriana, Nargor and the Laguna Islands are open from the start and the quest log shows those steps complete. The Sabrehaven missions, Ray Striker's missions, the ship and the pirate outfit are still yours to earn.
+- The Discord buttons in the Launcher, the game's top menu and the Store now open our new Discord invite.
+
+### Fixed
+
+- Monk attack spells were ignored by your masteries, equipment, gem and set bonuses. They all count now, so Monks deal noticeably more damage, and Dragon Ascendant's spirit dragon, Chi Burst, Overflow, Dragon Fist and Tiger Rake finally trigger.
+- Monk masteries: Inner Fire, and Dragon Ascendant making Virtue of Harmony count as Serene, did nothing. Both work now.
+- Wheel of Destiny: gem mods that add capacity gave Monks and Nightblades nothing, and the Monk's Spirit Mend gem mod did not grow with its grade.
+- The Merudri shrine of Respect on Tyrsung can now be reached: two spots on the mountain's north side no longer have a wall in the way, so you can levitate up to the plateau.
+- Enpa-Deia Pema and Enpa Rudra now tell you where the next Merudri shrine really is, instead of always pointing south of Thais.
+
+<!-- /vestara-client:0.49.0 -->
+
 <!-- vestara-client:0.48.0 -->
 <!-- source-archive-sha256:a39a494b882c25baf590dffbea79f7c9467092573ab449f642f53cb1bc52f9d0 -->
 <!-- source-content-sha256-v1:014d060a52067cd127d17ae12f0936cb63dc38bb178c08a5e783ccb25a47e4cf -->
