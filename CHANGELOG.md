@@ -4,6 +4,34 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.50.1 -->
+<!-- source-archive-sha256:d05c947c5eb76c8b584d05c4ad0532807e0e950e33026c27a8128d9c6eeb54b6 -->
+<!-- source-content-sha256-v1:b8b6d13541f62d140b483690da650ebb672cf639b8ad10949d7cbc26ea6d2f04 -->
+## 0.50.1 — 2026-12-16
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.50.1)
+
+### Added
+
+- The great walled fortress of Albion is whole: its eastern island with the lava ruins, the gardens and the south gate are open to hunt, more than twice the ground it had.
+- Gorre has its western islet and its ship, and Tintagel its southern villa, reached over a new pier.
+
+### Changed
+
+- The ferry to Tintagel lands on the east beach, and Boatwoman Morwen waits there too.
+
+### Fixed
+
+- Albion's isles no longer end in straight cuts or black emptiness: every isle has its own coast and sea around it.
+- Monsters on Albion's isles no longer stand in the sea, and nobody can walk over open water there any more.
+- The deeper floors of the purple caverns, the lava cave, the ruined caves and the fortress caves have stairs. Before, nobody could reach them, so the Five Statues missions of Fafnar and the bonelord could not be finished.
+- Lucerne the Lamplighter appears in the middle of Tintagel's castle instead of out at sea.
+- The minimap shows the repaired isles.
+
+<!-- /vestara-client:0.50.1 -->
+
 <!-- vestara-client:0.49.0 -->
 <!-- source-archive-sha256:41b23381ca1eeb90e54e5f0a5d26eee26b39c98721f9218c5fc24f9f61615696 -->
 <!-- source-content-sha256-v1:2bfe060a2cdc8b62e2759b8a4dcfb168172b2365992800cfd9e95dc9598c930e -->
