@@ -4,6 +4,38 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:0.50.2 -->
+<!-- source-archive-sha256:8642c9d7fc824c929d8f846d406fed4ab325c67f1cf82195b6cd28e059f12549 -->
+<!-- source-content-sha256-v1:aa6f65da8f709a46b19273e786374a328c1806f47045556e2c1c6dafb1d827cf -->
+## 0.50.2 — 2026-12-17
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-0.50.2)
+
+### Added
+
+- Albion: the great walled fortress's caves go deeper. Floor 10 opens into a further cave with a ramp down to a winding hall on floor 11, both full of angels from the fortress.
+- Weapon ultimates: every weapon of level 400 and up (the new ones, the soul and sanguine weapons of every class) and every moonsilver weapon now has its own ultimate spell, unlocked once you fully master that weapon and cast while holding it. Each one is a short show of force fitting its vocation and weapon: a windup, a shout, then a big finish. They share one minute of cooldown. Moonsilver ultimates strike with moonsilver, and as holy against the creatures moonsilver cannot hurt.
+
+### Changed
+
+- Oscar the Gravekeeper now wears the new ghoul look and shuffles around between his graves instead of standing still.
+- Forge: every tier on a weapon now also gives +1 attack, and every tier on an armour, helmet, legs or boots +1 armour, on top of its affixes. Items you already forged get it at once; the forge window shows it before you upgrade. Wands and rods are not affected.
+- Weapon mastery now grows ten times faster than before, so the higher perk levels and the new weapon ultimates are within reach of regular hunting.
+- Weapon mastery: for Reavers, Nightblades, Occultists and Chronomancers, the mastery perks that boost a spell now boost their own spell of the same kind instead of a Knight, Sorcerer or Druid spell they cannot cast (for example Annihilation becomes Soul Rend for a Reaver and Eviscerate for a Nightblade). The mastery window names their spell. Cooldown perks are scaled to the spell's own cooldown.
+- Weapon mastery: 33 of the new weapons now use the same mastery tree as other weapons of their kind and level. The starter weapons no longer carry a special tree stronger than any other low-level weapon's, a few high-level weapons get the tree of their level instead of an upgraded or much lower one, the key axe gets a one-handed tree, and the chronomancer's sceptre a wand tree. Weapon experience on them is kept, but check the perks you chose: the tree's options changed.
+
+### Fixed
+
+- Fog no longer shows square patches when you stand under tree tops or other things on the floors above you, such as in the Ghostlands.
+- Albion: the sea around Gorre, Tintagel, Stormkeep, Lyonesse and the fortress isle no longer ends in straight-edged boxes; every isle sits in an even ring of sea, without floating debris.
+- Albion: 13 creatures in Lyonesse's keep that stood on crates and chests, and so never appeared, now walk about there.
+- Reaver and Nightblade: item bonuses for their single-target spells (such as Soul Rend damage on a weapon) now work.
+- Weapon mastery window: the moonsilver weapons, the gobcalibur and the gobbin hood bow now show the mastery tree they really use, instead of another weapon's.
+
+<!-- /vestara-client:0.50.2 -->
+
 <!-- vestara-client:0.50.1 -->
 <!-- source-archive-sha256:d05c947c5eb76c8b584d05c4ad0532807e0e950e33026c27a8128d9c6eeb54b6 -->
 <!-- source-content-sha256-v1:b8b6d13541f62d140b483690da650ebb672cf639b8ad10949d7cbc26ea6d2f04 -->
