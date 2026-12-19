@@ -4,6 +4,39 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.0.2 -->
+<!-- source-archive-sha256:1ab9610c3f83f9778c19042a8addf0192ec32b64062e25688e9cb008ca743784 -->
+<!-- source-content-sha256-v1:f316dc46cf9735d608df6de54fc2e7cf1912a544ba2ecadc318e143dfb8c0a7f -->
+## 1.0.2 — 2026-12-19
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.0.2)
+
+### Added
+
+- Materials from the newer monsters, such as skeleton ribcages, cyclops heads, minotaur horn pairs and demon heads, can now be sold: Sir Kay in Albion and Yasir buy all of them, and Tom on Rookgaard buys the ones from weaker creatures.
+
+### Changed
+
+- Monsters that run away when badly hurt now start running at the intended point, a little earlier than before.
+- Furniture sellers no longer sell the steward's desk for now: it does nothing yet. It comes back once it has a use; desks already placed stay where they are.
+
+### Fixed
+
+- Deer and other shy animals run from you again instead of following you around.
+- The website now tells you to log in to the game with your account's email address, which is what the game asks for.
+- A torch worn as a trinket keeps its rarity and affixes when you light it or put it out.
+- Using a public oven or campfire now opens the cooking window for simple recipes, instead of only switching the oven off. A cold oven is lit when you use it.
+- Training weapons now visibly count down their charges while you train, and their tooltip shows one Charges line with charges left out of the total.
+- Using a compost bin now opens its composting recipes, instead of saying it does nothing yet.
+- A kitchen, artisan bench or storage barrel that you turned can be used again; before, a turned one said you could not use it.
+- Using your storage barrel opens the Storage tab of the Homestead window, and using a sprinkler or scarecrow opens the Garden tab.
+- Walking with the keyboard no longer stops after you click one of the game's windows; you no longer have to click the game screen again first.
+- Character pages on the website now show the names and pictures of the newer weapons and armour instead of an item number.
+
+<!-- /vestara-client:1.0.2 -->
+
 <!-- vestara-client:0.50.2 -->
 <!-- source-archive-sha256:8642c9d7fc824c929d8f846d406fed4ab325c67f1cf82195b6cd28e059f12549 -->
 <!-- source-content-sha256-v1:aa6f65da8f709a46b19273e786374a328c1806f47045556e2c1c6dafb1d827cf -->
