@@ -4,6 +4,43 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.0.3 -->
+<!-- source-archive-sha256:213873909725688f9e1a9dbc2e866fc3ed00e38ac281bd39372c900d94d2f798 -->
+<!-- source-content-sha256-v1:ed884d81e9f35d10c584adf29222e23cab91c4ae4f1c94c7c130da8e425202fe -->
+## 1.0.3 — 2026-12-20
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.0.3)
+
+### Added
+
+- New command !yasir: type it in chat to see which city Yasir, the oriental trader, is visiting today and where exactly he stands.
+- The skills window now has a Professions section below Fishing, with your Mining, Herbalism, Skinning, Cooking, Crafting and Farming levels and a bar for each that fills as you gain experience. Hover over a row to see how much experience the next level needs. You can hide a bar by clicking its row, like the other skills.
+- Crafting and Cooking: the Professions window now shows what an item does. Select a recipe and hover over the picture or name of what it makes, or over any of its ingredients, to see the same item card you get in your backpack: stats, effects and description. So you can read what a meal, elixir or tool does before you make it.
+- The Launcher has a Website button next to Discord. It opens vestara-ot.com, where you find your account, the highscores and the shop.
+- Website: a log out button in the top bar and in the menu, on every page while you are logged in.
+
+### Changed
+
+- The two handed sword and the crystal sword no longer need a level, so new Reavers and Knights have more two-handed swords to choose from besides the broadsword. To fit their new place, the two handed sword now has 28 attack (was 30) and the crystal sword 30 attack (was 35).
+
+### Fixed
+
+- Trading with merchants who buy a lot of items, such as Yasir, no longer makes the game stutter every time you sell something.
+- Taking off wings, auras and effects in the outfit window works again. Before, the window kept offering the wings you had taken off, so pressing OK later (even just to change colours) put them back on. A change made while you are transformed, for example in a mastery form, now also sticks once the form ends.
+- The magic gold converter works again: switched on, it changes every 100 gold into a platinum coin and every 100 platinum into a crystal coin from anywhere in your backpack, no matter how high your coins are stacked or how they are split. Its charges now count down where you can see them, and switching it off and on no longer makes it burn charges faster.
+- The gold converter now works on coin stacks bigger than 100: using it on a stack of 100 or more changes 100 of them up, and using it on a smaller stack changes one coin down.
+- The "attack next target" and "attack previous target" hotkeys no longer pick other players or NPCs from the battle list. They only go through monsters.
+- Clearing the hotkey of an empty action bar slot now removes the key from the slot right away. Before, the key stayed written on the slot until you dragged something onto it.
+- Party frames no longer show a member twice after they died and joined the party again. A character that dies now leaves the party and can be invited again; this also stops shared experience being split with a member who was no longer there.
+- Trying to leave a party during a fight now tells you to wait until you are out of combat, instead of telling you to contact the administrator.
+- Right-clicking an NPC (or choosing Talk) now greets only that NPC. Before, every NPC standing close by answered too and their windows opened over each other, for example at the banker in the Thais depot. Typing "hi" yourself still greets everyone nearby.
+- Website: after changing your password, redeeming a code or managing your guild, a message now pops up telling you whether it worked. Before, that message was at the top of the page, where you usually could not see it.
+- Website: after confirming a new email address, the page now says that you log in to the game with the new address from then on.
+
+<!-- /vestara-client:1.0.3 -->
+
 <!-- vestara-client:1.0.2 -->
 <!-- source-archive-sha256:1ab9610c3f83f9778c19042a8addf0192ec32b64062e25688e9cb008ca743784 -->
 <!-- source-content-sha256-v1:f316dc46cf9735d608df6de54fc2e7cf1912a544ba2ecadc318e143dfb8c0a7f -->
