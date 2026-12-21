@@ -4,6 +4,51 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.2.0 -->
+<!-- source-archive-sha256:20c4ea081ae0d08a54e3c525b1b9c38af7f723e4a199431d6a638a09600ae06c -->
+<!-- source-content-sha256-v1:497d2513480b682d5e5ef145f41eb1715dd271ea59bebff3661b692c58bfa35c -->
+## 1.2.0 — 2026-12-21
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.2.0)
+
+### Added
+
+- New quest line in Thais: The Old Master's Tally. Master Eon Dung, a veteran warrior in the front hall of the temple, rewards you the first time you win each raid: The Ironjaw Feast, The Black Keep, The Hollow Grove, Ghazbaran's Proving Ground, Ashes of Ferumbras, The Knights of the Fallen Table and The False Ascension. Your quest log shows which raids you have won and which are left.
+- Every first raid win Master Eon Dung pays for gives a large amount of experience (250,000 for Ironjaw, up to 128 million for The False Ascension) and a small bonus that stays with you for good. Win all seven for 2% more maximum health, 1% more maximum mana, 3% more damage and 2% less damage taken. The Skills window lists them under Quest Bonuses.
+- Raids you already won before this update count too: talk to Master Eon Dung, agree to join his tally and ask for your reward.
+- Houses are now bought at their door. Look at the door of a house nobody owns and a small window shows its size, rent and price with a Purchase button. If you cannot buy it, the window says why. Look at an owned house to see its owner in the same window.
+- The price of a house is 1,000 gold per square metre plus the first rent. The Houses tab of the Cyclopedia lists the price of every house that is for sale.
+- Bot: every spell and item in the Self Healer now has an Edit button (or double-click the line). Its values go back into the fields, and Save changes it in place, so you no longer have to delete it and make it again. Cancel leaves it as it was.
+- Cyclopedia, Items: when many creatures drop an item, click "View more" under the list to see the rest of them.
+- Skills window: hover a skill to see the bonus your skill level gives you, and at which level the next one comes. Weapon skills add damage to your weapon hits, magic level adds spell damage, shielding gives a chance to block a hit completely, and fishing makes reeling and hooking easier.
+
+### Changed
+
+- Forge: every tier on a wand or rod now gives +1 magic level and +2 damage on the wand's own attacks, on top of its affixes. Wands and rods you already forged get it at once. The item's details and the forge window show it.
+- Cyclopedia, Items: "Dropped by" now lists ordinary creatures first and bosses after them. Before, bosses with their high drop chances filled the list and hid the creatures you can hunt.
+- House auctions are gone: there is no more bidding or waiting. If you had a running bid, all of its gold is returned to your bank with this update.
+- Guildhalls are bought by the guild leader and paid from the guild bank: the price, the first rent and every later rent. Every member can help pay by saying "guild deposit" and an amount to a banker. The guild log shows each payment for the hall.
+- Fishing outside the named waters now gives the common and uncommon fish of the nearest named water only. Before, fish from far away could bite too, such as a Thaian Mackerel in Edron. Rare fish still bite only in their own named water.
+- Item details: the large Armor number at the top now includes the item's Armor affix, the way Attack already does on weapons. A helmet with 8 armor and +3 Armor shows 11.
+- Cooking: when a dish fails, the message now says that you are left with overcooked noodles.
+
+### Fixed
+
+- Adventure Guide: the level 40 goal about the Exaltation Forge described the old way of fusing two items, and its button opened the old window. It now explains how to salvage spare gear for essences and use them to raise your item's tier, and where to find the forge.
+- Bot: a wrong or missing value in the Self Healer no longer empties the fields you had already filled in.
+- Bot: "Reset Current Profile" in the Self Healer now shows the emptied profile straight away, and healing with an item at an exact health value ("Current Health", "Equal To") works.
+- Holding a walking key at some stairs, ramps and stacked items could disconnect you, most often with a high frame rate. You can now hold the key without being disconnected, and walking there is as fast as before. The on-screen joystick had the same problem and is fixed too.
+- A short pause of the server or a hiccup in your connection could disconnect you right afterwards, because everything you did in the meantime arrived at once. That no longer counts against you.
+- The client could close suddenly without any error message or crash report, at any moment and seemingly at random. This happened when something small went wrong in the background, such as a window or script asking for something that was not there. Such a mistake is now only written to the log and the game keeps running.
+- After the client crashed or was closed by force during its very first session, it could refuse to start again. It now always starts.
+- A character that was dead when the server stalled for a moment could no longer log in: every attempt said "You are already logged in." until the next server restart. Logging in now takes the character over as it should.
+- Equipment added to a corpse by the Collection Log's bad luck protection (for example a dragon shield), and a nemesis' extra Collection Log drops, came without a rarity. They now roll one like any other drop.
+- Wheel of Destiny: hovering a perk with a word like "Divine" in its name (for example Augmented Divine Caldera) showed a winged item frame with cut-off text and colour codes. It now shows a normal, readable tooltip.
+
+<!-- /vestara-client:1.2.0 -->
+
 <!-- vestara-client:1.1.0 -->
 <!-- source-archive-sha256:8d55a4287794a9b47b3f88f1381584ff01a08a0017ff8e9fecc4f123848f0dca -->
 <!-- source-content-sha256-v1:cbbcc48c2750aec1e7b5aafd231d313f37274a75cb6c753b75051bbb5df1a139 -->
