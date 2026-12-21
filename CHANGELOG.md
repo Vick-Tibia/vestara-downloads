@@ -4,6 +4,58 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.1.0 -->
+<!-- source-archive-sha256:8d55a4287794a9b47b3f88f1381584ff01a08a0017ff8e9fecc4f123848f0dca -->
+<!-- source-content-sha256-v1:cbbcc48c2750aec1e7b5aafd231d313f37274a75cb6c753b75051bbb5df1a139 -->
+## 1.1.0 — 2026-12-21
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.1.0)
+
+### Added
+
+- New foes in the Hero Fortress north of Edron: Footmen, Guardsmen, Hero Scouts and Black Knightesses, and more rarely Royal Heroes and Royal Heroines. They stand among the squires, renegade knights, grandmasters and heroes there, are about as strong as those, and each has a bestiary entry.
+- Each of the new foes fights in its own way: Footmen and Guardsmen thrust, bash with the shield and throw spears, Hero Scouts shoot volleys, poisoned arrows and shots that slow you, the Black Knightess throws dark lances and shouts you to a crawl, and the Royal Hero and Heroine strike with holy light.
+- The new foes drop their own materials: footman's chain helmet, guardsman's plate armor and plate shield, black knightess helmet, hero's broken bow, royal hero helmet and royal hero shoulderplate. Yasir and Sir Kay in Albion buy them.
+- The Black Knight can now drop a black knight helmet and a black knight sword, and Heroes a hero's cape and a noble shield. Yasir and Sir Kay in Albion buy all four.
+- The Cyclopedia and the item details now name the merchants who buy the materials of the newer monsters (skeleton ribcages, cyclops heads, demon heads and the like) and what they pay: Yasir, Sir Kay in Albion and, for the ones from weaker creatures, Tom on Rookgaard.
+- New raid: The Black Keep, for four players of level 100 and up, resets daily. It fills the gap between The Ironjaw Feast (50) and The Hollow Grove (150). You face Lady Ravenna, the Black Knightess, commander of the Black Order, in her hall.
+- The Black Keep: get out from in front of Lady Ravenna's blade, step off the marked line of her lance and kill her Oathguards, who halve the damage she takes. When she orders you to kneel, stand right next to her or far away: the ground in between is struck.
+- The Black Keep rewards experience (up to level 180), 45,000 gold, gold and silver tokens, a Resonance Gem, one piece of level 60 to 130 gear for your vocation and a chance at a trinket. It has three new achievements.
+- Trainer islands: two islands with 269 training booths, each with two training machines to train your skills on. Step into the magic forcefield next to the "TRAINERS!" sign in the temple of any major city to get there. The east island has six floors of booths; a teleport in its hall leads to the west island.
+- Trainer islands: to leave, step into the forcefield in your booth or in the hall and you are back in your home temple. Training on the machines brings your stamina back, as on an exercise dummy.
+- New setting "Walk diagonally with Q, E, Z and C" (Options, Controls, under Movement). Turn it off if you walk with W, A, S and D and do not want Q, E, Z and C to move your character; the four keys are then free for your own hotkeys. It is on by default, so nothing changes unless you switch it off.
+- Sorcerers can now conjure two new heavy runes: Flame Lance (fire, "adori gran flam") and Thunderbolt (energy, "adori gran vis"). They hit as hard as Sudden Death, anyone with level 45 and magic level 15 can use them, and Merlin in Albion sells them.
+- New in the Store (Consumables, Exercise Weapons): the training arrow, training bolt and training spear, 100 coins each. They never run out, so one is all you need to train distance fighting on the training machines for as long as you like.
+- Training ammunition has 5 attack and only works on training machines: a shot at a monster or a player does nothing. Use the arrow with a bow, the bolt with a crossbow, and throw the spear from your hand.
+
+### Changed
+
+- Warlock minions no longer push items out of their way. They now walk around boxes, parcels and other things lying on the ground, like a player has to.
+- The creature of the day and the boss of the day are now chosen for the players who are actually on the server. Every day the server looks at the levels of the active characters and picks a creature that suits them and is worth hunting: found in good numbers and good for experience, with the monsters of the Adventure Guide's hunting grounds picked most often. Most days suit the levels where most players are, some days the highest levels. Before, it could be any creature at all.
+- The creature of the day is never again one you can barely find (a handful in a quest room, or very rare), and the same creature does not come back within two weeks. The boss of the day follows the stronger half of the active characters and does not repeat within three weeks.
+- The Adventure Guide is up to date again: hunting grounds list the monsters that live there now, including the newer ones such as the Footmen, Guardsmen and Royal Heroes of the Hero Fortress, with their current looks, loot and gold per hour. Its equipment tips follow the latest level and vocation changes.
+- The Black Knight and Heroes have a new look, drawn in the style of the newer monsters, and leave a matching body behind.
+- Stamina now comes back while you are online and resting: in any protection zone (temples, depots, houses) and while training on an exercise dummy or a training machine. It returns as fast as when you are logged out: 1 minute of stamina per minute, all the way up to the full 42 hours. Logged out it no longer slows down above 39 hours either.
+- Infinity Chalice: a run's loot and wave rewards now really arrive in your depot mail packed in one backpack (with the next backpack inside it when it fills up) instead of as a long list of loose items. Until now the packing silently failed. The loot backpacks are for unpacking only: you can take things out and move the backpack around, but nothing can be put in one and it cannot be worn, and a backpack vanishes as soon as you take the last thing out of it.
+- Addon quests ask for far less: where an NPC wanted 50 or 100 creature products, 5 or 10 are now enough. Examples: 10 minotaur leather for the citizen backpack, 10 chicken feathers and 5 honeycombs for the feather hat, 5 bear and 5 wolf paws for the druid paws, 10 of each pirate item for the sabre, 10 perfect behemoth fangs for the knight helmet. The quest log shows the new amounts. Rare single items are still needed, such as Ferumbras' hat for the mage hat.
+- Also lighter: the hunter, barbarian, warrior, wizard, oriental, assassin, beggar and mage addons (1 enchanted chicken wing instead of 5 or 2, 2 magic sulphur, 5 ankhs, 5 of each cloth) and the beggar outfit itself. Nightmare Knights and Brotherhood of Bones ranks cost 50, 100 and 150 demonic essences (was 500, 1000 and 1500). If you already started one of these quests, you just need the smaller amount for the step you are on.
+- Weapon mastery: perks on swords, axes and clubs that added a share of your magic level as damage now use your sword, axe or club fighting instead, so Knights, Reavers and Nightblades feel them. Eldritch weapons now add 20% of your weapon skill to auto-attacks (was 75% of magic level) and 15% to spells (axe 25%; was 50% and 100%); Gilded Eldritch 30% to auto-attacks. Also stronger: the Naga and Crypt weapons, Twin Axe, Great Axe, Thaian Sword, Magic Longsword and Poet's Fencing Quill.
+- Weapon mastery: on the Pharaoh Sword, Solar Axe and Brutetamer's Staff, the magic level perk next to the weapon skill perk now uses your shielding instead, and the Avenger's healing perk gives 500% of your magic level (was 200%). Perks you already chose stay chosen.
+- Vestara's own armour is stronger at every level from 60 up. Its helmets, armours, legs, boots, shields and spellbooks, and every vocation's version of them, now have as much armour or defence as classic gear of the same level and vocation, or a little more. For example, the level 140 warlord helmet for Knights has 10 armour (was 8), the level 180 kraken shield 38 defence (was 34) and the level 400 royal guard plate 20 (was 18). Pieces you already have get the new values.
+- Mage gear gains the most: robes, hats and legs for Sorcerers, Druids, Occultists and Chronomancers were well below classic mage gear. For example, the level 150 verdigris robe has 13 armour (was 11), the level 400 necromancer's mantle 17 (was 14) and the level 400 candle cowl 9 (was 6). Paladin and Nightblade armours and helmets also gain 1 to 2 points at every level, so they now match classic Paladin gear.
+
+### Fixed
+
+- The painting booths hanging in the air above Thais, Ab'Dendriel and Darashia are gone.
+- The wooden platform floating above the meadow north of Thais is gone.
+- Warlock masteries: Command the Dead and Malediction have their icons again. Their circles in the third row were empty.
+- Houses in the Cyclopedia: when you cannot bid on a house, the reason now stands next to the greyed-out Bid button, for example how much gold you need in your bank. Before, the button was grey without any explanation.
+- Wings, capes and head pieces now stay on your character while you ride a mount, in every direction. Before, they stayed behind at the height of the mount's back, and the part drawn in front of your character hung even lower. Auras stay around the mount, and their front and back halves line up again while riding.
+
+<!-- /vestara-client:1.1.0 -->
+
 <!-- vestara-client:1.0.3 -->
 <!-- source-archive-sha256:213873909725688f9e1a9dbc2e866fc3ed00e38ac281bd39372c900d94d2f798 -->
 <!-- source-content-sha256-v1:ed884d81e9f35d10c584adf29222e23cab91c4ae4f1c94c7c130da8e425202fe -->
