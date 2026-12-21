@@ -4,6 +4,47 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.3.0 -->
+<!-- source-archive-sha256:3afc54e221c093bb4ec4ecde54f656821e54e82739d6da19ebc449dac2c23fd7 -->
+<!-- source-content-sha256-v1:d59e1f47720cb3fc3f3bf524e143d224c328869e7b4db2ffe51426a231204de4 -->
+## 1.3.0 — 2026-12-21
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.3.0)
+
+### Added
+
+- You can now buy a house from anywhere: open the Cyclopedia's Houses tab, pick a house that is for sale and press Purchase. The price and the rules are the same as at the door, and buying at the door still works. Guild leaders can buy a guildhall this way too, paid from the guild bank.
+- Knight: new spell Exsanguinate (exori gran kor) at level 200. It hits everything around you, harder the higher your weapon skill, then bursts your bleeds on those enemies: the bleeds end and deal the damage they had left at once. 400 mana, 12 second cooldown.
+- Knight: Blood Frenzy turns Exsanguinate into a big bleed spender. Burst bleeds deal 140%, 170% or 200% of the damage they had left (by rank), and every bleed you spend fills Bloodlust.
+- Gardens for every house: the garden grass that furniture sellers offer (500 gold) is now real ground. Unwrap it on a free floor square in your house and that square becomes part of your garden, where you can dig plots, place garden decorations and let hireling gardeners work.
+- Changed your mind? Use a garden mattock on garden grass you laid to take it up: you get the grass back and the old floor returns. Fill in the plot or wrap up the decoration on it first. Laid grass stays with the house if it gets a new owner.
+
+### Changed
+
+- Masteries are now called Talents: the button, the window, your talent points and every text about them. Only the name changed. Your tree, your points and your choices are exactly as you left them. Weapon Proficiency and creature mastery keep their names.
+- Knight: bleeds are much easier to stack. They last 6 seconds instead of 4, and every new bleed restarts the others on that target. Lacerate, Bloodletting, Spinning Assault and Blood Burst bleed for half as much again in total, so each tick is about as strong as before.
+- Knight: the burst at the end of Blood Frenzy now deals 60% of the damage your bleeds had left (was 150%). More bleed is left on your targets now, so it hits about as hard as before.
+- Infinity Chalice: the rewarded run is now daily instead of weekly, and solo and party runs count separately. Every day you can do one rewarded run alone and one rewarded run with a party, in either order. Both come back at the daily server save. More runs that day are still practice runs.
+- The Dungeons & Raids window shows for the Infinity Chalice whether your solo reward and your party reward are still ready today.
+- House exercise dummies (Demon, Ferumbras and Monk) now train 20% faster than public dummies, up from 10%.
+- Grass and Flowery Grass from the Store now count as garden too, on any floor in your house. Roll them out, then dig plots and place garden decorations on them. Plots there show as neat beds with the grass or flowers around them. Garden grass bought before this update works the same way.
+- Your Store grass stays yours: it is never used up by a plot. To roll it up or move it, fill in the plot on it first.
+
+### Fixed
+
+- House exercise dummies now give their bonus to every skill. Before, only magic level got it: sword, axe, club, distance, fist and shielding trained no faster than on a public dummy.
+- Paladin: Ricochet no longer bounces to your own or other players' summons. It only bounces to enemies.
+- Warlock: a minion sacrificed with Detonate now runs straight to your target, also around walls and corners. It sometimes ran the wrong way, jittered back and forth or burst far from the target.
+- Warlock: Detonate's minion now only explodes once it reaches your target. If the target dies first, it explodes where the target stood. If it can't get there, it returns to your army unharmed, and if none of your minions has a way to the target when you cast, the spell costs nothing. A minion that is stuck no longer holds up the others.
+- Sorcerer: Restless Dead spirits now go around walls and corners to their target instead of flying through them, and only explode once they reach it. Enemies they have no way to are skipped. A spirit that can't catch its target fades away.
+- Homestead window: the Garden Squares tooltip now says how hireling gardeners really work. They only grow crops on plots you hand to them: use the hoe on an empty plot and choose Tend.
+- Homestead window: Garden Squares no longer counts grass and earth hidden under the walls of your house, so the number shows squares you can really use. Some houses showed dozens too many.
+- Garden tools no longer destroy Flowery Grass, Flowery Carpets, stone tiles or the Sylvan Sapling Carpet laid in a garden. A garden hoe, scythe or mattock could clear them as if they were wild plants or stones.
+
+<!-- /vestara-client:1.3.0 -->
+
 <!-- vestara-client:1.2.0 -->
 <!-- source-archive-sha256:20c4ea081ae0d08a54e3c525b1b9c38af7f723e4a199431d6a638a09600ae06c -->
 <!-- source-content-sha256-v1:497d2513480b682d5e5ef145f41eb1715dd271ea59bebff3661b692c58bfa35c -->
