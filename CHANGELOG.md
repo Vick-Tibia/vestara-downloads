@@ -4,6 +4,91 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.4.0 -->
+<!-- source-archive-sha256:22d4df1f6fc7b5e7b06d9ab04dd022df91d9c26b7b98453a2d2103a825f2a197 -->
+<!-- source-content-sha256-v1:a0d77da36c489adfb21c59e55e8ae232f4445952852409615fa1abbf4fce011f -->
+## 1.4.0 — 2026-12-22
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.4.0)
+
+### Added
+
+- Your party members now show on the minimap and the world map, wherever they are: a gold dot for the leader and blue dots for the others. Hover over a dot for the name; the world map also writes it beside the dot. A faded arrow means the member is on a higher or lower floor.
+- New option "Party members on the minimap" on the HUD options page, under "On the map", turns the party markers off. It is on by default.
+- Four new distance fighting rings for Paladins, who had far fewer rings than other vocations: the fletcher's ring (level 90, +1 distance), hawkeye ring (level 160, +2), swiftwing ring (level 240, +3) and dawnstar ring (level 340, +3). Each has its own playstyle and signature effect.
+- The new rings drop from monsters such as the Giant Spider and Necromancer (fletcher's), Behemoth and Werebear (hawkeye), Medusa and Elder Wyrm (swiftwing), and Sphinx and Silvered Cherub (dawnstar), and can be raid rewards. Nightblades get their own shadowed versions with sword fighting instead.
+- Four new fist fighting rings for Monks: the prayer band (level 90, +1 fist fighting), tiger claw ring (level 160, +2), peony ring (level 240, +3) and thunderpalm ring (level 340, +3). Each has its own playstyle and signature effect.
+- The new Monk rings drop from monsters such as the Giant Spider and Necromancer (prayer band), Behemoth and Werebear (tiger claw), Medusa and Draken Warmaster (peony), and Sphinx and Grim Reaper (thunderpalm), and can be raid rewards.
+- Website: a new talent guide under Guides. It explains how talent points, rows and capstones work, and has a page for each of the nine vocations with its paths and every talent, rank by rank.
+- Website: a new guide to Elite and Mythic monsters under Guides. It explains how to read them, what each of the 18 traits does and how to fight it, how strong they get, and what they drop.
+- Albion: 54 more houses. The upper floors of Lantern Row, Weaver's Row, Tallow Row, Market Lane, Wallside and Riverside now have homes of their own, and the two large harbour buildings can be bought too.
+- Sir Gawain's hunts are in the quest log, each with its kill count. Put a hunt in the quest tracker and it counts along with every kill, and tells you when to report back to him.
+
+### Changed
+
+- Basic attacks with melee weapons, fists, bows, crossbows and thrown weapons now hit more evenly, for every vocation. Each hit lands within 50% of your average hit, so the tiny hits are gone and the very highest hits are lower. Your average damage stays the same. For example, hits of 35 to 1355 become about 345 to 1045.
+- Wands and rods already hit this evenly, so they do not change, and neither do spells and runes.
+- Zaoan legs and Zaoan shoes now have 4 stars (were 2), like the Zaoan armor and helmet, so their affixes can roll higher.
+- The cobra stiletto, lionheart dirk and inferniarch shiv have a little more attack: 52 on the stiletto (was 50), 8 plus 44 elemental on the other two (was 7 plus 42).
+- Sir Percival in Camelot now gives Sir Gawain's knights the same discount as Merlin, on ammunition: a Knight of Camelot gets 5% of the price of arrows, bolts, spears and other throwing weapons back, a Champion of Camelot 10%. It is paid to your bank right after each purchase. Bows, crossbows and quivers keep their normal price.
+- Website: new passwords can be at most 40 characters and use only plain keyboard characters (no accents or emoji), so they always work in the game client too. Your current password keeps working.
+- Warlock minions now also grow stronger with Arcane Magic: each point gives them a quarter of the damage a point of Intelligence does. Warlocks see the bonus in the Arcane Magic tooltip of the attribute window.
+- The fish buyer now pays only for salmon, northern pike and shrimp you caught yourself, not for ones bought from shops or looted.
+- "Work steadily" now stops when a node is worked out for you, instead of giving one more every 15 seconds for ever.
+- Every member of a guild can now send their expedition Hireling from their guildhall's Expedition Lodge without being a housemate there. The trip uses one of the guildhall's places.
+- Six shop houses in Carlin and Thais (Harbour Lane and Farm Lane) that allowed no beds now allow one.
+- The Black Keep: Lady Ravenna is harder to tank. Her Black Blade now takes 12% of the tank's health every 2 seconds (was 7% every 3 seconds), and her melee hits are stronger.
+- The Black Keep: when Lady Ravenna orders "Kneel, or fall", everyone standing more than 4 tiles away is dragged to 4 tiles from her, inside the marked area. You then have 4 seconds to kneel next to her or run back out, so waiting at the edge of the hall no longer works.
+- The Legion gem costs less summon damage: 5 points less at every grade, from 20% on a chipped gem down to 10% on a radiant one (was 25% to 15%). It still gives one more minion slot.
+- Demon Helmet Quest: the steel boots, demon helmet and demon shield from the reward chests are now always Mythic (were always Legendary). Rewards you already collected stay as they are.
+- Paladin: ricochets now trigger your Brands. When a bounce hits an enemy you Branded (Radiance talent), it sets off the Smite, for the same share of the bounce's damage as a basic attack gets: 15%, 25% or 35% by rank.
+- Albion: Sir Bors now sells his ropes, shovels and backpacks from behind the counter of the shop on the temple square, instead of standing in the street by the harbour.
+- Druid Grove Guardian: Pollen Burst now counts as a healing spell. Your Sap and Deep Roots bonuses now raise what it heals on your party, like your other heals, and so does anything else that strengthens healing spells.
+
+### Fixed
+
+- Skills window: Protection under Quest Bonuses now shows as a plus, such as +1%, instead of -1%, which looked like a penalty. It always lowered the damage you take, and still does by the same amount.
+- Fixed a random client crash that could happen when you teleport, log in, change floors or walk, while the game clears the parts of the map you left behind.
+- Solo Self Found and Hardcore characters could still trade with other players and pick up items others had left for them. Both are now refused, as the modes always promised.
+- Solo Self Found and Hardcore characters can no longer hand items over in other ways: nobody else can pick up what they put down, including gold, potions and ammunition, or take anything from their house. They can no longer put things into other players' bags, corpses or houses.
+- Solo Self Found and Hardcore characters now really gain no experience in a party with characters of other modes, outside raids. Before, this rule did not work.
+- A trade is now cancelled when an offered item's affixes, tier or gems change before both players have accepted.
+- Emptied Infinity Chalice loot backpacks disappear from your depot mail again, and nothing can be put into them.
+- The training arrow, training bolt and training spear from the store can now be moved out of the store inbox, so they fit in a quiver, a hand or your backpack. They stay bound to the character that bought them and cannot be traded. Ones you already own are unlocked the next time you log in, as long as they are in your store inbox.
+- Merlin's discount for Sir Gawain's knights is now worked out from the price of what you buy. Change that fell on the floor because your backpack was full no longer counts as spent, which could give far too much gold back.
+- A backstab with the Nightblade's offhand dagger now gets the extra critical damage of a backstab. Before, only the main hand did.
+- Dying in a raid still costs experience, but the items your body held are no longer stuck in the arena: they are sent to your depot mail, and you are told so.
+- The buttons in the side panel no longer all stay faded, as if pressed, after a window such as the Market has locked the screen. The same goes for drop-down lists and some checkboxes. Only the buttons of windows you have open are highlighted.
+- Weapon proficiency's Life and Mana Gain on Hit no longer trigger on damage over time, such as bleeds, poison and burning, or on thorns and other extra hits from talents, items and gems.
+- The level 20 Adventure Guide reward can always be claimed: anything too heavy to carry goes to your store inbox, arrows and bolts come as one stack, and the choice window tells you when a claim did not go through.
+- Rows in Options \> Interface \> Control Buttons no longer lose their striped background after you hover over them.
+- The Level and Voc. filters in the Cyclopedia's Items tab and in the Market work again: Voc. now hides gear your vocation cannot use (it hid nothing before), and Level now checks the required level of about twice as many items.
+- Cities you had already visited but that never counted for your diaries or journal now count: walk into the city again and it is credited (for example "Discover every city of the land").
+- Beds in houses now count as one bed, not as two halves: you can unwrap the second half of a bed next to the first one even in a house that allows only one bed, and pushing a bed half around the house no longer uses up your bed limit.
+- Expeditions: the sea serpent grounds and the Kha'zeel mountains can now be chosen for a Hireling's expedition. A gathering region now also counts as reached as soon as you walk into it, and finding the Ghostlands, the Ice Islands or the Darashia and Ankrahmun deserts counts for their regions too.
+- Paying a paused expedition lodge's upkeep by using it now opens its expeditions straight away, instead of still showing the lodge as paused for a moment.
+- Beds: the second half of a bed now fits even if you turned the first half, and a bed kit can no longer be unwrapped inside a box. The Verdant, Flower, Knightly, Kraken, Grandiose and Sleeping Mat beds no longer get stuck looking slept in, turn into the wrong item or refuse to pair, and you can sleep in the Sleeping Mat again.
+- Hirelings: a bed that was pushed while a hireling had it reserved is freed properly, hirelings notice furniture you wrap or unwrap straight away, and wages are charged correctly even when you check on your hirelings very often.
+- Hirelings: a hireling whose owner moves out is no longer paid as working without a bed or station, and a hireling sent back to its lamp during an expedition stays away until the trip ends. You can still collect its pack, even without a house.
+- Expeditions window: Send only lights up while you stand in your hireling's house, the "Expedition places" tile shows your lodge's real places, a lodge with unpaid upkeep says it is paused instead of missing, and trip lengths are no longer wrongly marked "better lodge".
+- Garden: pressing Esc in a garden window now always cancels. It no longer digs up your crop, fills in your plot or picks an option. When a house changes owner, plants the old owner cleared now grow back without undoing the new owner's own clearing.
+- Portal nexus: if a destination is blocked, the trip is refused and no gold is taken. Esc on the Pocket Portal's "Attune?" question now answers No, and a failed trip shows its reason even with the Homestead window closed.
+- Furniture vendors: the 80-gold oven kit gives a plain oven again. The Kitchen station is now its own line at 15,000 gold.
+- The compost bin now turns properly instead of becoming a forge.
+- Housemates whose notice ran out lose their house rights straight away, and all housemates lose them when the house changes owner.
+- Fishing: dropping your bait during a reel now loses the fish. A trophy fish can be mounted only once, and weighed fish no longer stack with plain ones and lose their weight. Contest rewards that fail to arrive are given later instead of being lost.
+- A disbanded guild's storage now goes to its current leader, not a former one. Amounts typed in the two guild storage lists no longer copy each other.
+- Local chat no longer appears in your guild's chat tab. While the guild tab was open, everything said, whispered or yelled near you landed there instead of in Local Chat.
+- Albion: the stairs at the western end of the bridge out of the city work again, so you can walk between the bridge and the plains in both directions.
+- Albion: twelve houses had doors that nobody could open, not even the owner. Seven of them could not be entered at all. All those doors now work.
+- Albion: farmsteads can be looked up and bought at their garden gate, and the upstairs rooms of Farmsteads 3, 5 and 11 now belong to the house. The rent of those three goes up to 300,000 gold with their new size.
+- Albion: the teleport to the trainers no longer stands in front of the spectral statue that The Circle's quest needs. It is now in the alcove at the south end of the temple chapel.
+- Druid beast forms: the cooldown of a beast move now shows on its own spell button. It used to appear on an unrelated spell.
+
+<!-- /vestara-client:1.4.0 -->
+
 <!-- vestara-client:1.3.0 -->
 <!-- source-archive-sha256:3afc54e221c093bb4ec4ecde54f656821e54e82739d6da19ebc449dac2c23fd7 -->
 <!-- source-content-sha256-v1:d59e1f47720cb3fc3f3bf524e143d224c328869e7b4db2ffe51426a231204de4 -->
