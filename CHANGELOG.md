@@ -4,6 +4,53 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.5.0 -->
+<!-- source-archive-sha256:e123ad398199bd1840cd8c6b6a1d9ab9d06e2e18ae0b6a7e79e8ec1f19bcd795 -->
+<!-- source-content-sha256-v1:fa169221fe1a7331a7f5e93d9a5c07e358b31415082a324ac6b3b50abf263948 -->
+## 1.5.0 — 2026-12-23
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.5.0)
+
+### Added
+
+- Spell Mastery is live: every spell you use now earns its own experience and its own rank, from 1 to 10. Killing monsters with a spell, healing with it and supporting your party all count. Every odd rank makes that spell 1% stronger.
+- Spell ranks open choices. At ranks 2, 4, 6 and 8 you pick one option for that spell, such as a lower mana cost, a shorter cooldown, more damage, a different area or an extra effect, and at rank 10 a Form that changes how the spell plays. Changing a pick is free and can be done at any time.
+- New Spell Mastery window: click the spark button with your character buttons, or say !mastery. It opens as a spell tome: every spell is a bookmark, the left page shows that spell's ranks and choices, and the right page tells you what an option does. Click an option to read it, double-click to pick it.
+- Mastered spells show it: from rank 3 every enemy a spell damages shows a small impact in the spell's element, at rank 7 the impact becomes a shatter, and at rank 10 the first enemy of each cast also gets a nova.
+- Wyrdin in the Edron academy gives a weekly spell task: kill a number of monsters that fit your level with your spells. The reward is banked spell experience, which you spend on any spell you like in the Spell Mastery window.
+- Quests and task board tasks now also give banked spell experience, more at higher levels, so hunting is not the only way to rank up your spells.
+- The website has a Spell Mastery guide, with the ranks, the experience needed and the choices explained.
+- Skinning without the minigame: with a hunter's knife or a master skinner's knife in your backpack, corpses near you are skinned by themselves while you hunt. You can turn this off in the Professions window, on the Skinning tab.
+- The hunter's knife has a 10% chance and the master skinner's knife a 20% chance to cut a high-quality hide without the minigame, whether it skins by itself or you use it with "work steadily" on. The obsidian knife and the skinning knife work as before.
+- New in the Store: four elf outfits, the Elven Wayfarer, Elven Arcanist, Elven Bladeguard and Elven Scout. You choose the colours of the hair, clothes, trim and boots yourself. 600 Tibia Coins each.
+- New in the Store: seven dwarf outfits, the Dwarven Townsman, Elder, Electromancer, Miner, Crossbowman, Stonecarrier and Warrior, also in your own colours. 600 Tibia Coins each. The elf and dwarf outfits look the same for every character and have no addons.
+
+### Changed
+
+- Knights can now get two-handed swords, axes and clubs from every raid that rewards a piece of gear, next to the one-handed weapons and shields. Examples are the umbral slayer, warlord sword and magic longsword from The Hollow Grove, and the falcon longsword from Ferumbras. Most of these were only offered to Reavers.
+- The level 20 weapon choice in the Adventure Guide now also offers Knights two two-handed weapons: the two handed sword and the twin hooks.
+- Ore veins are far more common: more than twice as many across the world, and over four times as many in and around Kazordoon, most of them near dwarves.
+- Items your Hirelings craft now give you half of the recipe's Cooking or Crafting experience, five times as much as before.
+- Hirelings level up faster: every job level takes about a quarter less work. Hirelings you already have keep their work time, so some will go up a level straight away. Higher levels also ask higher wages, as before.
+- Town notice boards, guild messages and town crier news now only tell of players' deeds. Deeds of staff characters are no longer shown there.
+- Gamemasters can now check that someone is at the keyboard: you may get a small window with a simple sum to answer within two minutes. They can also mute a character that spams or insults for a set time; a mute now lasts through a logout.
+- Mining, Herbalism, Skinning, Cooking, Crafting and Farming level up one and a half times as fast: every level needs a third less experience. The experience you already have counts, so your levels may be higher than before.
+- You can now craft up to 100 items in one go at a station, instead of 20. The Max button goes up to 100 as well.
+- If you were given an elf outfit (Elf, Elf Arcanist, Elf Guard or Elf Scout), it is now the recolourable version with its new name: Elven Wayfarer, Elven Arcanist, Elven Bladeguard or Elven Scout. You get it by itself the next time you log in.
+
+### Fixed
+
+- Updates are much smaller and faster: the Launcher now downloads only the files that really changed, usually a few megabytes, instead of the whole client of about 1 GB at every update.
+- The game itself is about half the size: old files the game no longer used are gone. A first install downloads about 500 MB instead of 1 GB, and your next update frees about 500 MB on your disk.
+- Hirelings: a gardener without plots in its care no longer just says "no plots to tend". It now says that no plots were handed to it and how to do that (use a hoe on an empty plot and choose Tend), or that it only waters your own plots.
+- Monk: Chi Burst, Tidal Palm, Overflow, the start of Tiger's Fury and the Spirit of Water shield and aura now show a visual effect. They had none before.
+- The Paladin's Arrow Volley (Huntmaster talent) and the Careful Aim perk now work with ammunition in a quiver. Before, the volley was not cast at all and Careful Aim never gave an arrow or bolt back.
+- Daily tasks: going to the Adventurers' Guild and back no longer swaps your three offered tasks for new ones. In the guild you are now also offered tasks for your own level instead of Rookgaard tasks. To get other offers, use a reroll token.
+
+<!-- /vestara-client:1.5.0 -->
+
 <!-- vestara-client:1.4.0 -->
 <!-- source-archive-sha256:22d4df1f6fc7b5e7b06d9ab04dd022df91d9c26b7b98453a2d2103a825f2a197 -->
 <!-- source-content-sha256-v1:a0d77da36c489adfb21c59e55e8ae232f4445952852409615fa1abbf4fce011f -->
