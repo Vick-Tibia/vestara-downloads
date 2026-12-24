@@ -4,6 +4,44 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.8.0 -->
+<!-- source-archive-sha256:700f77d01aa361808d64442b3605d5f8129373f212019dc3f786a2c0af4481e8 -->
+<!-- source-content-sha256-v1:a312fd4fc28c8914bba2f2937ea434d0e6653128ef63ec89b738c7dae2524528 -->
+## 1.8.0 — 2026-12-24
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.8.0)
+
+### Added
+
+- New spell: Magic Training (exana mana), for every vocation from level 8. It spends a share of your maximum mana and does nothing else, so you can train your magic level without casting something you do not need. Say the share with it, from 1 to 100 percent: exana mana "25 spends a quarter of your mana.
+- Bot: a new Tools tab with Auto Eat. Put the food you want to eat in its list and switch it on: when you are about to get hungry it eats the first of those foods you carry, also from a closed backpack. Only food can go in the list.
+- Bot: Magic Training timer on the Tools tab. Set how much of your mana to spend (1 to 100 percent) and how often (every 2 to 3,600 seconds), and the bot casts Magic Training for you whenever you have that much mana. It casts that one spell only.
+
+### Changed
+
+- Heal bot: its spell list now takes healing spells only (healing and cure spells, and Heal Friend and its kind with a name). A spell you saved there earlier that is not a healing spell stays in the list, greyed out, and is no longer cast; remove it or change it to a healing spell. Magic Shield is not a healing spell, so the heal bot no longer casts it.
+- Late-game monsters are tougher, from about the asuras upward. Ordinary monsters meant for level 250 and above have more health, and the same amount more experience and loot, so a kill takes longer but pays for it: asuras about 12% more than before, cobras, falcons and demons about 23%, and monsters for level 650 and above about 40%. Bosses and Vestara's own monsters are not affected, and nothing changes below level 250.
+- The same late-game monsters (level 250 and above) also hit 15% harder with their attacks and spells.
+- Raid and dungeon bosses are a real threat outside their mechanics. Every boss from Ironjaw to Lucifer now deals steady, guaranteed damage to whoever holds it: its melee no longer rolls very low, and it adds a hit every second that a shield does not block. A tank in ordinary gear for the raid's level needs a healer; more health and protection make it clearly easier. Do not hold a boss as a mage. Marked attacks are unchanged, and the rare very heavy rolls are gone.
+- The Envoy of the Heavens and Lucifer cast their fire wave and moonsilver cone more often, for less damage each.
+- Bows have their own strength now: high-end arrows hit almost as hard as the best bolts, and their shots bounce to more enemies. Bolts still hit hardest on a single target; arrows win against groups. Arrow bounces add to your Ricochet mastery and other bounces, up to the usual 5.
+- Diamond arrows: attack 70 (was 39) and 2 bounces (was 1). Firestorm, terrastorm, froststorm and thunderstorm arrows: attack 64 (was 45), still 2 bounces. Crystalline arrows: attack 62 (was 55) and they now bounce once. Every bouncing arrow says so when you look at it.
+- Bows and crossbows now roll affixes as two-handed weapons, like a knight's two-handers: Weapon Attack lines are twice as high, critical extra damage 60% higher and critical hit chance 35% higher. Bows and crossbows you already own were upgraded and kept their roll quality, so a perfect line is still perfect. Thrown weapons are one-handed and unchanged.
+- Melee weapons from level 50 upward hit a little harder, to keep pace with the magic sword, warlord sword and stonecutter axe: +2 attack for level 50 to 149, +3 for level 150 to 299, +4 for level 300 and above, and +5 on moonsilver. This covers swords, axes, clubs and fist weapons; weapons that deal mostly elemental damage gain it on their element. The magic sword, warlord sword, stonecutter axe and magic longsword stay as they are.
+- Gardeners and expeditions now train your own skills, as crafting hirelings already did. Each harvest by a gardener gives you half the Farming experience of harvesting that crop yourself, and each ore or plant in an expedition's pack gives you half the Mining or Herbalism experience of gathering it yourself. You get it when the work is added to your storage: on visiting your house, or on collecting the pack.
+- Hirelings gain job levels much faster. Level 2 now takes 2 hours of work (was 8), level 3 another 5 (was 19), and level 10 takes 385 hours in total (was 862). Your hirelings keep the work hours they already have, so most of them move up at once. Higher levels work faster and, from level 4, cost a higher wage, as before.
+- Hirelings sleep in their beds. A working hireling that rests now lies in its bed, and you see it asleep there, where it used to stand beside the bed. When its rest is over it gets up and walks back to work. While it sleeps you cannot talk to it. Wrapping, moving or restyling the bed, or giving the hireling another bed, wakes it first.
+- A raid boss stays on the player holding it when someone else steps just as close; it only turns to a player who is really closer.
+
+### Fixed
+
+- Items whose star rating changed after you found them now get their new rating. Zaoan legs and Zaoan shoes you already own go from 2 to 4 stars with stronger affix lines, blue quivers from 1 to 2, and admiral crossbows from 4 to 3. Every line keeps its roll quality, so a perfect line is still perfect; a line the item can no longer carry becomes another one of the same quality. Items in your depot, inbox and house are included.
+- Shields no longer roll the Armor affix. They roll Defense instead, which is added to the shield's own defence value. Armor lines already on your shields have become Defense lines of the same quality, so a perfect Armor line is now a perfect Defense line; your other lines are untouched.
+
+<!-- /vestara-client:1.8.0 -->
+
 <!-- vestara-client:1.7.0 -->
 <!-- source-archive-sha256:4ddb83e5e424fdf231219f9bd6739d8a816d45f36671466efa3b949bde111470 -->
 <!-- source-content-sha256-v1:51ddee1d1b10dc70d8f80a8b3b326235249208ae4ffd8831a4e5ea0ed255d245 -->
