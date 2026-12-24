@@ -4,6 +4,39 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.7.0 -->
+<!-- source-archive-sha256:4ddb83e5e424fdf231219f9bd6739d8a816d45f36671466efa3b949bde111470 -->
+<!-- source-content-sha256-v1:51ddee1d1b10dc70d8f80a8b3b326235249208ae4ffd8831a4e5ea0ed255d245 -->
+## 1.7.0 — 2026-12-24
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.7.0)
+
+### Added
+
+- Affix stones can be fused into the next rank. Professor Annatar at the Edron Academy, in Edron castle, binds 25 resonance gems into 1 affine exchange gem, 25 affine exchange gems into 1 alloy reforge gem, and 25 alloy reforge gems into 1 rarity ascension sigil. Say "fuse" to him, name the stone you want and how many; he shows the price and asks before anything is taken.
+- Professor Annatar has a new look: an elven arcanist with pale golden hair, white robes and gold trim.
+- Essences can be upgraded into the next type at the Exaltation Forge and at anvils in houses. Open the new Essences entry at the top of the gear list: 25 faint essence and 25,000 gold make 1 bright essence, 25 bright essence and 100,000 gold make 1 radiant essence, and 25 radiant essence and 500,000 gold make 1 moonsilver essence. You can make several at once, and essences in your supply stash count.
+- NPC conversation buttons: when an NPC asks you to choose something (a colour, a town, a reward, a dish), the choices now show as gold answer buttons next to Yes and No, first in the row. 81 NPCs ask such questions.
+
+### Changed
+
+- Magic sword: its weapon mastery track is longer and stronger, as fits a one-time quest reward a tier above the giant sword. It now has 5 rows instead of 3 (the giant sword has 4). Row 3 gains 3% critical hit chance on auto-attacks. New row 4: +2 attack, 12% of your Sword Fighting as spell damage, or 25% critical extra damage on auto-attacks. New row 5: 3% more damage against powerful foes, or 5% critical extra damage. Your earlier picks stay; a mastered sword has more to earn.
+- NPC conversation buttons show much more of what an NPC answers to. 94 NPCs gained words that were missing, and 25 that showed no buttons at all now have them, among them Professor Annatar, Rectrix Marmalade, Rom Tiddle, the dice casino and the shops that sell by category.
+- NPC conversation buttons: words for what an NPC does (quests, services, its own features) now come before small talk. A word you already asked with a button is dimmed until you log out, so what you have not asked yet stands out.
+- NPC conversation buttons: two words that get the same answer from an NPC (mission and quest, offer and wares) are now one button, so the row is shorter and easier to read.
+- Spell Mastery: "Spend on this spell" now asks before it spends your banked experience. The question names the spell and how much you have banked; spent experience cannot be taken back or moved to another spell.
+
+### Fixed
+
+- NPC conversation buttons: NPCs with very many words no longer lose the last ones. 28 NPCs were cut off at 60 words, which hid Cipfried's attribute help among others; the list now holds every word.
+- NPC conversation buttons: words that only work as an answer to an NPC's question no longer show as normal buttons before the question is asked.
+- Forge window: text is no longer cut off. Gem effects, resonance descriptions and an item's lines now wrap onto more lines, the materials at the bottom show their full names, and the window is a little wider. An item's full name shows when you hover it in the list.
+- Options: the Mouse controls setting (Classic or Left smart-click) no longer jumps back to Regular every time the client starts, which began with 1.6.0. If you were moved to Regular and your loot click was set to Shift+right-click or Left-click, Classic is switched back on for you once. If you used Classic with the normal right-click loot, pick Classic again under Options, Controls; it now stays.
+
+<!-- /vestara-client:1.7.0 -->
+
 <!-- vestara-client:1.6.0 -->
 <!-- source-archive-sha256:cdced480a61ebe0e833260bbb1348429c6d93847a4ced786c8571cbe9635e4f1 -->
 <!-- source-content-sha256-v1:e96fb7caaecc0e3161ae5eba94bb7465778a8f638654d680a73687cfb927e103 -->
