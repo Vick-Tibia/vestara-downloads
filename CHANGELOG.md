@@ -4,6 +4,86 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.6.0 -->
+<!-- source-archive-sha256:cdced480a61ebe0e833260bbb1348429c6d93847a4ced786c8571cbe9635e4f1 -->
+<!-- source-content-sha256-v1:e96fb7caaecc0e3161ae5eba94bb7465778a8f638654d680a73687cfb927e103 -->
+## 1.6.0 — 2026-12-24
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.6.0)
+
+### Added
+
+- New Depot window. Using a depot locker now opens one window with all twenty depot boxes listed on the left and the open box shown as a large grid on the right, instead of a pile of small bags. You move items by dragging as before, also straight onto a box in the list.
+- Depot boxes can be named. Open a box and press Rename; the name is kept for that character.
+- Depot search. Type an item's name in the Depot window to see every box, the inbox and the supply stash that holds it, then click a place to go there with the item marked.
+- The Depot window shows how many items each box holds, how full your depot is, and how many items wait in your inbox. Inbox, Supply stash and Market have their own buttons.
+- Right-click an item in your backpack while the depot is open to store it in the open box, and right-click an item in the depot to take it to your backpack.
+- If you prefer the old bags, turn on "Use the classic depot bags" in Options, Controls.
+- Holiday events, from Christmas Eve to New Year's Day. On the Christmas weekend and the New Year's weekend every weekend event runs at once: +50% experience, +50% loot, double bestiary kills, 50% faster respawn and the Gatherer's weekend bonuses. On the other days, starting on Christmas Eve, one weekend event runs each day, a new one at every server save. The event calendar on the login screen shows it.
+- Albion: Fay'Ruz, a cyan djinn who walked away from the djinn war, has moved into Sir Bedivere's smithy. He buys and sells everything the blue djinns (Nah'Bob, Haroun) and the green djinns (Alesar, Yaman) do, at one counter and at their best prices, with no djinn quest needed. He only trades with those King Arthur vouches for: finish Camelot's Needs first, as for Sir Kay.
+- The map now tidies itself every 3 hours: items left lying on the ground are removed, and a bag on the ground goes with what is in it. Everyone is warned 5 minutes, 1 minute and 10 seconds before, so pick up anything you put down to show off. Nothing is ever removed inside houses or in protection zones such as depots and temples, and corpses stay until they decay as usual.
+- Loot bags are safe from the map cleanup. Right-click the bag or backpack you drag along on a hunt and choose "Mark or unmark as loot bag" (or put it on the ground, face it and say !lootbag): from then on the cleanup leaves it and everything in it alone, wherever it lies, also after you move or carry it. Looking at the bag shows the mark. Do the same again to take the mark off; only the character that marked it can, so nobody can unmark your bag.
+- Loot bags, good to know: the mark only keeps a bag safe from the map cleanup. The daily server restart still clears everything lying on the ground outside houses, so pick your bag up before it, and the mark is not a lock: other players can still open a bag that lies on the ground. A marked bag put inside another bag keeps that bag safe too.
+- Raid and dungeon bosses are in the Bosstiary: Munster, King of the Cellar, Ironjaw, Lady Ravenna, Hollowbark, Ghazbaran, the Proving General, the three Knights of the Fallen Table, the Envoy of the Heavens and Lucifer. Bosses of daily raids are Archfoes (5, 20 and 60 kills for the three stars), bosses of weekly raids are Nemeses (1, 3 and 5). They give boss points like any other boss.
+- A raid boss counts for the Bosstiary when you receive the raid's reward: once per daily or weekly reset. Runs you join as a helper after claiming your reward do not count. Winning the Knights of the Fallen Table counts for all three knights, and The False Ascension for both the Envoy and Lucifer.
+
+### Changed
+
+- Raid bosses now count as bosses for your spells and masteries, as Ferumbras already did: effects that say they do not work on bosses (most roots and pulls) no longer work on them, and slows and weakening effects that are halved on bosses are halved on them.
+- Ferumbras now counts for the Bosstiary once per weekly reset, together with the raid's reward, instead of on every kill. He no longer leaves a boss relic shard in his corpse; the raid sigils in the reward are unchanged.
+- Chronomancer: Collapse is now a finisher. On an enemy below 40% of its health, the Delayed Time it collapses lands with 150% more damage instead of 50%, so it is the spell to end a fight with. Above 40% health it works as before.
+- Chronomancer: Slow Time now works on a pack. It still hits one target, but that target and every enemy within 1 square of it are slowed, and while slowed they deal 10% less damage (bosses half as much). In Spell Mastery its Twin Slow option became Wide Slow (reaches 2 squares), so pick it again if you had Twin Slow, and One target is now called Long Slow.
+- Knight: Blood Frenzy looks like a fighter's rage now instead of a spell. The red smoke is gone: Bloodlust building up spatters blood on you, the Frenzy starts with a stomp and a ring of slashes, and blood runs from you for as long as it lasts. Every frenzied hit cuts a red cross on your enemy, and Rupture and Exsanguinate tear the wounds open in a splash of blood instead of a fountain. Damage is unchanged.
+- Chronomancer: Delayed Time no longer goes to waste on monsters that die quickly. The moment the damage stored on a monster is enough to finish it, it lands at once instead of waiting out its 4 seconds, whoever dealt the last hit. This matters most in fast hunts and in parties; long fights and bosses are unchanged.
+- A depot box and the inbox now show 96 items per page instead of 32 and 30.
+- Chronomancer: Time Ripple is now a wave. It hits a fan in front of you, 5 squares wide next to you and 3 squares deep, instead of the 8 squares around you. Its new words are exevo gran hora hur; the old words (exevo mas hora) still cast it, so your action bar keeps working. Damage, mana and cooldown are unchanged.
+- Chronomancer: Paradox now lands on your target, up to 5 squares away, so it reaches the monsters your waves loaded with Delayed Time. With no target in reach it still lands around you.
+- Chronomancer: Quickened is much stronger. It now shortens every step by at least 0.05 seconds for 4 seconds at any level and on any ground (before, its bonus was too small to notice at most levels), a monster dying with your Delayed Time on it triggers it too, and a gold shimmer shows when it is on.
+- Chronomancer: Temporal Cascade hits about 40% harder. As the Chronomancer's biggest spell, one cast now clearly out-hits any other area spell it has.
+- Chronomancer: Rewind now gives back the mana you lost in the last 4 seconds as well as the health (up to 30% of each). In a fight a golden echo that only you see marks where Rewind will take you.
+- Chronomancer: Rewind moves you more reliably. If where you stood 4 seconds ago is out of reach, it takes you to the furthest spot since then that is; if a monster stands there, you land next to it; and it tells you when it could only heal.
+- Spell Mastery, Chronomancer: Time Ripple's shape options are now Fan, Deep Fan (1 square further) and Expanding (the row beyond the fan), and Undertow pulls toward you. Paradox's "At target" option is replaced by "Around You" (lands around you, and the Delayed Time it collapses pays 10% more); pick it again if you had At target.
+- Wheel of Destiny: the ten slices that used to upgrade a spell now give your character a passive bonus instead, such as more maximum health or mana, speed, basic attack damage, a chance to dodge or less damage taken. One filled slice of a pair gives the first stage, both give the second. Open the Wheel and hover a slice to read what yours gives.
+- Spell Mastery: the spell upgrades the Wheel of Destiny used to give are now choices in Spell Mastery, called Classic upgrade. The first is a choice at rank 2 and the second at rank 4 of that spell, and you can take either one without the other.
+- Characters who already had those Wheel slices filled lose nothing: at your next login each of those spells starts at rank 2 (one slice) or rank 4 (both slices) in Spell Mastery with its Classic upgrades already picked. A message tells you which spells moved. Resetting the Wheel is free with !resetwheel if you want to spend your points differently.
+- Revelation spells, vessels, gems and the other Wheel bonuses are unchanged. Monks still learn Mystic Repulse from its Wheel slice.
+- Paladin: with Broken Oath or Oathbreaker, the Smite from cashing in a Brand (and its Oath of Light splash) now deals death damage instead of holy, like your corrupted spells. As death damage, Oathbreaker's life drain applies to it too.
+- Druid: Winter's Heart's Permafrost no longer gives Chill to monsters just for standing near you. Instead, your ice damage adds 1 extra Chill to the monster it hits, at most once every 2 / 1.5 / 1 seconds for each monster. Reflected damage and damage over time never add it. You still move 10% slower.
+- Multi tools (sneaky stabber of eliteness, squeezing gear of girlpower, whacking driller of fate) no longer jam. They work every time you use them.
+- The Annihilator: the demon armor, the Sword of Valor (magic sword) and the stonecutter axe from the reward room are now always mythic. They used to be legendary.
+- The magic sword (Sword of Valor), the warlord sword and the stonecutter axe each have 5 more attack: 53, 58 and 55.
+- The admiral crossbow is now a 3-star item instead of 4, in line with its level of 60.
+- Paladin: the Huntmaster's Arrow Volley is much stronger. Each wave now deals 60% / 80% / 100% of an Ethereal Barrage (was 40% / 50% / 60%), and the waves now count as real spell hits: they benefit from your damage bonuses (gear, attributes, skills, Long Shot), can land critical hits and leech, and earn Spell Mastery experience for Ethereal Barrage. Before, the waves ignored all of that.
+- Paladin: Arrow Volley now also grows with your distance fighting. Each wave deals 0.2% more per level (+20% at distance fighting 100), on top of the barrage's own damage, and it uses your distance fighting bonus from the skills window instead of the magic level one.
+- Pocket Portal: it now remembers where you used it. Use it again and it takes you back to that spot; after that, the next use is a normal trip to your temple (or your house, if it is attuned there) again. Going back has no cooldown and, like every trip, does not work in battle. It cannot remember a spot inside a boss room. Don't want to go back? Say !portalreset and the portal forgets the spot, so its next use is a normal trip.
+- Weapon mastery: ten of the new weapons had a mastery tree that offered the same perk over and over. The duellist's rapier, nightstalker dagger, fungus axe, ginkgo axe, raven axe, shell hammer, leafguard greatsword (and its harrowed twin), shadow bow, flamebound recurve and chronomancer's sceptre now have trees with varied perks, like other weapons of their kind and level. Mastery experience is kept; check your perk choices on these weapons.
+- Weapon mastery: the new weapons of level 330 and up (42 weapons and their vocation twins, from the oath broadsword to the juggernaut crossbow) have their own mastery trees. They follow the Amber, Soul and Sanguine trees, but no perk is offered twice any more: repeated critical damage and spell perks made way for auto-attack critical damage, skill-based damage, life or mana leech, bonus damage to powerful foes or hit chance. Mastery experience is kept; check your perk choices.
+- Weapon mastery: the Moonsilver and Stellar Moonsilver trees no longer offer critical extra damage three times and +1 attack twice. Row 1 now gives +1 skill or magic level (+2 on Stellar) on one-handed weapons, rods and wands, 10% auto-attack critical damage (15% on Stellar) on two-handed weapons and katars, and hit chance on bows. Rows 2, 4 and 5 gained new choices; row 6 still offers 12% critical extra damage. Check your perk choices on these weapons.
+- Trainers: you are no longer disconnected for being idle while you attack a Training Machine. When you stop attacking, the usual 15 minutes start from the beginning.
+- The magic longsword is stronger and much rarer. Its attack is 61 instead of 55. It is no longer one of the ordinary gear rewards of The Hollow Grove: instead every rewarded win there has a 0.25% chance to give one, to any vocation, and the whole server is told when it happens. Each win without one raises your chance by 0.05%, up to 2%. The raid's loot list shows your current chance.
+- Paladin: the older bows and crossbows now have the same attack as the newer ones of their level. Bows: bow, elvish bow and musician's bow have 1 attack; silkweaver bow, shimmer bow and Yol's bow 3; crude umbral bow, warsinger bow and hive bow 4. Crossbows: crossbow 3; modified crossbow, ornate crossbow and triple bolt crossbow 4; arbalest, crude umbral crossbow, ironworker and crystal crossbow 5. Bows and crossbows from level 100 up already matched and are unchanged.
+- The new equipment (the weapons, armour, shields and other gear added this month) drops a quarter less often from monsters, so it is worth more when it does. Raid rewards, quest rewards and shop prices are unchanged. The Cyclopedia shows the new chances.
+
+### Fixed
+
+- Chronomancer, Nightblade, Warlock and weapon ultimates only treated bosses with a reward chest as bosses. Every Bosstiary boss now counts, raid bosses included: slows, weakening and withering effects are halved on them, Exposed lasts half as long (at least 4 seconds), and roots do not hold them.
+- The Giantslayer gem's boss bonus and the guild charter's Bossbreakers damage bonus now work on every Bosstiary boss, raid bosses included. Before, they only worked on bosses with a reward chest.
+- Solo Self Found and Hardcore: you can always pick up what you dropped yourself. Before, your own dropped equipment was refused for good after one failed attempt (too heavy, or no room in the backpack), and an item or bag could be refused because another player had dropped the same kind of item or filled a bag on that spot. Other players still cannot take it or put anything into it.
+- Spell Mastery: the spell tome now shows every spell of your vocation. Spells you have not reached the level for yet (such as Exsanguinate before level 200) are shown dimmed with the level you learn them at, so you can read their choices ahead of time.
+- Spell Mastery: spells changed by a talent now earn experience for the whole spell. The later parts of Gale Slash, Spinning Assault, Seismic Wave, Sanctified Ground, Arrow Volley, Tempest and Frost Nova used to earn nothing.
+- Spell Mastery: the talent spells Meteor Storm, Restless Dead, Blizzard and Overgrowth now earn experience too. It goes to Hell's Core, Death Echo, Eternal Winter and Wrath of Nature.
+- Wyrdin's weekly spell task now shows in the Task Tracker with its kill count, and turns green when you can return to him for the reward.
+- Hirelings: a hireling no longer says "bed blocked" when nothing is in the way. It happened after furniture near the bed was wrapped or cleared away without being carried, with a bed whose pillow end stands in a corner (standing at the foot end now counts), and in houses where the way to the bed goes by a ladder.
+- Farming: the timing bar for watering and harvesting now shows how you did and closes right after you press Space, instead of staying on screen for several seconds.
+- Pits of Inferno: the stone by the lava at the entrance can be broken with a pick again, so the lava gives way and you can cross. Using a pick on it used to do nothing.
+- Pits of Inferno: the backpack chest in the reward room now gives its four silver rune emblems. It used to hand out an empty backpack.
+- Adventure Guide: the route to the Demonwar Crypt now leads to its real way in, the portal deep in the Edron Hero Cave, step by step. It used to send you to a cave south of Edron that has no way into the crypt.
+- Chronomancer: the second wave of Temporal Cascade now feeds Delayed Time and counts for your masteries, as its description says. Until now only the first wave did, so the spell dealt less than it should.
+
+<!-- /vestara-client:1.6.0 -->
+
 <!-- vestara-client:1.5.0 -->
 <!-- source-archive-sha256:e123ad398199bd1840cd8c6b6a1d9ab9d06e2e18ae0b6a7e79e8ec1f19bcd795 -->
 <!-- source-content-sha256-v1:fa169221fe1a7331a7f5e93d9a5c07e358b31415082a324ac6b3b50abf263948 -->
