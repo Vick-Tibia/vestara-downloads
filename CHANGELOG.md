@@ -4,6 +4,30 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.8.1 -->
+<!-- source-archive-sha256:3c39ad79e3e13a3fd81c83a618129b4c15d9a7855e0dd9d2c79d5f6b9ba948e2 -->
+<!-- source-content-sha256-v1:a809377734fa297b249d1c2c3f77d3cbfd127c53c448b1350866e7139ffbe0cd -->
+## 1.8.1 — 2026-12-25
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.8.1)
+
+### Changed
+
+- The Hollow Grove: killing a Blight Seedpod next to Hollowbark now hurts him badly. The fire burst takes 5% of his maximum health and makes him take double damage for 30 seconds (was 15% more damage for 15 seconds).
+- The Hollow Grove is now more doable for one or two players: one seedpod sprouts at a time instead of two, with at most two seedpods and one healing Rotting Treeling alive (was four and three).
+
+### Fixed
+
+- Careful Aim (Dexterity perk) no longer makes endless copies of training arrows and bolts, or of any other ammunition you didn't fire. Only the arrow or bolt you actually shot can come back.
+- Careful Aim now also works when your stack of arrows or bolts is 100 or larger.
+- The PvP button now always shows whether PvP is really on. After logging in it could look off while PvP was still on from last time, so area spells such as Divine Caldera hit other players.
+- Diamond arrows and burst arrows now really bounce to nearby enemies, as their description says. Their hits count as ranged attacks instead of spells, so ranged bonuses and Careful Aim work with them too.
+- Thorns and other reflected damage no longer give you a skull when another player hit you first. The attacker is now marked as the aggressor.
+
+<!-- /vestara-client:1.8.1 -->
+
 <!-- vestara-client:1.8.0 -->
 <!-- source-archive-sha256:700f77d01aa361808d64442b3605d5f8129373f212019dc3f786a2c0af4481e8 -->
 <!-- source-content-sha256-v1:a312fd4fc28c8914bba2f2937ea434d0e6653128ef63ec89b738c7dae2524528 -->
