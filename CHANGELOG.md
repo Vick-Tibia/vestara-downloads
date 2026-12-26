@@ -4,6 +4,32 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.8.2 -->
+<!-- source-archive-sha256:898e15c4533609aac1a1e2289f14b27b42264308436bb6ce782095ec0c3a7327 -->
+<!-- source-content-sha256-v1:95c75291716e6d9decf05a63ce25a1146d9f7927fad4dd01802a7cee4f16626d -->
+## 1.8.2 — 2026-12-26
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.8.2)
+
+### Changed
+
+- The slime slide above Rathleton no longer picks your hunt by the day of the week. Step on it and a window lists all three: the demons, the golems and the minotaurs. Choose one and slide there, any day.
+- Merlin in Albion now sells the strongest potions too: superior, ultimate and both distilled mana potions, ultimate spirit potions and supreme health potions. The Knight of Camelot and Champion discounts apply to them as well.
+
+### Fixed
+
+- A depot box or bag full of rolled gear opens again. With around 80 or more such items in one box, the box refused to open. Your items were always safe.
+- Albion: the icy stairs west of the city take you back up, the stone ramps on the hill south-east of the city work both ways, and you can enter the cave in the mountainside just east of there.
+- Browse Field, bags and corpses no longer close your other backpacks while there is still room in another side panel. They now open in a panel where they fit.
+- With many containers open, Browse Field no longer closes a backpack instead of opening. Browsing a second field also works right away instead of only closing the first one.
+- The strip of red roof tiles floating beside the barn east of Thais is gone.
+- Superior mana potions are now sold by Topsy and Xodet in Thais, Rachel in Carlin, Shiriel in Ab'Dendriel, Sigurd in Kazordoon, Digger in Venore and Gnomegica in Gnomebase.
+- Raffael on the Isle of Destiny now sells health and mana potions and buys back small empty potion flasks.
+
+<!-- /vestara-client:1.8.2 -->
+
 <!-- vestara-client:1.8.1 -->
 <!-- source-archive-sha256:3c39ad79e3e13a3fd81c83a618129b4c15d9a7855e0dd9d2c79d5f6b9ba948e2 -->
 <!-- source-content-sha256-v1:a809377734fa297b249d1c2c3f77d3cbfd127c53c448b1350866e7139ffbe0cd -->
