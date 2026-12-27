@@ -4,6 +4,90 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.9.0 -->
+<!-- source-archive-sha256:5f18774107d32e924362b5c87044dbccebfaafad9c405f3a20ab600c6ee68431 -->
+<!-- source-content-sha256-v1:0fce1e60cc3256dac1c5cfe40edb900fb765dbd6e6b24bcf319413d807ba7138 -->
+## 1.9.0 — 2026-12-27
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.9.0)
+
+### Added
+
+- Addon doll: a new rare drop from every boss, raids included. Use it to unlock a random addon you are missing for one of the outfits you own. If there is nothing left it can give you, you keep the doll, and you can trade it or sell it on the Market.
+- The addon doll covers addons from ordinary quests, trades and common drops, such as those of the Citizen, Warrior, Pirate and Demon Hunter outfits. Legendary addons such as Ferumbras' hat, very rare boss addons and Store outfits still have to be earned their own way.
+- Albion's temple now has a teleport that makes you a citizen of Albion, like the ones in other cities. It works once you have finished The King's Envoy, and Royrin Elver in the embassy still offers citizenship too.
+- No Rest for the Wicked can now be played from start to finish. Talk to Fernlor below the academy in Edron, travel to Azzilon and find Lai in the central tower. The quest has its own quest log entry and ends with the Fiend Slayer outfit.
+- Azzilon: three team tasks for level 250 and up. Lead hungry slave trolls to freedom, stop the charged imps before they fill the powercollector, and fish energy spheres out of the refinery's pools.
+- In the refinery, a higher fishing skill and a better rod raise your chance to catch an energy sphere, from 40% up to 80%. Every sphere you catch also trains your fishing skill a little.
+- Azzilon: demonic core essences now have a use. Use them or give them to Lai to become more resistant to the agony in the catacombs, in ten ranks.
+- Azzilon: Gralvalon, Malvaroth and Twisterror can be called. Put ten of the right trophies on a sacrificial altar in the catacombs; several players can add to the same ten.
+- Bot: Auto Magic Shield on the Tools tab, for Sorcerers, Druids, Chronomancers and Occultists. Switch it on and it casts Magic Shield (utamo vita) for you, never in a protection zone.
+- Auto Magic Shield has three ready-made setups. Hunting shields you when a fight starts and again when the shield is gone. Boss fight has it up before the fight and renews it at 40%. Emergency only waits until your health drops to 60%, to save mana.
+- You can also tune Auto Magic Shield yourself: at what health it casts, how much mana it always keeps, when it renews the shield, and whether it only works in a fight. A line below the settings tells you in plain words what it will do.
+- The doomforge: beat Arbaziloth without killing the Forgemaster and he forges your unfused inferniarch weapon for critical hits, life leech or mana leech. After ten such wins he gives you the key to a chamber where you may take one inferniarch weapon.
+- New quest: Primal Ordeal. Talk to Gnomcruiter in the academy in Edron, or go straight to Gnominer in Gnomprona. Eight missions lead you to Magma Bubble, and all of them are in your quest log. At the end Gnominer gives you the Fire-Fighter outfit.
+- Primal Ordeal: seven lazy fairies are hiding in Gnomprona. Buy a candy lure from Gnomfurry and use it on them to send them back to work. The candy melts after two hours.
+- Primal Ordeal: the four excavation sites in Gnomprona's mines are open, for teams of one to five players of level 250 or higher. Carry charges past raging monsters, cross the burning ground of Firefoot, destroy three magma crystals in the heat, and test an old artifact against lava puddles.
+- The gnomes at the excavation sites and at the volcano in Gnomprona now explain what you have to do there.
+
+### Changed
+
+- Fishing log: the hint for a fish you have not caught now names both the time of day and the weather it needs, such as "Bites by day, under overcast skies" for the Edron Halibut. Before, it named only one of the two.
+- Boss cooldowns now reset at the daily server save at 10:00. Fight a boss at any time of the day and you can face it again after the next save, instead of waiting 20 hours or, for some bosses, up to 20 days. Bosses with a 2 hour cooldown keep it.
+- Bosses that could be fought again after 10 hours, such as the Grimvale, Kilmaresh and Dangerous Depths bosses, now follow the same rule: once per day, free again at the server save.
+- Long boss cooldowns you already have are shortened to the next server save the first time you log in.
+- Rarity Ascension Sigils, the stones that raise an item's rarity, are easier to find: bosses drop them about two and a half times as often, and the chance in raid rewards is doubled.
+- Elite and mythic monsters can now drop Rarity Ascension Sigils too, mythic ones far more often. Until now only bosses did.
+- Professor Annatar now fuses 10 alloy reforge gems into a Rarity Ascension Sigil instead of 25. The other two fusing steps still take 25.
+- Rewards that held one Rarity Ascension Sigil now hold two: the monthly grand reward, waves 90 and 100 of the Infinity Chalice, and the level 2000 reward in the Adventure Guide.
+- Arbaziloth now has his real fight. Energy spheres shield him at 80, 60, 40 and 20% health: lure him into the purple fire, then pull a sphere out of him with a fishing rod. Don't kill his overcharged demons beside him, that heals him.
+- Arbaziloth's loot now depends on the Forgemaster. Kill him and Arbaziloth can drop inferniarch weapons and the demon claws. Spare him and Arbaziloth heals completely once, but can drop the inferniarch head gear, the demon skull and the demon in a green box.
+- The catacombs below Azzilon now hurt you with agony every 20 seconds, 5% of your health at first. Demonic core essences bring that down to nothing.
+
+### Fixed
+
+- The Exaltation Forge button in the sidebar is gone. It opened the old forge window, which still offered to turn slivers into exalted cores although nothing in it worked anymore. To enhance, salvage and socket gear, use an Exaltation Forge or an anvil in your house.
+- Depot window: putting an item into a backpack that is open in the depot no longer throws that backpack out into a side panel and jumps back to the box. The same happened when you took an item out of it or turned its page.
+- Depot window: emptying a loot backpack in your inbox now takes you back to the inbox, item counts follow when you drop something on a closed bag in a box, and the search results no longer jump back to the top while you scroll.
+- Depot window: on the second and later pages of a box, dropping an item on a bag now puts it in that bag, stacks merge where you drop them, and an item you let go on its own slot stays there. Before, all of these moved the item loose to the first page.
+- Depot window: an item dropped between two slots now goes to the nearest one, as in backpacks.
+- You can now lock and unlock items in your depot and inbox, so a locked item no longer has to be taken out first before you can stow it.
+- Marking a bag as a loot bag now marks the right bag when it is on the second or a later page of a depot box.
+- Dario in Ankrahmun now sells the full range of arrows and bolts, from sniper arrows and piercing bolts up to diamond arrows and spectral bolts, plus royal spears and throwing stars. Prices are the same as in the other full ammunition shops.
+- Fishing: high-quality shrimp and high-quality bait fish now work as bait and show in the Tackle tab. Before, a perfect catch gave you bait you could not use, so 42 fish that need it, such as the Elfbow Garfish and the Edron Halibut, would not bite on it. When one quality runs out, the other goes on the hook before a worm does.
+- Spell Mastery, Front Sweep (exori min) with the Gale Slash talent: picking Backswing no longer halves the slash behind you. Both slashes now keep their full damage and deal 8% more.
+- Spell Mastery, Front Sweep (exori min) with the Gale Slash talent: Thrust and Crescent now show their effect on the squares they really hit. Before, they always showed the normal three-square slash.
+- Spell Mastery, Fierce Berserk (exori gran) with Spinning Assault: Two spins no longer splits the spin into two weak halves, the second without its bleed. The spin stays whole and deals 8% more. Half-ring and Plus reach now show exactly the squares they hit, and so do the shapes of Exsanguinate.
+- Spell Mastery, Groundshaker (exori mas) with Seismic Wave: Round4 now really makes the wave larger and Round2 smaller; before, neither changed it. Travelling, which did nothing, now makes the wave deal 8% more.
+- Beam Mastery: the damage beside Great Energy Beam and Great Death Beam now follows your Spell Mastery shape. Before, it landed on the beam itself, so enemies in the beam were hit twice and those beside it not at all.
+- Beam Mastery: the first square of every beam is no longer hit twice. The squares to the left and right of it take the side damage instead, as they do along the rest of the beam.
+- Spell Mastery, Longer on Great Energy Beam and Great Death Beam: it now adds 2 squares on top of Beam Mastery. Before, it added nothing to the one and made the other a square shorter.
+- Spell Mastery, Terra Wave with Thornfield: with Travelling, brambles now grow on the whole wave instead of only the square in front of you.
+- Spell Mastery, Mass Spirit Mend: Round4 is now larger than the circle from the Wheel upgrade too. It used to make it smaller.
+- Spell Mastery, Reaver: Withering Wave now Withers and counts every enemy its Long Wave and Wide Front shapes hit. In the Reaper form, Half-ring on Eldritch Sweep now hits only its half (it kept the full circle and the bonus damage), and Plus reach deals 8% more.
+- Spell Mastery, Nightblade: Blade Fan with Half-ring now leaves Marks on the enemies it hits, also 2 squares away, and none on those behind you. With the Wheel upgrade it also hits only its half; it kept the full circle and the bonus damage.
+- Spell Mastery, Chronomancer: Paradox with Round3 now collapses Delayed Time in the whole larger circle, not only in the middle of it.
+- Spell Mastery, Warlock: with the Blood Oath, the shapes of Bone Wave, Soul Lash, Void Spike, Grave Tide, Detonate and Corpse Explosion now work too. Before, the blood versions ignored them, though Bone Wall's bonus damage did count.
+- Spell Mastery, Warlock: Blood Siphon with Round2 now also heals from the outer enemies, Grave Tide with Round4 also bursts corpses in its outer ring, and Detonate no longer takes over the Round2 choice of Corpse Explosion.
+- Spell Mastery: shapes that leave squares out, such as Half-ring, Donut, Fork, Star beam and Bone Wall, no longer show the full spell on squares they do not hit. With Close Quarters, Ethereal Barrage and Divine Barrage no longer throw a missile at your target.
+- Spell Mastery, Tempest: your Rage of the Skies choices now count for the storm: damage from ranks, both choice rows, effects and Forms. Any shape makes it deal 8% more, and Thunderhead makes it last 1 second longer and strike each enemy up to 4 times. Tempest now also earns Spell Mastery experience for Rage of the Skies.
+- Spell Mastery, Arrow Volley: your Ethereal Barrage choices now count for the volley: damage from ranks, both choice rows, effects and Forms. Any shape makes it deal 8% more, and Rolling Barrage adds a fourth, weaker wave of arrows, which uses 3 more arrows or bolts.
+- Spell Mastery, Sanctified Ground: the ground now follows your Divine Caldera shape. Round4 makes it a larger circle, Round2 a small cross that burns 15% harder, and with Donut3 it burns 8% harder.
+- Inferniarchs: Brinebrutes, Spellreapers and Hellhunters now use all their attacks instead of barely fighting back, and all six kinds have the resistances and armour they should have.
+- Inferniarchs dropped far too little: platinum coins, gems, potions, demonic core essences and mummified demon fingers are now much more common, and items missing from their loot were added.
+- Arbaziloth hits with death, energy and life drain as well as in melee, always drops coins, and can drop the inferniarch claws and the demon mengu for monks.
+- Azzilon: portals in the castle and the catacombs that did nothing now lead where they should.
+- Your chats no longer disappear when you die. After you respawn, Local Chat, the Server Log, your channels and your private conversations are still there with everything that was said. Private channels are the exception: those still close.
+- Magma Bubble in Gnomprona: The End of Days now heals and calls lava creatures at half health, as it should. The charged flames they leave behind can be used on the cooled crystals again, so you can finally earn heat shields for the overheated parts of the volcano.
+- The crystals in Magma Bubble's volcano now switch between hot and cool during the fight.
+- After you defeat Magma Bubble or Timira the Many-Headed, your team is brought out of the room after one minute, so the next team can start. A new team is also no longer told that the boss has already been defeated.
+- The Monster: Doctor Marrow now stays protected until all four antennas are destroyed, and at half health he leaves and The Monster breaks free. Before, he could be killed and the fight got stuck.
+- Gnomadness no longer stops listening when you answer his question about the hazard level with something other than a number.
+
+<!-- /vestara-client:1.9.0 -->
+
 <!-- vestara-client:1.8.2 -->
 <!-- source-archive-sha256:898e15c4533609aac1a1e2289f14b27b42264308436bb6ce782095ec0c3a7327 -->
 <!-- source-content-sha256-v1:95c75291716e6d9decf05a63ce25a1146d9f7927fad4dd01802a7cee4f16626d -->
