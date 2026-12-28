@@ -4,6 +4,60 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.11.0 -->
+<!-- source-archive-sha256:0ed1d8668e7718b2acd8dc6295164d04078277cf042e89bb2ab4eb682e73b5c9 -->
+<!-- source-content-sha256-v1:8717ff964da71f3543dbe7a059695204446a165c0a348f44df6a8b07b217dcbc -->
+## 1.11.0 — 2026-12-28
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.11.0)
+
+### Added
+
+- Legendary powers: original Tibia boss equipment from level 220 up now has a power of its own, stronger than the signature of ordinary gear. Weapons strike again, burst, leap to nearby enemies or leave lasting damage, armour softens hits, and other pieces heal you, restore mana, return damage or speed you up. Equipment you already own gets it too, and the tooltip shows it in orange under Legendary.
+- Legendary powers, Soul War, Primal and Rotten Blood equipment (level 400 and up): boots make you immune to paralysis, legs to being rooted and helmets to fear, on top of a much stronger power. The Alicorn Headguard, for example, also restores 30% of your health when a hit leaves you below 30%, once every 45 seconds.
+- Legendary powers, Moonsilver: the strongest in the game. Every Moonsilver helmet makes you immune to paralysis, being rooted and fear, and restores 40% of your health when a hit leaves you below 30%, once every 40 seconds. Moonsilver weapons strike again, burst, leap to more enemies or finish off weakened ones harder than any other weapon, and Stellar Moonsilver weapons are stronger still.
+- Legendary powers, Druid: with legs that make you immune to being rooted you can walk during Deep Roots, but walking away ends it early. Stand still to keep it.
+- Guilds: any member can now donate gold for guild Renown, on top of the Renown members earn by playing. 100 Renown costs 1,000,000 gold in a guild of up to 10 members, 2,000,000 up to 20 and 3,000,000 above that. A guild can get up to 2,000 Renown a week this way, starting again on Monday. You find it on the Overview tab of the Guild window, with the price and what is left this week.
+- Reputation: the rulers of the cities now give tasks, called decrees. Say "decree" to King Tibianus, Queen Eloise, Emperor Kruzak or one of the nine others for creatures to defeat, chosen for your level. For each faction you can do one daily decree for 100 reputation and one weekly decree for 500, on top of the daily limits. Kills count anywhere.
+- Reputation: the Factions section of the Chronicle window has a new Decrees page with your progress. Click a ruler for the way there, or "Where to hunt" for a hunting ground with your creature. If a decree does not suit you, you can swap it the next day, or the next week for a weekly one.
+- Reputation: your running decrees are also in the Task Tracker and count up with every kill. Click a finished one for the way to the ruler who gave it. Rulers with a decree for you show a "!", and a "?" when you can hand one in.
+
+### Changed
+
+- Ghazbaran's Proving Ground: it is now clear when you must stack. Everyone gets a message naming the doomed player, a green flag with "STACK HERE!" shows over them, and the spot to stand in is a green circle instead of the red squares that mean step out.
+- Ghazbaran's Proving Ground: Legion's Doom now depends on how many of you are alive. If the whole party stacks, each of you loses 40% of your health; before, a party of three lost 67% each. His Rending Strike, Searing Gaze and the constant hellfire damage also pause until 3 seconds after it lands, so you have time to heal.
+- Moonrise: it is now clear when Lucifer's false blessing must be shared. Everyone gets a message naming the blessed player, a green flag with "STACK HERE!" shows over them, and a green circle marks where to stand. When he blesses two of you, the message says to split up.
+- Moonrise: Lucifer's false blessing now hurts smaller parties less. If all of you stack and at least three are alive, each of you loses at most 40% of your health; before, a party of three lost 70% each. With fewer than four alive he blesses only one of you, and his halo and the constant holy damage pause until 2.5 seconds after it lands.
+- Raids: you can now join the queue and enter from any protection zone, even if you were fighting a moment ago. Outside a protection zone you still have to be out of combat. This goes for every member of the party.
+- Boss equipment is stronger. Original Tibia gear from level 100 up that only bosses and their reward bags drop now has better armour, skills or magic level, protections and attack, so it is worth more than gear you can find on ordinary monsters. Equipment you already own improves too.
+- Boss equipment, level 400 and up: the biggest gains are on helmets, armour and legs from the Primal, Soul War and Rotten Blood bosses, with +2 to their skills or magic level. The Alicorn Headguard, for example, now gives +5 distance fighting, 12 armour and 6% protection from every element.
+- Boss equipment: the Reaver, Nightblade, Warlock and Chronomancer versions of these pieces get the same improvements.
+- Falcon Knights and Falcon Paladins now have the same mitigation as in Tibia, so they take slightly less damage from every hit.
+- Paladin, Oathbreaker: potions and healing spells now heal you 15/20/25% less, down from 30/40/50%. Your death damage still drains twice as much health.
+- The asura princesses hit much harder and each fights with her own element, like the True Asuras: The Diamond Blossom with ice, The Blazing Rose with fire and The Lily of Night with death. They also drain mana and slow you, and the first and last drain life. Bring matching protection and stay out of their beams.
+- Knight: the biggest blood effects from masteries are gone. Spinning Assault, Exsanguinate and the start of Blood Frenzy now show a ring of steel, and bursting bleeds tear the enemy open without the large splash of blood. Small red wounds stay. Damage is unchanged.
+- Spell Mastery, Knight: your physical spells no longer splash blood over the enemies they hit from rank 3 on, and the pool of blood at rank 10 is gone. They now show steel hits that grow with the rank.
+- Spell Mastery, Knight: the ground now feels your blows. From rank 7 it cracks under every enemy your physical spells hit (up to 5 per cast), and at rank 10 it breaks open under the first one.
+- Spell Mastery, Knight: with an elemental weapon, these hits follow its element. From rank 3 the steel turns to fire, ice, energy, earth, death or holy, and from rank 7 so does the ground: it glows with fire, freezes over, crackles with energy, tears open in shadow or shines with holy light.
+
+### Fixed
+
+- Gear effects that strike again when an enemy is below 30% health now work properly with area spells. Before, only the first enemy the spell hit was checked, so the effect rarely went off.
+- The hints for drowning, being drunk and being hungry now name Vestara instead of another server, and their lines no longer break in odd places.
+- Bestiary: a creature whose resistances you have not unlocked yet no longer shows those of the creature you looked at before. It now says how many kills unlock them.
+- Bestiary: the resistance bars now have the right length. A creature that takes half damage from an element shows a bar half as long as normal; before, it looked much less resistant than it is.
+- Falcon Paladins: their bolt attack now deals its full damage. Before, many of the bolts did nothing to you.
+- The messages about the end of the free Adventurer's Blessing no longer send you to the Store, which does not sell blessings. They now point to the temple NPCs, and to Henricus in Thais, who sells all five regular blessings at once.
+- The asura princesses The Blazing Rose and The Lily of Night can now both be beaten. The Blazing Rose always drops the perfume flacon you need to harm The Lily of Night. Use the perfume just before you step into her portal.
+- The three asura princesses now have loot. Before, The Diamond Blossom, The Blazing Rose and The Lily of Night dropped nothing of their own.
+- Asura princesses: what you need to harm each one (red armor, silver chimes or the perfume) now counts for the whole fight once you enter with it, so you can switch back to your own gear inside. Your summons can hurt them too, and you are told when you come in unprepared.
+- Asura princesses: a portal no longer lets you in while someone else is fighting, and the fight now really ends after the announced ten minutes. The Blazing Rose has 18,000 health instead of 10,000.
+- Albion: Boatman Ifor on Gull Rock no longer stands inside the rocks. He now waits on open ground next to where the ferry lands.
+
+<!-- /vestara-client:1.11.0 -->
+
 <!-- vestara-client:1.10.0 -->
 <!-- source-archive-sha256:09a01ba28c6b20a703a85ec249c40213cb37b4a59dbecf8d72c4aad8c0ca166a -->
 <!-- source-content-sha256-v1:987ed946cddbd211182934802b9f5dd7fef1de8fa904794ed9b64a2aafe66351 -->
