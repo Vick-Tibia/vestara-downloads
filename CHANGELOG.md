@@ -4,6 +4,52 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.10.0 -->
+<!-- source-archive-sha256:09a01ba28c6b20a703a85ec249c40213cb37b4a59dbecf8d72c4aad8c0ca166a -->
+<!-- source-content-sha256-v1:987ed946cddbd211182934802b9f5dd7fef1de8fa904794ed9b64a2aafe66351 -->
+## 1.10.0 — 2026-12-28
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.10.0)
+
+### Added
+
+- Dying while you still have the free Adventurer's Blessing now warns you that you will lose it: from level 21 on you are no longer blessed for free.
+- You are told when you reach level 21 and the free Adventurer's Blessing ends, and once more after you have lost it, with where to get new blessings.
+- Store: blood herbs in nine colours as house decorations, 15 coins each: red, orange, yellow, blue, turquoise, purple, pink, white and black. You find them under Houses \> Decorations. They are ornaments only: shops do not buy them and they do not count as a blood herb for quests.
+
+### Changed
+
+- Store: carpets and floors now arrive in your Store inbox as the rolled-up or unlaid item instead of a furniture package. Put it on the floor of your house and use it to lay it. Packages you already have still work.
+- You can now lay a carpet on top of a Store floor: each square of your house holds one floor and one carpet. The carpet always lies on top, whichever you lay first, and you can take it up without touching the floor. You can't lay either over a garden plot.
+- Daily tasks on the Task Board now give twice as much banked spell experience: 3,000 instead of 1,500 at level 100, for example. The board's weekly tasks are unchanged.
+- Wyrdin's weekly spell task: the spell experience you get now rises with every level, and keeps rising past level 650. It no longer depends on which monster he asks for that week. No level gets less than before; a task you already accepted keeps its reward.
+- Wyrdin's weekly spell task no longer asks for monsters that are hard to find: Ancient Scarabs replace Heroes, Dark Torturers replace Ghastly Dragons and Draken Warmasters replace Draken Elites. A Juggernaut week now asks for 250 kills instead of 500. The rewards are the same.
+- The Task Board now shows how much spell experience each daily and weekly task gives. You spend it on any spell you like in the Spell Mastery window.
+- Chronomancer: Hour Wave, Clock Hand and Time Ripple now all have a 6 second cooldown (Hour Wave had 4, Time Ripple 8), so there is room to use runes between your waves.
+- Chronomancer: Time Ripple is now a straight lane in front of you, 3 squares wide and 5 deep, instead of a fan 5 wide and 3 deep. It has a new look: beams of light strike down the lane.
+- Chronomancer: Hour Wave is now 4 squares deep instead of 5 and hits about 18% harder. Clock Hand is now 5 squares deep instead of 6. Both have a new look that shows exactly the squares they hit.
+- Spell Mastery, Chronomancer: Time Ripple's shape options are now Lane, Long Lane (1 square further) and Expanding (the squares along both sides are hit half a second later for half damage). Your picks are kept.
+- Spell Mastery, Chronomancer: Hour Wave's Long Hour now reaches 1 square further instead of 2, and Clock Hand's Striking Twelve counts from the third square.
+- Chronomancer masteries: Stillwater Ward (up to 10% less damage taken) moved to the fifth row, so you no longer have to give up Clockwork Precision or Lingering Moment for it. Stolen Moments moved to the second row to make room. Your Chronomancer mastery points are refunded once: open the Masteries window to spend them.
+
+### Fixed
+
+- Tournament carpets and all other carpets and floors now unroll when another rolled-up carpet lies on the same square. Before, two different rolls on one square blocked each other. If you lay a second carpet on a carpet, or a second floor on a floor, you are now told which one to take up first.
+- Store: Zaoan Bamboo Tiles 1 to 6 are now six different designs. Only three designs were sold, each of them twice.
+- Store: the opulent wooden floor and the opulent floor intarsia are now listed once each. Both were listed twice under different names.
+- The rainbow opal, milk tooth and cerulean abyss trinkets now drop with rarity and bonus lines like every other trinket. They always dropped plain, because they were stackable items.
+- Those three trinkets no longer stack. Stacks you already have become single trinkets; none are lost.
+- Bestiary: the XP Rewards bar and its tooltip now show the experience you really get for each kill goal. They showed half of it. The rewards themselves are unchanged.
+- You can throw items through teleports, loot bags included: they land where the teleport leads. A teleport still refuses items that would be lost or stuck, for example when it leads into water, onto a blocked spot, or into or out of a house.
+- The rope now pulls items up through every ladder opening. Many wooden trapdoors, stairs and ladder shafts with a ladder below did not work before.
+- Chronomancer masteries: Settling Sand now shows its real numbers. 45/50/55% of the damage Borrowed Time holds back never arrives (it said 25/30/35%). Its effect is unchanged.
+- Talents window: on a talent whose row is still locked, the line that tells you how many points you still need is no longer cut off. It now shows the points the row needs and how many you have spent.
+- The free Adventurer's Blessing now ends at level 21, as its message always said. Level 21 characters were still blessed for free at every login.
+
+<!-- /vestara-client:1.10.0 -->
+
 <!-- vestara-client:1.9.0 -->
 <!-- source-archive-sha256:5f18774107d32e924362b5c87044dbccebfaafad9c405f3a20ab600c6ee68431 -->
 <!-- source-content-sha256-v1:0fce1e60cc3256dac1c5cfe40edb900fb765dbd6e6b24bcf319413d807ba7138 -->
