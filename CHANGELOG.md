@@ -4,6 +4,80 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.12.0 -->
+<!-- source-archive-sha256:0ee2b8527ff14e971e2abf1cfbb42698375752e9c052ced417f4ef157100442f -->
+<!-- source-content-sha256-v1:c9bf4cf310126129b04b6c73ad40fbb5ce5c775654bd4b1c1e7a014cbd4fe561 -->
+## 1.12.0 — 2026-12-29
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.12.0)
+
+### Added
+
+- Depot: a gem bank. The new Gems button in the Depot window shows all your gems in one list, a row for each gem and a column for each grade. Filter by colour or by your vocation, and sort by colour, name or amount.
+- Gem bank: store every gem from your bags or from your whole depot (inbox included) with one click, or drag gems onto the list. Click a gem to see what it does and take out 1, 10 or all of them.
+- Gems in the gem bank take no depot space, and the forge and gem shrines can use them without taking them out. They are kept in your Supply Stash, so gems you stowed there before are already in it. Locked gems and gems from the reward calendar can't be stored.
+- Guild window: any member can give gold to the guild bank on the Overview tab, without visiting a banker. Type an amount (250000, 250k or 1.5kk all work) and press Give gold; it comes from your backpack first, then your bank. The tab also shows how much the guild bank holds.
+- Gems: 15 new resonances. Hemorrhage, Ricochet Lens and Hexweaver now also pair with Frost, Volt, Venom, Radiance and Umbra, the way they already did with Ember. Set the two gems in the same item. The Sockets tab of the forge lists them all.
+- Wound resonances (Hemorrhage + an element gem): your bleeds also deal 20% of their damage as that element. Frostbitten Wounds also slows the monster by 10%, Galvanic Wounds arcs to a monster next to it for half, Festering Wounds deals 25% as earth two seconds later, Cauterised Wounds heals you for 10% of the holy hit, and under Withering Wounds the bleeding monster deals 3% less damage to you.
+- Volley resonances (Ricochet Lens + an element gem): ricochet bounces also deal 20% of their damage as ice, energy, earth, holy or death. Cursed resonances (Hexweaver + an element gem): 8% more damage of that element against Hexed targets.
+- Wearing several wound resonances, or several volley resonances, adds their shares up to at most 30%, dealt as one extra hit in the element of the biggest share.
+- Druid: spirit beasts. Cast Beast Strike or Beast Cry without being in a beast form and a spirit beast strikes your attack target, up to 4 squares away, for 80% of the move. You stay a caster where you stand: no beast body, no spell lock. Beast Fury and Beast Instinct still need a form.
+- Spirit beasts pick the move by your target. Beast Strike sends the bear's Maul (the 3x3 around the target) at Frozen or Rooted monsters, the wolf's Rend (the target and the monsters next to it) at monsters you poisoned, and otherwise the beast you last used. While that move recovers, the other beast strikes. Beast Cry is the wolf's Pounce bite, without the leap.
+- Spirit beast moves keep their own cooldowns (Rend 2 s, Maul 4 s, Pounce 6 s, shared with the forms) and work with your talents as in a form: Maul Shatters Frozen monsters, Rend tears out your poison, and wounds, Pack Hunter and Ursine Bulwark all count. The spirit bear needs level 55.
+- Pits of Inferno: a body now lies by the river, just before the rusty lever. It holds a note that tells you why the lever will not move.
+
+### Changed
+
+- Raids: a defeated raid boss now counts for the whole party in the Bosstiary, also for members who already claimed their reward and came to help, as long as someone in the party still receives the reward. Members who leave the raid get nothing.
+- Raids: a defeated raid boss also counts for everyone in the raid on the Task Board, whoever dealt the damage and with or without shared experience.
+- Rarity Ascension Sigils succeed more often at every step, most of all on low rarities. Common to uncommon is now 90% (was 50%), uncommon to rare 75% (was 35%), rare to epic 50% (was 25%), epic to legendary 20% (was 10%) and legendary to mythic 10% (was 4%).
+- Being paralysed by a monster no longer stops you from acting while you walk. You are still slowed, but you can heal, cast, drink potions and cleanse in the middle of a step instead of having to stand still first. Being paralysed by another player, or by their summon, works as before.
+- Clearer gem texts: Thermal Shock (Ember + Frost) now says that it strengthens only the elemental damage your conversion gems add, not your total damage. Ember, Frost, Volt, Venom, Radiance and Umbra now say that they don't work on Crusader Smites, because those are holy and the gems only use physical damage. The effects themselves are unchanged.
+- Wheel of Destiny: 26 of the passives on the former spell slices are new. They now build on how each class plays instead of plain health, mana or speed. Your points stay where they are, the Wheel window shows the new texts, and resetting the Wheel is still free (!resetwheel). Numbers below are for one and two filled slices.
+- Knight Wheel passives: Vanguard (the first hit each monster lands on you deals 15/30% less damage), Settle the Score (a monster that hits you takes 2/4% more damage from you for 4 seconds), Die Hard (+6/12% healing received below 40% health) and Mercy Stroke (+6/12% basic attack damage against enemies below 30% health). Unshaken stays.
+- Paladin Wheel passives: Opening Shot (your first basic attack on each monster deals +20/40% damage), Disengage (+20/40 speed for 3 seconds after a monster next to you hits you) and Hunter's Focus (a kill restores 0.5/1% of maximum mana). Sidestep and Pilgrim's Ward stay.
+- Sorcerer Wheel passives: Spell Shield (after 5 seconds without being hit, the next hit deals 10/20% less damage), Kill Rush (+20/40 speed for 4 seconds after a kill) and Overflowing (+2/4% damage while above 80% mana). Vast Mind and Grave Bargain stay.
+- Druid Wheel passives: Briar Skin (a monster next to you that hits you takes earth damage, once a second), Rejuvenation (players you heal recover 0.3/0.6% of their maximum health a second for 4 seconds) and Ebb and Flow (after a healing spell your next damaging spell is 3/6% stronger, and the other way round). Wellspring and Shared Breath stay.
+- Monk Wheel passives: Steady Rhythm (basic attacks have a 5/10% chance to give 1 Harmony) and Centered (3/6% less damage taken at full Harmony). Inner Calm, Flowing Water and Balanced Body stay.
+- Reaver Wheel passives: Slaughter (each Carnage stack gives a further +0.5/1% damage), Shattered Ward (when your bone ward breaks or runs out, monsters next to you take 50/100% of what it absorbed) and Harvest Time (+5/10% basic attack damage for 4 seconds after a kill). Death Feeds and Dread Presence stay.
+- Nightblade Wheel passives: Twist the Knife (+5/10% basic attack damage from behind), Counterstrike (after you evade a hit, your next basic attack deals +15/30% damage) and Payoff (popping Marks restores 1/2% of maximum mana per Mark, at most 3 Marks a second). Slip Away stays, and Opportunist is now called Killer Instinct.
+- Chronomancer Wheel passives: Stolen Seconds (3/6% less damage taken while Quickened) and Gathered Hours (+0.5/1% damage for each monster holding your delayed time, up to 4). Long Memory, Slowed Wounds and Foresight stay.
+- Warlock Wheel passives: Closed Ranks (1/2% less damage taken for each minion within 2 squares, up to 4; with the Blood Oath for every 5 Bloodlust) and Carrion Call (recover 0.3/0.6% of maximum health a second while a corpse is within 3 squares). Dark Reservoir, Unhallowed and Forbidden Power stay.
+- Roshamuul: about 50% more monsters on the surface (Frazzlemaws, Guzzlemaws, Silencers, Choking Fears, Retching Horrors and Shock Heads), with the emptiest areas filled first. Three Retching Horrors that took from half an hour to four hours to come back now return at the normal pace.
+- Druid beast forms: claws now make monsters bleed. Every claw hit, Rend, Maul and the Primal Avatar's Swipe opens a wound that deals part of the hit again over 4 seconds (Wolf and Primal Avatar 25%, Bear 15%). A monster can carry up to 5 of your wounds at once (was 3, and only Rend caused them).
+- Druid talent Pack Hunter: Pounce now lands hard and also hits the monsters next to your prey for 20/35/50% of the bite.
+- Druid talent Ursine Bulwark: a Maul now breaks the ground. A second later an aftershock hits the same area for 30/50% of a Maul as earth damage.
+- Druid talent Feral Frenzy: your bleeds deal 15/30% more, and your bites are venomous. Pounce, the last bite of a Savage Flurry and Thrash poison what they hit for 20/35% of the hit over 6 seconds.
+- Druid capstone Primal Avatar: the great beast now carries every path. Each Swipe hit bleeds and adds 2 Chill, so the third Swipe freezes a monster. Stampede roots what it tramples for 1.5 seconds (bosses are slowed) and poisons it for 30% of the hit.
+- Druid beast forms: cold hits now cause frostbite. Every Primal Avatar Swipe hit, and a Winter Wolf's Rend (with the talent Permafrost), deals 20% of the hit again as ice damage over 4 seconds, up to 3 times at once. While a monster is frostbitten its Chill does not fade.
+- Druid Earth talents: with Snare, a monster you root now bleeds from the thorns for 4 seconds. With Wrath of the Grove, Overgrowth makes everything it reaches bleed, Rooted enemies take 15/22/30% more from your earth spells, poisons and bleeds (was 10/15/20%, earth spells and poisons only), and your bleeds tick twice as fast on them, like your poisons.
+- Druid talent tooltips: the rank lines of Frostbite, Shatter, Permafrost and Ursine Bulwark are shorter. What these talents do has not changed.
+- Paladin capstone Huntmaster: Arrow Volley now works with your Archery talents. Its waves use no ammunition (you still need arrows or bolts equipped) and gain Precision and Woodcraft like arrows. A wave that hits your Quarry ricochets at half strength if you have Ricochet, and adds a guaranteed critical hit to its Deadeye mark, up to 5, if you have Deadeye.
+- Paladin capstone Huntmaster: every basic attack takes 1 second off Arrow Volley's cooldown, and Long Shot no longer weakens your hits on a Quarry standing next to you.
+- Paladin capstone Oathbreaker: the second strike of a basic attack now counts as a corrupted spell. Broken Oath, Blood Price and the capstone's low-health bonus all raise it, and it Profanes what it hits.
+- Paladin capstone Oathbreaker: health you pay for spells is no longer simply lost. Your next second strike deals it as extra death damage and heals you for 80% of it (up to 30% of your maximum health, if you strike within 10 seconds). Health paid in the last 8 seconds also counts double as missing health for the low-health bonus and Blood Price, so draining yourself back up no longer switches them off.
+- Pits of Inferno, Bazir's seal now works as in Tibia. In the room at the top of the rope maze, pull the lever in the north: it vanishes and a second lever appears in the south. That one opens the teleporter to the Phantasm caves for five minutes. The teleporter is no longer open from the start, and the north lever no longer throws you back to the start of the maze.
+- Pits of Inferno: the stone in front of the ladder behind the burning corridor now returns 15 seconds after its lever is pulled, so run. Before, it returned as soon as the first player was up the ladder and shut out everyone behind them.
+- Pits of Inferno: the lava path at the entrance (pick on the stone) now lasts five minutes, then the lava and the stone return. Before, the first player of the day opened it for good.
+- Pits of Inferno, Bazir's seal: the second lever now appears under the dead orc in the south of the room, as in Tibia. Drag the body aside to reach the lever.
+- Pits of Inferno, Infernatil's throne: the lever in the hall is now hidden under a fire, so bring a Destroy Field rune. After the pull the lava stays cool for five minutes; then the lava, the lever and the fire return.
+
+### Fixed
+
+- Hemorrhage and the wound resonances now also work on the bleeds of the Druid's beast forms and thorns. Before, the gems skipped those wounds.
+- Spell Mastery: spells that only leave damage over time now earn experience from the kills their ticks help with: Curse, Ignite, Electrify, Envenom, Holy Flash, Inflict Wound, and the Warlock's Hex and Plague (with the Blood Oath too). Before, their damage did not count for the spell, so these spells never gained ranks from fighting.
+- Paladin Oathbreaker: the second strike of a basic attack and corrupted Smites now drain life, as the capstone says. Until now they did not.
+- Pits of Inferno: the fifteen levers start over 15 minutes after the last one was pulled. Before, a team that gave up halfway left the first levers dead for everyone after them until the server restarted.
+- Pits of Inferno: the book with the riddle for the order of the fifteen levers is no longer blank when you take it from the corpse.
+- Cyclopedia: the Items tab no longer lists or finds 184 items that do not exist in the game, such as the Stag set, the crypt weapons and a number of soul cores. They were pictures only, with no details to show.
+- Decrees: accepting a ruler's daily decree no longer changes the creatures of the weekly decree that ruler offers (and the other way round). A ruler's daily and weekly decree also no longer name the same creature.
+- Books from quest chests and corpses are no longer blank when their text was only written on the map, for example the cyclops' complaint and Hengis Wulfson's diary near the Plains of Havoc, and the list of names in the Dreamer's Challenge.
+- Wings sit on your character's shoulders again instead of at the waist. This goes for every outfit, on foot and on a mount.
+
+<!-- /vestara-client:1.12.0 -->
+
 <!-- vestara-client:1.11.0 -->
 <!-- source-archive-sha256:0ed1d8668e7718b2acd8dc6295164d04078277cf042e89bb2ab4eb682e73b5c9 -->
 <!-- source-content-sha256-v1:8717ff964da71f3543dbe7a059695204446a165c0a348f44df6a8b07b217dcbc -->
