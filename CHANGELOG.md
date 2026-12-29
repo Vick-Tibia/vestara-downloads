@@ -4,6 +4,63 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.13.0 -->
+<!-- source-archive-sha256:9ad0d71472f7ea94e176caf711a5fc14ced06b6b85021652d536f5dd65b36603 -->
+<!-- source-content-sha256-v1:9106938a742d95d4bdde10c41d2a3a69ff4f8701a082df84456690d93b02b42f -->
+## 1.13.0 — 2026-12-29
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.13.0)
+
+### Added
+
+- Frozen Starlight, the Pits of Inferno reward, is now a 4-star trinket for level 100 and up, and the quest chest gives a Mythic one. It protects against ice, regenerates mana and has an active effect. Starlit Ward: use it on yourself from the trinket slot to take 15% less damage for 8 seconds (2 minute cooldown).
+- Already have a Frozen Starlight? It gets its rarity and affixes automatically. If you took the Pits of Inferno reward, one of yours becomes Mythic. Any other copy gets a random rarity, Uncommon or better.
+- Gem Shrine: choosing a gem now shows which gems it resonates with and what each pair does, including the new Frost, Volt, Venom, Radiance and Umbra pairs with Hemorrhage, Ricochet Lens and Hexweaver. A pair is gold when you also have the other gem. All other pairs are listed below.
+- Spell list: Rend, Maul and Pounce now also explain the spirit beasts, which strike when you cast Beast Strike or Beast Cry outside a beast form.
+- Gem nodes: with a pick you can now mine small amethysts (Mining 20), topazes (25), emeralds (30), sapphires (35), rubies (45) and diamonds (60). They are mostly underground, with the most in the Kazordoon mines.
+- Rich copper and rich iron veins: they hold 3 more strikes than a normal vein. Look for them around the main cities, most of all near Kazordoon.
+- Five new things to mine, in 80 new veins: tin (Mining 5) and coal (10) around the cities and near Kazordoon, platinum (50) in mines, tombs and on the ice islands, mithril (70) near dragons, demons and sea serpents, and adamant (90) in the most dangerous places.
+- Five new ingots at the forge: bronze (Crafting 5), steel (18), platinum (50), mithril (70) and adamant (90). These ingots, and every new ore except coal, also come in high quality.
+- Mithril pick (Crafting 75, at a forge, made from a master's pick): as forgiving as the master's pick, a fresh vein holds one more strike for you, and it is the only pick that cuts adamant. It cuts deep ore too.
+- New recipes for the new metals: faint essence from bronze (Crafting 12), the tier 2 station upgrade kit from steel (35), prism shards from platinum and small gems (60), three radiant essences from mithril (72) and moonsilver essence from adamant (95). The old recipes still work.
+
+### Changed
+
+- Cyclopedia: ores, small gems, ingots and smithed tools now say how you get them, such as "mined from tin ore veins (Mining 5)".
+- Soft boots went from 1 to 4 stars, so their affixes roll much higher. Pairs you already own are upgraded too and keep the quality of their rolls. Worn-out pairs follow when Aldo repairs them.
+- Soft boots regenerate far more: 20 mana and 10 health per second while worn, up from 2 mana and 0.5 health.
+- Frozen Starlight no longer shatters when you use it to wake Yakchal.
+- Druid Wheel passives Rejuvenation and Ebb and Flow now react to healing spells and healing runes only. Drinking a potion no longer starts Rejuvenation or readies the stronger damaging spell.
+- Druid capstone Primal Avatar: Stampede no longer also Weakens the monsters it roots. Weakening a Rooted monster stays what Pounce does to a monster that was Rooted before the leap.
+- Paladin capstone Huntmaster: basic attacks take 1 second off the Arrow Volley cooldown with a bow or crossbow only. With other weapons, which cast the plain Ethereal Barrage, the cooldown is no longer shortened.
+- Pits of Inferno, Infernatil's throne: the lever can no longer be pulled through the fire that burns on it. Remove the fire first (Destroy Field rune).
+- Ore veins have a new look: each ore has its own rock, and a vein you have worked out shows as a depleted rock until it is rich again for you.
+- Heal bot: potions in closed backpacks are now used too, so your potion bag no longer has to be open. The setting is now called "Only use items you carry".
+- Heal bot: the window now says that the top entry goes first. Put health potions above mana potions, or a mana potion can be drunk when you needed health.
+- Guild levels now need much less Renown, so small guilds can fill in their Guild Charter too. Level 5 takes 2,400 Renown instead of 6,400, level 10 takes 12,150 instead of 32,400, level 20 takes 54,150 instead of 144,400 and level 30 takes 126,150 instead of 336,400.
+- Your guild keeps all the Renown it has and moves up to its new level right away. Every extra level is another charter point to spend.
+
+### Fixed
+
+- Troll cave near Kazordoon: an iron vein no longer blocks the tunnel behind the door, so you can reach the rest of the cave again. The vein is now inside the cave.
+- Talents window: long talent texts are no longer cut off. The panel on the right now shows the whole description and every rank line, and scrolls when needed, so the recent changes to Paladin and Druid talents such as Huntmaster, Oathbreaker, Feral Frenzy and Primal Avatar can be read in full.
+- Spell list: long spell descriptions are no longer cut off on the right; they scroll.
+- Druid capstone Primal Avatar: its description now also mentions the frostbite its Swipe leaves.
+- Pits of Inferno, Bazir's maze: the goblins that pose as demons are called "Demon" again, as in Tibia. They still fight like goblins, and killing one does not count as a demon for achievements or Academy tasks.
+- Spell Mastery: Holy Flash, Inflict Wound, Envenom and the other spells that only leave damage over time no longer also earn experience from other hits of the same element on that monster, such as Smites, the Oathbreaker's second strike and the aftershock of a Maul. Only damage over time counts for them.
+- Wheel of Destiny: on a long hunt, Vanguard, Opening Shot and Settle the Score no longer forget the monsters you are fighting right now. Before, after about 400 monsters, a monster already in the fight counted as new once more and a running Settle the Score ended early.
+- Reaver Wheel passive Shattered Ward: casting Bone Ward again just as the old ward ran out no longer swallows the old ward's burst.
+- Pits of Inferno: when the lava at the entrance returns after five minutes, anyone still standing on the path is moved to the nearest solid ground instead of being left in the lava.
+- Pits of Inferno: the floor switch behind the ladder, after the lever that removes the stone, no longer pushes everyone back with "The tile seems to be protected against unwanted intruders". The way on is open again.
+- Soft boots keep their rarity and affixes when Aldo repairs them. Before, he handed back a new, plain pair and the roll was lost. If you carry several worn pairs, he repairs the one with the highest rarity first. A pair he repairs while it is on your feet works again at once.
+- Heal bot: hiding the spell cooldown bar no longer stops healing. Before, the bot kept trying a spell that was still on cooldown and never reached the heals below it.
+- Heal bot: potions react faster. A small hit that needed no potion no longer delays the potion for the next, bigger hit by up to half a second.
+- Heal bot: switching profile, changing an entry or receiving potions now works at once, without waiting for your health or mana to change.
+
+<!-- /vestara-client:1.13.0 -->
+
 <!-- vestara-client:1.12.0 -->
 <!-- source-archive-sha256:0ee2b8527ff14e971e2abf1cfbb42698375752e9c052ced417f4ef157100442f -->
 <!-- source-content-sha256-v1:c9bf4cf310126129b04b6c73ad40fbb5ce5c775654bd4b1c1e7a014cbd4fe561 -->
