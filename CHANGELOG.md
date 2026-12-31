@@ -4,6 +4,71 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.14.0 -->
+<!-- source-archive-sha256:02f67b0c06a53cf6ebdd6bbd98e78e546c4cfbb0aeae685305d16469433ec222 -->
+<!-- source-content-sha256-v1:57ab6b4692c0fff03c8858688c2b27457ecce515f5605551b158ec2b15b20643 -->
+## 1.14.0 — 2026-12-31
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.14.0)
+
+### Added
+
+- New stone: the Chaos Stone. Use it on a piece of equipment to reforge the whole item. It rolls a new rarity, anything from common to mythic whatever the item was before, then a completely new set of affixes for that rarity and new sockets: how many it has and their colours. Gems in the item go back to your backpack. Stars, the forge tier and forged upgrades stay. The window shows all the odds before you confirm, and it costs gold like the other stones.
+- Chaos Stones come from the weekly raids only: a 5% chance per win in Ghazbaran's Proving Ground, 7% in Ferumbras, 10% in The Knights of the Fallen Table and 14% in The False Ascension. The raid window lists them. Monsters don't drop them and salvaging never finds one.
+- Store: sparring weapons for the training machines, 100 coins each under Consumables \> Exercise Weapons: a sparring sword, axe, club, pair of fists, wand and rod. They never wear out, so one is all you need. On a training machine you strike at the highest attack speed, every 1.2 seconds instead of every 2. They only work on training machines, are bound to your character and are one-handed, so you can hold a shield and train shielding too.
+- Sparring wand and sparring rod: every hit on a training machine trains your magic level, as if you had spent 86 mana. You don't have to cast anything.
+- Training arrow, bolt and spear: you now shoot at the highest attack speed on a training machine too, every 1.2 seconds instead of every 2. This also goes for the ones you already own.
+- Gem shrine, Exaltation Forge, anvils and the depot's gem bank: a search box above the list. For gems, type part of the name, the colour, a grade or a word from what the gem does (a spell or a vocation, for example). At the forge and anvils, type part of an item's name, its rarity, its kind (swords, armors) or what its row says, such as "5 stars" or "forged". The list shows only what matches, and several words narrow it down further.
+- Market: My Listings, Listing History and the Auction House each have a search box. Type part of an item's name to see only those rows; several words narrow it down. In the history you can also type a status such as "expired", and in the Auction House a rarity or a seller's name. The Auction House search filters the auctions the list already shows.
+
+### Changed
+
+- Supply Stash and Market: the search box now takes several words in any order ("potion health" finds health potions). In the Supply Stash it also finds items by their category, such as "potions" or "armors".
+- Training weapons: trainers and shops now sell them for gold or silver tokens once you are a Friend of their land. Before, you had to be a Champion.
+- Weekly raids can now drop more than one piece of gear: you always get one, with a chance at a second, third and even a fourth. In The False Ascension this counts for moonsilver bags. The raid window shows the chances.
+- Paladin: the Ricochet talent now says that its bounces don't trigger life or mana leech. Only the first enemy your shot hits does. This is how it already worked; nothing about its strength changed.
+- The frozen starlight can no longer be sold to NPCs, so selling all your loot at once never takes this trinket with it.
+- Spell Mastery: every choice is now described in a full sentence. Shorthand such as "As today, +8% damage" or "Round2 twice 0.8 s apart" is gone, effects say what they do with their numbers, and Haste shows how many seconds it takes off that spell's cooldown.
+- Warlock, Spell Mastery: Shared Drain (Drain Life) and Shared Blood (Blood Siphon) used to heal your minions, which nothing can hurt. They now make your minions deal more damage for 4 seconds after the cast: 3% for Shared Drain, 5% for Shared Blood.
+- Warlock, Spell Mastery: Ossuary (Bone Wave) and Grave Claim (Death Grasp) used to give risen minions more health, which did nothing. Ossuary now makes Bone Wave deal 5% more damage for each minion you have, up to 20%. Grave Claim now makes all your minions deal 15% more damage for 6 seconds after a kill with Death Grasp, including the minion that rises from it.
+- Warlock, Spell Mastery: with the Blood Oath, Ossuary and Grave Claim now work too. Each kill with the spell heals you, for 2% of your maximum health with Ossuary and 5% with Grave Claim, and the Spell Mastery window shows that text when you have the Blood Oath.
+- Warlock, Spell Mastery: more choices about minions now work with the Blood Oath. Legion (Bone Wave, Corpse Explosion, Plague, Death Grasp, Grave Tide) makes your own blood spells and bleeds deal half as much more for the same time. Mass Grave gives Grave Tide 20% more damage while your Bloodlust is half full or more. Offering gives 1 Bloodlust. Whipcrack makes your next blood spell cost half its health.
+- Warlock, Spell Mastery, with the Blood Oath: Shared Drain and Shared Blood also heal the closest wounded party member in sight for a quarter of what the spell healed you. Second Coming makes Hemorrhage hit the same enemies again after 1 second with a bleed a quarter as strong. The Spell Mastery window shows these texts when you have the Blood Oath.
+- Warlock, Spell Mastery: Pact of Flesh now works with the Blood Oath too. Transfusion gives half as much health again, spread over the next 6 seconds.
+- Warlock, Spell Mastery: Pact of Flesh (Blood Pact) now simply halves the health the pact costs while you have at least one minion. It no longer takes health from your minions, which also made Detonate weaker.
+- Spellbook: clearer and corrected descriptions for about 40 spells and runes, among them Soul Harvest (it no longer spends Carnage), Tick, Chained Penance (up to 5 enemies), Spiritual Outburst (up to 8), Virtue of Justice, Divine Grenade, Shield Bash and the Vestara runes.
+- Spellbook: every Warlock spell now says what its Blood Oath version is called and what it does.
+- Talents: several descriptions said an effect was for your party when it protects or heals you too, also without a party. Corrected for Aegis of Light, Oath of Light and Sanctified Ground (Paladin), Spirit of Water (Monk), Heart of the Grove and Primal Avatar (Druid). This is how they already worked.
+- Talents: about 50 more descriptions now match what the talent does and state limits they left out, such as Blood Frenzy's health drain, Shield Bounce's mana cost, Deadeye's 6 seconds, the pause between slows of Hamstring and Thunderclap, and Mana Barrier keeping your last quarter of mana. Only the texts changed, not the talents.
+- Talents: every spell art of the Paladin, Sorcerer and Druid now makes its spell cost 15% less mana, as the other vocations' spell arts already did. Split Arrow makes the Sharpshooter stance 15% cheaper.
+- Talents: spell arts now say that their spell costs 15% less mana (health instead of mana for a Warlock with the Blood Oath). The Knight's Shield Bounce is the one exception: it costs more, and says how much.
+- Spell Mastery: Haste now scales with the spell. It takes 20% off the cooldown in steps of 2 seconds, and at least 2 seconds: still 2 seconds off a 4 to 10 second spell, but 4 off a 20 second spell (was 2), 6 off a 30 second spell (was 4) and 12 off a one minute spell (was 6). The option shows the exact number for each spell.
+- Druid beast forms: your rod's weapon mastery perks for ice and earth now count for claws and beast moves. Its ice or earth magic level perk (the higher of the two) adds to beast damage, and its ice and earth critical chance and critical damage perks count for every beast hit.
+- Druid beast forms: your rod's spell perks also work on the beast moves. Perks on the strike spells count for Beast Strike, perks on Terra Wave, Strong Ice Wave and Heal Friend for Beast Cry, and perks on Eternal Winter, Wrath of Nature, Terra Burst and the Ultimate Strikes for Beast Fury. They keep working on their own spell too, and the weapon mastery window names the beast move in each perk's tooltip.
+- Druid beast forms: a rod's cooldown perk also shortens the beast move it counts for, by the same share of the move's cooldown, in steps of 2 seconds and never below 2 seconds. Cobra Rod's perk makes Maul and Lash ready after 2 seconds instead of 4; the upgraded Inferniarch Rods' perk takes 2 seconds off Savage Flurry and Thrash and 6 off Sheltering Canopy.
+- Monk: casting Mystic Repulse, Forceful Uppercut or Focus Harmony before you have learned it now tells you which shrine of the Three-Fold Path teaches it, where that shrine is and the level it asks for. Before, it only said "You need to learn this spell first."
+- Druid beast forms: your rod's healing perks count for the Grove Guardian's Pollen Burst. Its healing magic level perk raises the heal, and perks on Light Healing work on it as perks on Heal Friend already did. Heals that are a share of your maximum health (Thrash, Ironhide, Deep Roots) are unchanged.
+- Wheel of Destiny: casting a spell that a Revelation Perk unlocks before you have it, such as an Avatar spell, Executioner's Throw, Divine Grenade, Ice Burst or Death Toll, now tells you which Revelation Perk in the Wheel of Destiny unlocks it, for example Twin Bursts for Ice Burst and Terra Burst. This goes for every vocation. Before, it said "You need to learn this spell first" or "You cannot cast this spell".
+
+### Fixed
+
+- Training arrow, bolt and spear: every shot that lands on a training machine now trains your distance fighting. Before, the shots of a low-level character were all stopped by the machine's armour, and the training ended after a short while.
+- Druid and Paladin: Thornfield's brambles and Sanctified Ground now deal their last tick. Brambles hurt 5 times in their 5 seconds (it was 4), and Sanctified Ground burns and heals 4 times in its 4 seconds (it was usually 3). Gems that make them last longer add a tick for every extra second.
+- Paladin: Holy Flash now counts as a Paladin spell for your talents. A cast that lands Brands (Radiance) and Profanes its target, and every tick gets Zealotry, Blood Price and Oathbreaker's low-health bonus and heals you through Spite. This goes for the corrupted curse too. Until now it got none of them.
+- Chronomancer: with Epoch, Delayed Time that pays out by itself and kills its monster now leaps to the nearest other monster, as its description says. Before, only payouts the monster survived and collapses leapt.
+- Talents window: long talent names such as Command the Dead no longer run past the edge of the panel.
+- Zargothrax: the crypt doors behind the Twice Risen now open for everyone who beat him. If you already did, log in and they let you through.
+- Zargothrax: the locked door to the crypt is no longer backwards. You need Oscar's key to get in from the stairs, and you can always slip out from the inside.
+- The Dream Courts: the dream talisman now charges the ward stones on Okolnir and in Feyrist, and tells you when you already charged a stone.
+- The wooden grinder works again: grind green crystal splinters into crystal dust and small enchanted sapphires into sapphire dust.
+- The bloodstained crystal gives you a vial of medusa blood whenever you carry none, so you can always make Medusa's Ointment for the Dream Labyrinth.
+- Using an item on an object that stands on a snow or grass edge now reaches the object instead of the edge under it.
+- Spell Mastery: the Close Quarters shape of Plague (Warlock), Dagger Storm (Nightblade) and Dilation Field (Chronomancer) can now be cast without a target, as it lands around you. Before, the spell still refused to cast until you targeted an enemy.
+
+<!-- /vestara-client:1.14.0 -->
+
 <!-- vestara-client:1.13.0 -->
 <!-- source-archive-sha256:9ad0d71472f7ea94e176caf711a5fc14ced06b6b85021652d536f5dd65b36603 -->
 <!-- source-content-sha256-v1:9106938a742d95d4bdde10c41d2a3a69ff4f8701a082df84456690d93b02b42f -->
