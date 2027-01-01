@@ -4,6 +4,81 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.16.0 -->
+<!-- source-archive-sha256:df71905c682b1ae278350c13c419f7677e3b1bda8c52e4736d4a87d21ee5485e -->
+<!-- source-content-sha256-v1:ca473341390ed41adc2994931db12556c5073c57d2b99c321a43eefd6dbd102b -->
+## 1.16.0 — 2027-01-01
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.16.0)
+
+### Added
+
+- The Weapon Proficiency window now shows each weapon's ultimate spell: weapons that have one show it under the last perk, with its name. Hover over it for the spell words, what it does and how much experience you still need. It lights up once the weapon is fully mastered.
+- The website has a guide to Solo Self Found and Hardcore: what each mode allows, what you can pick up, who you can hunt with and what happens when you die.
+- Website highscores: Solo Self Found and Hardcore characters now have their own highscores, for every category and vocation. In all lists an SSF or HC SSF badge shows next to their name. A Hardcore character that dies leaves the Hardcore list.
+- 28 new gems, each in five grades. They drop from monsters like the other gems, and you find them in the Gem Shrine, the gem bank of your depot, the sockets and the Cyclopedia. There are 21 new resonances between them and gems you already know.
+- Six Surge gems for Sorcerers: Stormcrest raises how much Surge you can build, Surgebreaker makes a spell at full Surge hit much harder, Kindling Shard can build two Surge at once, Lingering Charge makes Surge fade later and slower, Undertow gives mana at full Surge, and Surging Aegis protects you for every Surge you have.
+- Trigger gems, a new kind: a chance to do something of their own. When you hit a monster, Thunderclap, Meteor Shard, Frostbite Shard, Venom Gland, Sunlance, Wraithcall and Phantom Blade strike it in their own way. When a monster hits you, Reprisal Nova, Hardening Amber, Mending Moss and Static Mantle answer. Mana Geyser gives mana when an attack spell hits.
+- Trigger gems get one roll per attack, spell or rune, or per hit you take, and only one goes off at a time. Echoes, damage over time and summons never set them off. Their descriptions say so, and the Gem Tracker shows when each of them, and Surgebreaker, is ready again.
+- Three gems make your trigger gems better: with Lodestone they go off more often, with Tuning Fork they are ready again sooner, and with Magnifier their damage, healing and mana are higher.
+- Seven gems reward how you play: Grindstone (staying on one monster), Windrunner (moving), Point Blank (close by), Far Sight (far away), Kaleidoscope (many damage types), Deep Well (high mana) and Metronome (switching spells).
+- Town criers now shout the recent deeds of players, such as "HEAR YE, HEAR YE! BOB WAS THE FIRST TO REACH LEVEL 500!" World firsts can be heard from further away.
+- Townsfolk gossip about players. Stand around in a town and someone may mention who slew a boss, cleared a raid, finished a quest, reached a high level or found a rare item in the past week. World firsts are talked about for a month.
+- Bestiary Tracker: click a creature's bar to switch it to XP rewards. The purple bar shows the kills to your next XP reward and how much XP it gives; hover over it for every reward and your XP bonus. Click again for the green Bestiary progress. Your choice is remembered per creature and character.
+
+### Changed
+
+- Bestiary: the XP Rewards bar on a creature's page is easier to read. It is purple now, like in the Bestiary Tracker, with one part for each reward instead of the small leaves. Hover over it for every reward and which ones also raise your XP bonus.
+- Wyrdin's weekly spell task: you now choose what to hunt. A window opens with five creatures for your level, with the kills and the reward of each. Every choice pays the same. Tasks you already have stay as they are.
+- Wyrdin's weekly spell task has two more creatures to hunt at every level, such as Mummies, Lizard High Guards, Serpent Spawns, Grimeleeches and Vexclaws.
+- Decrees from the rulers of the cities: you now choose your daily and your weekly decree from five options in a window, instead of getting one creature picked for you. Swapping an old decree lets you choose as well.
+- Weapon mastery is faster: weapons of level 400 and up now earn mastery experience four times as fast, so their ultimates are much quicker to unlock. Lower-level weapons speed up too, less so the lower their level: about twice as fast at level 300 and half again as fast at level 200. Weapons without a level requirement keep their speed. Progress you already made stays.
+- Issavi: Sphinxes and Feral Sphinxes are much tougher, with 50% more health and 20% more damage. They give 50% more experience and loot to match.
+- The other monsters around Issavi have about 45% more health and deal about 15% more damage: Lamassu, Crypt Wardens, Manticores, Gryphons, Ogre Rowdies, Ruffians and Sages, Young and Adult Goannas, Black Sphinx Acolytes, Burning Gladiators and Priestesses of the Wild Sun. Their experience and loot rise along with their health.
+- The crypts and catacombs of Kilmaresh, under Issavi, hold about 50% more monsters.
+- Falcon Bastion holds about 50% more Falcon Knights and Falcon Paladins on every floor, and three times as many in the big cellar hall with the entrance to Grand Master Oberon.
+- Albion's monsters are far more dangerous. They hit harder and each has two to four new spells: Bog Lantern Hags, Thornwardens, Dusk Manticores, Storm Wraiths, Emberbone and Frostbone Wyverns, Obsidian Drakes, Gravecallers, Cinder Behemoths, both Moonspawn and all the Radiant knights and clergy. The moonsilver monsters and the angels stay as they were.
+- Those same Albion monsters also have 50% more health, and give 50% more experience and loot to match. The Radiants, Obsidian Drakes, Storm Wraiths and both Moonspawn have a better loot table on top of that: more coins, and new drops such as gems, potions and elemental armor.
+- The Undead Annihilator Demon in Roshamuul Prison now has loot worth the trip. It used to drop next to nothing.
+- Watch out in Albion: Thornwardens and Bog Lantern Hags can root you to the spot, Gravecallers can make you flee in fear, and many monsters there now cast spells that jump from one player to the next.
+- Soul War: every monster in the hunting grounds has 45% more health and deals 15% more damage. Their experience and loot rise along with their health, except for the Bag You Desire: its chance per kill stays the same.
+- Rotten Blood: every monster in the hunting grounds has 45% more health and deals 15% more damage. Their experience and loot rise along with their health.
+- Many hunts between level 450 and 850 died too fast to good gear, so their monsters are tougher. Where they have more health, they also give more experience and loot.
+- Nimmersatt's Breeding Ground: Mega Dragons, Wardragons and Dragolisks have 75% more health and deal 80% more damage.
+- Roshamuul: Frazzlemaws, Guzzlemaws, Silencers, Choking Fears and Retching Horrors have about 60% more health and deal about 30% more damage. Demon Outcasts have 30% more health and deal 40% more damage.
+- Were-Beast Jungle east of Port Hope: Werepanthers, Werecrocodiles and Weretigers, and their stronger kin, have about 65 to 70% more health.
+- Marapur: Two-Headed Turtles and Foam Stalkers have 55% more health and deal 15% more damage. Naga Warriors, Naga Archers and Makaras have about 50% more health and deal about 10% more damage.
+- Courts of Summer and Winter: the Crazed elves, Insane Sirens and Arachnophobicas have 40% more health and deal 25% more damage.
+- Cobra Assassins, Scouts and Viziers have 20% more health and deal 10% more damage, and so do both Carnisylvans in the Forest of Life. Bashmus and the elite skeletons north of Drefia have 15% more health.
+- Secret Library: the monsters of the energy section deal 20% more damage and those of the ice section 15% more.
+- The bosses that drop the Bag You Desire (all of Goshnar's forms) and the Bag You Covet (Murcion, Chagorz, Ichgahal, Vemiath and Bakragore) have 45% more health and deal 15% more damage. Their rewards stay the same.
+- Creating a character on the website now explains the mode you choose: Normal, Solo Self Found or Hardcore.
+- The Spell Mastery guide on the website no longer says that some choices are not active yet. Every choice works.
+- Fully elemental swords, axes and clubs, such as the Soulshredder, now say "weapon damage" instead of "physical damage" on their Berserker or Bloodletter line. Their strength is the same: the bonus always raised the whole hit, its elemental damage included.
+
+### Fixed
+
+- Courts of Summer and Winter: the portals into the Dream Labyrinth below are now open for everyone. Before, you first had to charge eight ward stones. The seven Dream Doors inside still need their keys.
+- The Seven Keys of the Dream Labyrinth: the first key you found was sometimes not counted, so the last door could never open. New key hunts now count every key.
+- The task window of an NPC could show a stray scroll bar running out of the window. It now only shows one when the list is too long to fit.
+- Cyclopedia: items that cannot be sold on the Market now have a page too, such as the Chaos Stone, the forge gems and sigils, the Twinning Stone, the Moonsilver Bag and pet toys. New items like these show up by themselves from now on.
+- Gem Shrine, forge and house anvil: the window did not open for players who owned several hundred different gems. It does now.
+- Weapon oils now work on elemental weapons. Whetting, ember, rime and venom oil did nothing on a fully elemental weapon such as the Soulshredder. Whetting oil now raises the whole hit of any melee or ranged weapon, and the other three add their damage to the weapon's own element. Bonuses to elemental damage on your gear count for the damage these three oils add.
+- Bonuses to fire, ice, energy, earth, death or holy damage on your gear now also raise the elemental damage of your weapon hits. Before, they did nothing for a sword, axe or club with an element. They count for the damage of elemental gems too (Ember, Frost, Volt, Venom, Radiance and Umbra).
+- Chubbymaws walked sideways: they showed the wrong side in every direction. They now face the way they walk.
+- Soul War: Goshnar's taints now really raise your chance of a Bag You Desire, by 10% for every taint and 50% with all five. Before, the bonus was never applied.
+- Soul War: Goshnar's taints now work everywhere in the Rotten Wasteland. Their penalties were missing in almost all of it.
+- Soul War: monsters only teleport to players who carry Goshnar's first taint. Before, they did it to everyone.
+- Soul War: the Apparitions and Hazardous Phantoms can now heal themselves instead of dying when you carry Goshnar's fourth taint, like every other monster there, and Monk's Apparitions give the extra experience for taints too.
+- Soul War: when you gain one of Goshnar's taints, the message now says what it does.
+- Goshnar's Megalomania now has the 20% more health and 10% more damage that the last update announced for level 500+ bosses. It was left out by mistake. This comes on top of the new Soul War increase.
+- Website: if a character name was refused, the form went back to Normal mode. It now remembers that you chose Solo Self Found or Hardcore.
+- Kilmaresh: removed a loose piece of rope bridge floating over the water west of Issavi. It led nowhere. The real bridge beside it is unchanged.
+
+<!-- /vestara-client:1.16.0 -->
+
 <!-- vestara-client:1.15.0 -->
 <!-- source-archive-sha256:b881ccd86c19040090d746a513a11da227bdd481a3df42819ca44b7387d2a912 -->
 <!-- source-content-sha256-v1:10f8eb803408384b99eba2161d858221641e9b675a971cb856b3fbe3f51930b6 -->
