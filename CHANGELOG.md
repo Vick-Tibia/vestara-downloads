@@ -4,6 +4,52 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.15.0 -->
+<!-- source-archive-sha256:b881ccd86c19040090d746a513a11da227bdd481a3df42819ca44b7387d2a912 -->
+<!-- source-content-sha256-v1:10f8eb803408384b99eba2161d858221641e9b675a971cb856b3fbe3f51930b6 -->
+## 1.15.0 — 2027-01-01
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.15.0)
+
+### Added
+
+- Sorcerers have a new mechanic, Surge: every damage spell or rune that hits a monster adds one Surge, up to 10, and each Surge makes your spells and runes deal 3% more damage to monsters (30% at 10). Hits you take cost nothing: Surge only fades when you stop casting, one every second after 6 seconds without a damage spell. An icon on your character shows the count.
+- Surge also strengthens two Sorcerer talents that used to miss it: the strikes of Eye of the Storm and the spirit explosions of Restless Dead now deal 3% more per Surge, like your spells (more with Sorcerer gear). Chain Lightning and Overload already followed Surge.
+- Sorcerer gear sets now strengthen Surge. With 2 pieces, each Surge gives more: 10% more with Dawnfire Vestments, Eldritch Sorcerer, Iks Ritualist and Norcferatu Bloodscribe, 15% with Arcanomancer Reservoir and Soul Reaper, 20% with Sanguine Bloodmage and 25% with Moonsilver Eclipse (a full Surge is then +37.5% spell damage instead of +30%).
+- Sorcerer gear now has a second line that strengthens Surge: every Sorcerer-only piece and every wand a Sorcerer can wield, from +1% on the first wands to +6% on moonsilver pieces. The lines of everything you wear add up with your set's, to at most 50% (a full Surge is then +45% spell damage). Other vocations that wield a wand get nothing from the line.
+
+### Changed
+
+- Monsters made for level 500 and above are tougher, to keep up with how strong characters have become: they have 20% more health, and give 20% more experience and loot to match the longer fight. This includes Vestara's own high-level monsters, such as the moonsilver, angel and radiant creatures of Albion.
+- The same monsters also hit harder with their attacks and spells: 5% more damage for monsters around level 500, rising to 10% for monsters of level 1000 and above.
+- Bosses made for level 500 and above have 20% more health and deal 5 to 10% more damage as well; their rewards stay the same. This counts for The Knights of the Fallen Table, The False Ascension, The Silver General, Morshabaal, Arbaziloth, Timira and the bosses of the Dream Courts, Feaster of Souls, the Secret Library, Primal Ordeal, Soul War and Rotten Blood.
+- Ferumbras (raid) puts far more pressure on whoever holds him, also when every marked attack is dodged: his staff hits about two thirds harder, his energy strikes twice as hard, and his bolts deal more damage and come faster. Bring a healer or a very well geared knight.
+- Ferumbras now and then turns his attention to someone who is not holding him: after a warning, three bolts in a row that can't be dodged and take almost half of their health. He never picks someone who is already badly hurt.
+- Zargothrax the Thrice Risen hits harder: his melee, death beam, ground shake, life drain and fire wave all deal half again as much damage. His marked attacks (the red squares) hit as hard as before but come faster.
+- Dodging alone no longer beats Zargothrax the Thrice Risen: he drains everyone in the room for the whole fight (2% of maximum health every 4 seconds, 3% once he is at half health, 4% in his last fifth), and he uses his beam, ground shake, life drain and fire wave more often.
+- Sorcerer spells from the early levels hit harder: Fire Wave, Energy Beam and Great Fire Wave deal 40% more damage, Energy Wave and Great Energy Beam 30%, Lightning 25%, Rage of the Skies and Hell's Core 20%, Strong Flame Strike and Strong Energy Strike 15%.
+- Swords, axes and clubs that were mostly elemental now deal all of their damage as their element: the small physical attack moved into the elemental attack (8 attack + 56 energy became 64 energy), with the same total. This changes 158 weapons, from the gnome sword and falcon weapons up to the sanguine, inferniarch and level 1000 weapons. Their hits no longer lose anything to armour, and deal nothing to a monster immune to the element. Mostly physical weapons, like the fire sword, are unchanged.
+- Two-handed melee weapons now roll clearly stronger bonuses than one-handed ones, which they were always meant to: Weapon Attack lines are 50% higher than before, critical damage lines 60% higher and critical chance lines 35% higher. This counts for two-handed swords, axes and clubs and all Monk fist weapons.
+- One-handed axes and clubs, and one-handed swords that Nightblades can't use, roll weaker weapon bonuses: Weapon Attack, critical damage and critical chance lines are 20% lower than before. They used to roll the same values as two-handed weapons by mistake. Every one-handed sword or dagger a Nightblade can use keeps its values, also for Knights.
+- Bows and crossbows roll stronger bonuses too: Weapon Attack, critical damage and critical chance lines are 30% higher than before. The raise is smaller than for two-handed melee weapons because ammunition already adds a lot of damage.
+- The inferniarch greataxe and warhammer (and their rending, draining and siphoning versions), the gilded eldritch warmace, the enchanted staff and the arcane staff are now really two-handed. They roll the stronger two-handed bonuses and Reavers can fight with them, but you can't hold a shield with them any more. If you wear a shield with one, it moves to your backpack (or your inbox) when you log in.
+- Weapons you already own change with these new values, up or down, and keep their roll quality, so a perfect line is still perfect.
+
+### Fixed
+
+- Weakened undead demons and Zargothrax the Twice Risen walked sideways: heading east they showed their back, heading north their side. They now face the way they walk.
+- Some holes in the floor could not be walked onto, so you never fell through. You now fall to the floor below when you step into them.
+- An elemental damage imbuement on a weapon that already deals elemental damage replaced the weapon's own element with a small share of its physical attack, so the hit lost most of its damage. The weapon now keeps its own element; the imbuement does nothing on such a weapon.
+- Shield Bounce with a spectral shield and Groundshaker's Seismic Wave counted only a weapon's physical attack, so they were weak with elemental weapons. They now count the elemental attack too.
+- Expose Weakness gave nothing to hits from elemental weapons. The elemental part of those hits now gets its 8% bonus.
+- Fully elemental weapons, such as the Amber weapons, no longer show a block spark on the monster with every hit, roll the same lowest hit as other weapons, and show 100% converted damage in the character window.
+- Ember, Frost, Volt, Venom, Radiance and Umbra gems did nothing on hits from elemental weapons. Their share (10% for a radiant gem) now counts the whole hit and is added to the weapon's own element, so elemental weapons gain as much from these gems as physical ones, including weapons that deal all of their damage as their element. The gems' descriptions now say this.
+- The same gems did nothing on Monk attack spells cast with a weapon that has an energy or earth Elemental Bond. Those spells now gain the gems' full share too, in the bond's element.
+
+<!-- /vestara-client:1.15.0 -->
+
 <!-- vestara-client:1.14.0 -->
 <!-- source-archive-sha256:02f67b0c06a53cf6ebdd6bbd98e78e546c4cfbb0aeae685305d16469433ec222 -->
 <!-- source-content-sha256-v1:57ab6b4692c0fff03c8858688c2b27457ecce515f5605551b158ec2b15b20643 -->
