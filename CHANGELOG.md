@@ -4,6 +4,41 @@ Published player-client updates, newest version first. Dates are the UTC release
 
 <!-- vestara-client-history:v1; maintained by the publisher -->
 
+<!-- vestara-client:1.17.0 -->
+<!-- source-archive-sha256:73f35f8e9568f7fe9cef7ed985f927c077a364f984394af9d419d49277753b0f -->
+<!-- source-content-sha256-v1:9629d326d9af7e2cee133678c3fd8e79aceccc3645b340bcdd5a3971b9171927 -->
+## 1.17.0 — 2027-01-02
+
+Client update
+
+[Release and downloads](https://github.com/Vick-Tibia/vestara-downloads/releases/tag/client-1.17.0)
+
+### Added
+
+- New Monk spell: Spirit Attunement (\`utito tio\`, level 20, 100 mana). It changes the Elemental Bond of the weapon in your hands, so your attack spells deal another element. Each cast goes to the next one: physical, energy, earth.
+- Spirit Attunement: say an element to switch straight to it, for example \`utito tio "earth\`. The weapon keeps its new bond, also when you log out, until you attune it again. Basic attacks do not change. A weapon sold on the market or put in the stash goes back to its own bond.
+- New command: \`!repair\` repairs your worn soft boots wherever you are, for 30,000 gold (from your backpack or bank). Aldo in Venore still does it for 10,000. It repairs one pair at a time, highest rarity first, and the boots keep their rarity and affixes.
+- Cyclopedia: trinkets have their own category on the Items tab, under Jewellery and trinkets. All 25 are listed there; nine of them, such as the milk tooth and the asuri talisman, were not in the Cyclopedia at all.
+- Depot: a new tab, Shared store items, at the top of the box list. Every character on your account can use what is in it. It takes store items only, also inside bags that hold nothing else, and holds up to 500 items. It does not use up your normal depot space.
+- Shared store items: drag store items in from your store inbox or depot. To take one out, right-click it and choose "Take to store inbox". Gems from the reward calendar stay with the character that got them.
+- Training weapons: right-click a training weapon with charges and choose "Change into ..." to turn it into another kind, for example a sword into a wand, for 5 gold tokens. It keeps its charges and stays in its tier. Sparring weapons cannot be changed.
+
+### Changed
+
+- Druid, Bear Form: Roar (Beast Cry, \`exevo bestia\`) now forces ranged monsters to come and fight you up close for as long as the taunt lasts (4 seconds, 6 with Ursine Bulwark). It reaches ranged monsters up to 5 squares away; other monsters still need to be within 2 squares (3 with Ursine Bulwark). Bosses with a reward chest keep their distance.
+- Raids: The Knights of the Fallen Table (was 4 players) and The False Ascension (was 6) can now be entered with a party of 2. Every other raid can still be entered alone.
+- The Knights of the Fallen Table: the knights have less health against a small party: half with 2 players, 75% with 3. With 4 or more nothing changes. They hit as hard as before.
+- The False Ascension: the Envoy and Lucifer have less health against a small party: a third with 2 players, half with 3, two thirds with 4, 83% with 5. With 6 or more nothing changes. They hit as hard as before.
+- The False Ascension: the lever at the fountain now needs 2 of the 8 plates taken instead of 6.
+- Adventure Guide: the rewards for reaching a level now include prey wildcards, from level 20 up: 5 for each milestone, and 10 for each from level 1,000. They are added straight to your Prey window. Rewards you already claimed do not pay them afterwards.
+
+### Fixed
+
+- Druid, Spell Mastery: Roar's Far option now reaches 4 squares when you have Ursine Bulwark, as its text says. It stopped at 3.
+- The Zaoan Monk Robe and Stoic Iks Robe no longer weigh ten times too much. They now weigh 110 oz and 128 oz instead of 1,100 oz and 1,280 oz.
+
+<!-- /vestara-client:1.17.0 -->
+
 <!-- vestara-client:1.16.0 -->
 <!-- source-archive-sha256:df71905c682b1ae278350c13c419f7677e3b1bda8c52e4736d4a87d21ee5485e -->
 <!-- source-content-sha256-v1:ca473341390ed41adc2994931db12556c5073c57d2b99c321a43eefd6dbd102b -->
